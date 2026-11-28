@@ -94,20 +94,20 @@
  ],
  "news": [
   {
-   "section": "科学",
-   "number": "3500份",
-   "label": "全球森林三维测绘整合的机载激光雷达调查数据",
-   "title": "全球森林三维测绘地图集发布",
-   "link": "https://phys.org/news/2026-11-atlas-laser-surveys-forests-countries.html"
+   "section": "AI",
+   "number": "8192 张",
+   "label": "用于训练大模型的昇腾芯片数量",
+   "title": "国产算力突破：8192 张昇腾芯片成功训练 285B 大模型",
+   "link": "https://www.qbitai.com/2026/11/513535.html"
   },
   {
    "section": "美股",
    "number": "15%",
-   "label": "美国拟对部分进口产品加征的最高关税税率",
+   "label": "美国拟对进口产品加征的最高关税比例",
    "title": "美拟议关税清单豁免芯片与服务器，台积电等半导体股走高",
    "link": "https://jiande.is-a.si/us-market/news/2026/2026-11-27.html#news-2"
   }
  ],
- "newsKey": "ai-01cdd83d3c55,ai-1d17e03a65e6,ai-42f8ff418476,ai-fec1e6352011,market-2026-11-27-1,market-2026-11-27-2,market-2026-11-27-3,market-2026-11-27-4,market-2026-11-27-5,science-4124dd240ef0,science-ae380aea10c8,science-dcbee2fc29c2,science-ea8acbe657f6,science-eafa907aad15",
- "updated": "2026-11-28T09:05:32+00:00"
+ "newsKey": "ai-00b58e4385b8,ai-2106bacacc06,ai-42f8ff418476,ai-56d0200acd5d,ai-fec1e6352011,market-2026-11-27-1,market-2026-11-27-2,market-2026-11-27-3,market-2026-11-27-4,market-2026-11-27-5,science-a6ffab4d43c7,science-c94d3488a4ed",
+ "updated": "2026-11-28T21:09:29+00:00"
 }
