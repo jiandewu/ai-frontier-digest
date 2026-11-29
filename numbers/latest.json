@@ -28,9 +28,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-11-27",
-   "value": 59935.67,
-   "previous": 60665.63,
+   "date": "2026-11-28",
+   "value": 59203.32,
+   "previous": 59935.67,
    "source": "https://fred.stlouisfed.org/series/CBBTCUSD"
   },
   {
@@ -62,7 +62,7 @@
    "decimals": 0,
    "change": "pct",
    "date": "2026-11-27",
-   "value": 3639.6,
+   "value": 3668.5,
    "previous": 3535.8,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
@@ -95,19 +95,19 @@
  "news": [
   {
    "section": "AI",
-   "number": "8192 张",
-   "label": "用于训练大模型的昇腾芯片数量",
-   "title": "国产算力突破：8192 张昇腾芯片成功训练 285B 大模型",
-   "link": "https://www.qbitai.com/2026/11/513535.html"
+   "number": "2400名",
+   "label": "被AI模型恶意软件投毒的受害用户数量",
+   "title": "Hugging Face上的GGUF模型沦为恶意软件投毒渠道",
+   "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
   },
   {
    "section": "美股",
-   "number": "15%",
-   "label": "美国拟对进口产品加征的最高关税比例",
-   "title": "美拟议关税清单豁免芯片与服务器，台积电等半导体股走高",
-   "link": "https://jiande.is-a.si/us-market/news/2026/2026-11-27.html#news-2"
+   "number": "5.8%",
+   "label": "美国黑色星期五零售额的同比增长率",
+   "title": "万事达卡数据：美国黑色星期五零售额同比增长5.8%",
+   "link": "https://jiande.is-a.si/us-market/news/2026/2026-11-28.html#news-2"
   }
  ],
- "newsKey": "ai-00b58e4385b8,ai-2106bacacc06,ai-42f8ff418476,ai-56d0200acd5d,ai-fec1e6352011,market-2026-11-27-1,market-2026-11-27-2,market-2026-11-27-3,market-2026-11-27-4,market-2026-11-27-5,science-a6ffab4d43c7,science-c94d3488a4ed",
- "updated": "2026-11-28T21:09:29+00:00"
+ "newsKey": "ai-2106bacacc06,ai-42f8ff418476,ai-56d0200acd5d,ai-71c7aad5f1d4,ai-a47ff2eccf68,ai-fec1e6352011,market-2026-11-28-1,market-2026-11-28-2,market-2026-11-28-3,market-2026-11-28-4,market-2026-11-28-5,science-8c87d0cafd31,science-9e20a2be2f9d,science-c94d3488a4ed,science-f0c58fe74b78",
+ "updated": "2026-11-29T08:59:44+00:00"
 }
