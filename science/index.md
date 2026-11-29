@@ -8,11 +8,11 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
-| ★★★★ | [模拟节食抗衰老的新路径](https://www.sciencedaily.com/releases/2026/11/261128010416.htm) | 耶鲁大学研究发现，通过阻断一种与衰老相关的免疫蛋白，有望在不通过减少热量摄入的情况下，模拟节食带来的抗炎和延长健康寿命的效果。 | ScienceDaily |
+| ★★★★ | [地球板块运动引擎或于25亿年前启动](https://www.sciencedaily.com/releases/2026/11/261128193114.htm) | 科学家通过古老岩石中的化学特征发现，地球地壳在25亿年前发生了重大转变，这标志着地球现代板块构造（tectonic）引擎的正式开启。 | ScienceDaily |
+| ★★★★ | [神经修复受阻的分子机制](https://www.sciencedaily.com/releases/2026/11/261128005831.htm) | 研究人员发现了一种限制受损神经纤维再生的蛋白质，在小鼠实验中，通过阻断该分子“刹车”可显著提升运动与感觉恢复能力，为脊髓损伤治疗提供潜在新靶点。 | ScienceDaily |
 | ★★★★ | [事件视界望远镜揭示黑洞喷流动力学](https://phys.org/news/2026-11-event-horizon-telescope-views-dynamics.html) | 事件视界望远镜（Event Horizon Telescope，简称EHT）利用全球射电望远镜阵列，以极高分辨率观测并呈现了黑洞喷流（relativistic jets）的动力学与几何结构，进一步加深了人类对黑洞极端环境的认识。 | Phys.org |
-| ★★★★ | [詹姆斯·韦布望远镜发现极古老星系](https://www.sciencedaily.com/releases/2026/11/261126063322.htm) | 天文学家利用James Webb空间望远镜发现了一个形成于130亿年前的原始星系，其化学特征可能揭示了宇宙第一批恒星的形成之谜。 | ScienceDaily |
-| ★★★★ | [全球森林三维测绘地图集发布](https://phys.org/news/2026-11-atlas-laser-surveys-forests-countries.html) | 由布里斯托大学领导的团队发布了“全球冠层地图集（Global Canopy Atlas）”，这是有史以来规模最大的高分辨率森林三维测绘数据库，覆盖全球56个国家。 | Phys.org |
-| ★★★ | [NASA将在空间站开展太空农作物种植实验](https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/) | NASA计划通过第25次商业补给任务，将一套开创性的太空农作物生产系统送往国际空间站（International Space Station），旨在探索空间环境下的农业技术，为长期太空生存提供科学依据。 | NASA |
+| ★★★ | [揭秘宇宙暗云Barnard 68](https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/) | 天文学家展示了暗分子云（dark molecular cloud）Barnard 68的影像，这种高密度的尘埃与气体区域能够完全遮挡背景恒星光线，是研究恒星诞生过程的重要观测对象。 | NASA |
+| ★★★ | [实验室重现磁重联现象](https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html) | 科学家在实验室内模拟了磁重联（magnetic reconnection），即等离子体中磁力线断裂并重新连接、释放巨大能量的过程，这有助于理解太阳耀斑等天文现象的能量来源。 | Phys.org |
 
 <!-- latest:end -->
 
@@ -20,13 +20,13 @@
 
 <!-- archive:start -->
 
+- [2026-11-29](digest/2026/2026-11-29.md)：3 条精选
 - [2026-11-28](digest/2026/2026-11-28.md)：4 条精选
 - [2026-11-27](digest/2026/2026-11-27.md)：5 条精选
 - [2026-11-26](digest/2026/2026-11-26.md)：5 条精选
 - [2026-11-25](digest/2026/2026-11-25.md)：8 条精选
 - [2026-11-24](digest/2026/2026-11-24.md)：8 条精选
 - [2026-11-23](digest/2026/2026-11-23.md)：8 条精选
-- [2026-11-22](digest/2026/2026-11-22.md)：5 条精选
 - [2026-W47（11-16 至 11-22）](digest/2026/2026-W47.md)：8 条精选
 - [2026-W46（11-09 至 11-15）](digest/2026/2026-W46.md)：8 条精选
 - [2026-W45（11-02 至 11-08）](digest/2026/2026-W45.md)：8 条精选
