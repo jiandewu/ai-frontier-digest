@@ -5,7 +5,21 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 28 Nov 2026 20:37:00 -0500</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 08:45:00 -0500</lastBuildDate>
+<item>
+<title>360 与北大研究揭示：AI 安全训练存在“刷分”现象</title>
+<link>https://www.qbitai.com/2026/11/513642.html</link>
+<guid isPermaLink="false">71513c522a1e</guid>
+<pubDate>Sat, 28 Nov 2026 23:23:00 -0500</pubDate>
+<description>&lt;p&gt;研究指出 AI 安全训练中的评估数据存在“过拟合”陷阱，导致模型在测试中表现优异但在实际对抗中不堪一击，暴露出安全评估体系的漏洞。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-29.html"&gt;2026-11-29 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>腾讯内部 AI 协同工具 WorkBuddy 发布</title>
+<link>https://www.qbitai.com/2026/11/513721.html</link>
+<guid isPermaLink="false">25cd82e65ef5</guid>
+<pubDate>Sun, 29 Nov 2026 01:48:00 -0500</pubDate>
+<description>&lt;p&gt;腾讯正在通过内部竞争（赛马机制）推动 AI 应用落地，WorkBuddy 是其在 AI 办公助手领域的重要产品布局。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-29.html"&gt;2026-11-29 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>多州就 Grok 生成非法内容起诉 SpaceX</title>
 <link>https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform</link>
@@ -18,7 +32,7 @@
 <link>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</link>
 <guid isPermaLink="false">71c7aad5f1d4</guid>
 <pubDate>Sat, 28 Nov 2026 12:45:00 -0500</pubDate>
-<description>&lt;p&gt;随着大语言模型（LLM）视觉推理能力的提升，利用代码（如SVG或3D代码）生成图像不仅具备美学价值，更因其代码可编辑性，成为比直接生成位图更高效的创作方式。&lt;/p&gt;&lt;p&gt;★★★★ · Simon Willison · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-28.html"&gt;2026-11-28 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;代码驱动的AI绘图是指让大模型通过编写SVG代码或脚本来生成图像，而非直接输出位图。这种方法利用代码的可编辑性，允许用户在生成后直接调整文本或图形参数，彻底解决了传统绘图模型修改细节困难的问题。它在制作UI组件、示意图和游戏资产方面表现优异，体现了语言模型在逻辑与代码能力增强后，无需专用图像模型也能处理视觉设计任务的趋势。&lt;/p&gt;&lt;p&gt;★★★★ · Simon Willison · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-28.html"&gt;2026-11-28 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>国产算力突破：8192 张昇腾芯片成功训练 285B 大模型</title>
@@ -39,7 +53,7 @@
 <link>https://malspark.com/blog/malicious-gguf-models-hugging-face/</link>
 <guid isPermaLink="false">a47ff2eccf68</guid>
 <pubDate>Sat, 28 Nov 2026 06:57:00 -0500</pubDate>
-<description>&lt;p&gt;Hugging Face平台上部分GGUF格式（一种常见的模型量化压缩格式）的AI模型被发现植入了恶意软件，已造成逾2400名用户受害，提醒开发者需警惕AI模型生态的供应链安全。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-28.html"&gt;2026-11-28 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一类针对本地LLM的恶意软件攻击，通过在GGUF格式模型文件中植入恶意代码来危害用户安全。攻击者利用模型内置的聊天模板（Chat Template）诱导用户运行Shell命令，并将完整的可执行二进制文件隐藏在模型权重数据后的文件末尾，绕过常规杀毒软件扫描。由于Hugging Face上的模型下载量巨大且缺乏深度内容审查，这类隐蔽攻击值得用户在下载开源模型时保持高度警惕，并使用专用扫描工具进行检测。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-28.html"&gt;2026-11-28 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>深度解析：AI 实验室的数据采购策略</title>
@@ -782,27 +796,6 @@
 <guid isPermaLink="false">853b24ff0d6e</guid>
 <pubDate>Sun, 15 Nov 2026 19:00:00 -0500</pubDate>
 <description>&lt;p&gt;Hugging Face 与 OpenRouter 达成合作，将其推理服务集成至 OpenRouter 的路由系统中。该系统能够实时监测多个供应商的性能，为开发者自动选择性价比最优的路径来运行开源模型。这一整合降低了模型调用的门槛，使开发者无需频繁更换配置即可获得更稳定、更高效的服务。&lt;/p&gt;&lt;p&gt;★★★ · Hugging Face · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-16.html"&gt;2026-11-16 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>解构现代大模型中的位置编码</title>
-<link>https://magazine.sebastianraschka.com/p/understanding-positional-embeddings</link>
-<guid isPermaLink="false">950ac38f23f2</guid>
-<pubDate>Sun, 15 Nov 2026 07:10:00 -0500</pubDate>
-<description>&lt;p&gt;这是一篇关于大语言模型（LLM）中位置编码机制的深度技术科普。文章解释了模型如何通过将位置向量与词嵌入（Token Embedding）结合，或利用如 RoPE（旋转位置编码）等技术在注意力机制中显式注入位置信息。这种机制对于模型准确理解文本顺序至关重要，弥补了自注意力机制在位置感知上的不足。&lt;/p&gt;&lt;p&gt;★★★★ · Ahead of AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-15.html"&gt;2026-11-15 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI生成的代码是否应该强制开源？</title>
-<link>https://jakub.jankiewicz.org/blog/ai-code-open-source/</link>
-<guid isPermaLink="false">de1b04aef218</guid>
-<pubDate>Sun, 15 Nov 2026 09:46:00 -0500</pubDate>
-<description>&lt;p&gt;这是一篇关于 AI 生成代码是否应开源的观点讨论。作者指出，AI 模型训练主要依赖于开源社区贡献的代码和知识库，因此将 AI 生成的成果封闭为私有产品存在伦理和法律争议。文章强调了非人类生成内容版权保护的局限性，呼吁将 AI 生成代码归于开源或公有领域以回馈生态。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-15.html"&gt;2026-11-15 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>用约200行Jax代码实现DeepSeek V3模型架构</title>
-<link>https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax</link>
-<guid isPermaLink="false">ad8b3d5bdfd0</guid>
-<pubDate>Sat, 14 Nov 2026 10:04:00 -0500</pubDate>
-<description>&lt;p&gt;该项目使用约 200 行纯 JAX 代码实现了 DeepSeek-V3 的核心架构，旨在演示其多头潜在注意力（MLA）、混合专家模型（MoE）及多 token 预测（MTP）等机制。作者通过在 MacBook Air 上训练小型模型，避开了复杂的工程优化，以极简的方式复刻了论文中的关键计算逻辑。这一实现并非为了构建高性能大模型，而是为研究人员提供了一个可读性极高、便于实验的底层架构参考。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-15.html"&gt;2026-11-15 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
