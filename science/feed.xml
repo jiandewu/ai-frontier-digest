@@ -5,13 +5,41 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/science/</link>
 <description>每天精选 8 条以内最值得一读的科学新发现，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 29 Nov 2026 19:54:00 -0500</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 07:26:00 -0500</lastBuildDate>
+<item>
+<title>爱因斯坦望远镜有望探测中子星潮汐振动</title>
+<link>https://phys.org/news/2026-11-einstein-telescope-tidal-vibrations-neutron.html</link>
+<guid isPermaLink="false">3e9a06f79aba</guid>
+<pubDate>Mon, 30 Nov 2026 06:40:00 -0500</pubDate>
+<description>&lt;p&gt;未来的爱因斯坦望远镜（Einstein Telescope）可能探测到中子星（neutron star）的潮汐振动，帮助科学家研究极端压力下的物质行为。&lt;/p&gt;&lt;p&gt;★★★★ · Phys.org · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>深海生物发现微观“龙珠”结构</title>
+<link>https://www.sciencedaily.com/releases/2026/11/261128014301.htm</link>
+<guid isPermaLink="false">66740861c05c</guid>
+<pubDate>Sun, 29 Nov 2026 21:03:00 -0500</pubDate>
+<description>&lt;p&gt;科学家在一种深海生物中发现了一种特殊的细胞器，被戏称为“龙珠”，它能容纳共生细菌从而在缺氧环境中生存。&lt;/p&gt;&lt;p&gt;★★★★ · ScienceDaily · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>人造光导致蝙蝠基因改变</title>
+<link>https://phys.org/news/2026-11-artificial-extensive-genetic-decline.html</link>
+<guid isPermaLink="false">643e6ed98ab8</guid>
+<pubDate>Sun, 29 Nov 2026 20:00:00 -0500</pubDate>
+<description>&lt;p&gt;研究首次揭示了光污染不仅影响蝙蝠当下的行为，还会引发长期的遗传改变，从而增加种群下降的风险。&lt;/p&gt;&lt;p&gt;★★★★ · Phys.org · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>千年前甜瓜种子揭示作物演化史</title>
+<link>https://www.sciencedaily.com/releases/2026/11/261128014306.htm</link>
+<guid isPermaLink="false">e96a2bd9c406</guid>
+<pubDate>Sun, 29 Nov 2026 20:02:00 -0500</pubDate>
+<description>&lt;p&gt;通过分析千年古沉船遗址中的甜瓜种子，研究发现古代甜瓜不仅甜度较低，且起源于南亚，展现了农作物传播与艺术文化的关联。&lt;/p&gt;&lt;p&gt;★★★ · ScienceDaily · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>黑洞碰撞或遵循简单的熵增定律</title>
 <link>https://www.sciencedaily.com/releases/2026/11/261126063330.htm</link>
 <guid isPermaLink="false">696306cad3c8</guid>
 <pubDate>Sun, 29 Nov 2026 06:03:00 -0500</pubDate>
-<description>&lt;p&gt;研究发现黑洞碰撞的产物（质量与自旋）可以通过最大化熵（entropy，描述系统混乱程度的量）的物理原则来预测，无需进行繁琐的数值模拟计算。&lt;/p&gt;&lt;p&gt;★★★★ · ScienceDaily · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-11-29.html"&gt;2026-11-29 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;研究人员发现，黑洞碰撞后的最终质量和自旋可以通过“最大熵（maximum entropy）”原理高效预测，而无需进行极其复杂的广义相对论数值模拟。研究团队通过分析假设的旋转黑洞残骸序列，对比发现该序列中熵最大的状态与数值模拟的结果高度吻合。这一发现简化了对黑洞合并结果的预测，并揭示了热力学原理在黑洞动力学中的潜在适用性。&lt;/p&gt;&lt;p&gt;★★★★ · ScienceDaily · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-11-29.html"&gt;2026-11-29 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>地球板块运动引擎或于25亿年前启动</title>
@@ -25,14 +53,14 @@
 <link>https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html</link>
 <guid isPermaLink="false">44e8297f3604</guid>
 <pubDate>Sun, 29 Nov 2026 15:00:00 -0500</pubDate>
-<description>&lt;p&gt;科学家通过两项实验在无需重复进行纠错测量的前提下延长了量子比特（qubit，量子计算的基本信息单位）的寿命，有助于解决量子态极易受环境干扰而失效的问题。&lt;/p&gt;&lt;p&gt;★★★ · Phys.org · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-11-29.html"&gt;2026-11-29 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;研究人员开发了自主量子纠错（autonomous quantum error correction，AQEC）方法，能在不进行反复测量和实时反馈的情况下延长量子比特（qubit）的寿命。该方法通过辅助量子比特（ancilla）将系统中的错误信息（熵）转移并消除，有效绕过了传统纠错中测量带来的延迟和噪声。两项独立研究均通过超导腔中的微波光子实验，证实了该技术能使逻辑量子比特的生存时间超过单量子比特的盈亏平衡点。&lt;/p&gt;&lt;p&gt;★★★ · Phys.org · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-11-29.html"&gt;2026-11-29 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>遥远星系中发现疑似超大质量黑洞合并</title>
 <link>https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html</link>
 <guid isPermaLink="false">0949e1dee1f0</guid>
 <pubDate>Sun, 29 Nov 2026 13:20:00 -0500</pubDate>
-<description>&lt;p&gt;天文学家在距离大爆炸约14亿年的星系AzTEC-1中发现了潜在的超大质量黑洞双星系统，这为了解早期宇宙中星系及其核心黑洞如何通过合并增长提供了新线索。&lt;/p&gt;&lt;p&gt;★★★ · Phys.org · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-11-29.html"&gt;2026-11-29 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;天文学家利用詹姆斯·韦布空间望远镜（JWST）在早期宇宙的星系AzTEC-1中发现了一个候选超大质量双黑洞系统。研究通过分析氢-α发射线发现该区域气体存在异常的蓝移，经推测这很可能是由于双黑洞在合并前夕的轨道运动所致。这一发现为理解星系合并后黑洞的演化过程提供了重要线索，也为未来利用脉冲星计时阵列（pulsar timing arrays）探测低频引力波提供了研究目标。&lt;/p&gt;&lt;p&gt;★★★ · Phys.org · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-11-29.html"&gt;2026-11-29 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>揭秘宇宙暗云Barnard 68</title>
@@ -614,62 +642,6 @@
 <guid isPermaLink="false">a972877cce60</guid>
 <pubDate>Tue, 17 Nov 2026 15:39:00 -0500</pubDate>
 <description>&lt;p&gt;NASA启动了BPS数字孪生（digital twin）挑战赛，旨在利用计算模型模拟航天员在深空环境下的生理响应。此前，Artemis II任务已成功验证了基于人体细胞的器官芯片（organ-on-a-chip）在太空环境下的表现，此次比赛则要求参赛者构建能处理多组学数据的预测框架，以评估骨髓造血及免疫系统对辐射和微重力的反应。该项目旨在通过个性化数据驱动的医疗策略，为未来长时深空探测提供健康保障。&lt;/p&gt;&lt;p&gt;★★★ · NASA · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-11-17.html"&gt;2026-11-17 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>20年星系巡天数据暗示现有宇宙学理论存在缺失</title>
-<link>https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/</link>
-<guid isPermaLink="false">4d070b71e5ce</guid>
-<pubDate>Mon, 16 Nov 2026 10:15:00 -0500</pubDate>
-<description>&lt;p&gt;该项历时20年的“暗能量巡天”（Dark Energy Survey, DES）项目通过分析数亿个星系和超新星数据，发现宇宙的现有演化理论存在偏差。研究团队利用位于智利的暗能量相机（Dark Energy Camera）对宇宙历史进行了详尽观测，并结合DESI项目的光谱数据进行了综合分析。这一发现挑战了以“暗能量（dark energy）”和“冷暗物质（cold dark matter）”为核心的宇宙学标准模型，表明人类对宇宙组成及演化的理解可能存在缺失。&lt;/p&gt;&lt;p&gt;★★★★★ · Quanta Magazine · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-11-16.html"&gt;2026-11-16 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>大规模研究显示多数跨性别青少年对激素治疗满意</title>
-<link>https://www.sciencenews.org/article/hormone-therapy-transgender-youth</link>
-<guid isPermaLink="false">69cec50353a0</guid>
-<pubDate>Mon, 16 Nov 2026 09:00:00 -0500</pubDate>
-<description>&lt;p&gt;一项发表在《JAMA Pediatrics》上的研究对近400名跨性别和性别多元化青年进行了调查，发现约97%的参与者对其接受的性别肯定激素治疗（gender-affirming hormone therapy）感到满意。研究人员通过分析2023年至2025年间的年度调查问卷，对比了这些青年在医疗干预后的心理健康状态。该研究为临床护理标准提供了支持，强调了激素治疗在提升该群体生活质量及减轻抑郁焦虑方面的积极作用。&lt;/p&gt;&lt;p&gt;★★★★ · Science News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-11-16.html"&gt;2026-11-16 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Hera探测器揭示被撞击小行星Didymos的新细节</title>
-<link>https://www.sciencedaily.com/releases/2026/11/261116023351.htm</link>
-<guid isPermaLink="false">019575aece95</guid>
-<pubDate>Mon, 16 Nov 2026 08:40:00 -0500</pubDate>
-<description>&lt;p&gt;欧洲航天局的Hera航天器通过近距离成像揭示了Didymos小行星系统未被观测过的一面，发现其表面布满了陨石坑和岩石。研究者利用安装在航天器上的Asteroid Framing Camera，对这颗曾遭受NASA DART任务撞击的小行星进行了详尽观测，旨在调查撞击后的物质迁移过程。此项调查对于理解小行星物理特性及优化动力撞击（kinetic impact）防御技术至关重要。&lt;/p&gt;&lt;p&gt;★★★★ · ScienceDaily · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-11-16.html"&gt;2026-11-16 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>生物学性别差异与阿尔茨海默病及慢性疼痛的关联</title>
-<link>https://www.sciencedaily.com/releases/2026/11/261115085535.htm</link>
-<guid isPermaLink="false">0baf2c27ca6a</guid>
-<pubDate>Mon, 16 Nov 2026 07:41:00 -0500</pubDate>
-<description>&lt;p&gt;在“神经科学2026”（Neuroscience 2026）年会上，多项研究揭示了性别、遗传和绝经（menopause）因素对阿尔茨海默病（Alzheimer's disease）和纤维肌痛（fibromyalgia）的影响存在显著差异。科学家通过小鼠模型和基因分析，发现女性在绝经期可能对阿尔茨海默病更易感，且慢性痛感在不同性别间的免疫反应机制不同。这些发现强调了在神经疾病诊疗中考虑个体生物学差异及采取精准医疗策略的重要性。&lt;/p&gt;&lt;p&gt;★★★★ · ScienceDaily · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-11-16.html"&gt;2026-11-16 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>CRISPR基因编辑脱靶效应监测新工具</title>
-<link>https://phys.org/news/2026-11-tool-tracks-unintended-crispr-effects.html</link>
-<guid isPermaLink="false">c121029c2f78</guid>
-<pubDate>Mon, 16 Nov 2026 05:00:00 -0500</pubDate>
-<description>&lt;p&gt;Salk Institute的科学家开发出一种名为Superb-seq的新技术，旨在检测CRISPR基因编辑过程中产生的脱靶（off-target）突变及其对细胞的具体影响。研究人员通过整合Cas9编辑技术、DNA报告序列和单细胞RNA测序（single-cell RNA sequencing），对约3.4万个细胞进行了实验分析。该方法在单细胞分辨率下揭示了CRISPR编辑产生的意外突变及其如何改变细胞功能，这对于提升基因编辑疗法的安全性及优化基因调控研究具有重要意义。&lt;/p&gt;&lt;p&gt;★★★★ · Phys.org · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-11-16.html"&gt;2026-11-16 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>查亚峰（Puncak Jaya）上的最后冰川正在消融</title>
-<link>https://science.nasa.gov/earth/earth-observatory/the-last-ice-on-puncak-jaya/</link>
-<guid isPermaLink="false">dca169dba5fb</guid>
-<pubDate>Mon, 16 Nov 2026 00:00:00 -0500</pubDate>
-<description>&lt;p&gt;印度尼西亚Puncak Jaya山峰上的热带冰川已消融至极小规模，不再具备流动性，标志着其作为活跃冰川的生命周期基本结束。NASA Earth Observatory通过对比1988年与2026年的Landsat卫星影像，发现该地区的冰川覆盖面积已从当年的约4.31平方公里锐减至仅剩2%左右。这一现象反映了热带高海拔地区在气候变暖及厄尔尼诺（El Niño）现象影响下的极端脆弱性，专家预计残余冰层可能在2030年前彻底消失。&lt;/p&gt;&lt;p&gt;★★★★ · NASA · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-11-16.html"&gt;2026-11-16 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>饮用水水质报告可能存在局限性</title>
-<link>https://phys.org/news/2026-11-annual-waterquality-dont-full-story.html</link>
-<guid isPermaLink="false">fa161b96ed95</guid>
-<pubDate>Mon, 16 Nov 2026 15:40:00 -0500</pubDate>
-<description>&lt;p&gt;该文章指出，大众收到的年度水质报告仅涵盖了部分受监管的污染物，难以全面反映饮用水的安全状况。水质科学家通过分析发现，一些如“永久化学品（PFAS）”、药物残留和消毒副产物（disinfection byproducts）等物质由于监测标准或技术限制，往往被排除在常规报告之外。文章提醒消费者应意识到监管清单之外的潜在健康风险，并强调理解污染物的来源及暴露方式对公共卫生的意义。&lt;/p&gt;&lt;p&gt;★★★ · Phys.org · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-11-16.html"&gt;2026-11-16 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Sentinel-6B卫星进入地球轨道</title>
-<link>https://science.nasa.gov/photojournal/sentinel-6b-in-orbit-around-earth/</link>
-<guid isPermaLink="false">e7ca43a2112c</guid>
-<pubDate>Mon, 16 Nov 2026 13:52:00 -0500</pubDate>
-<description>&lt;p&gt;Sentinel-6B卫星已进入地球轨道，将作为未来监测海平面高度（sea surface height）的关键参考卫星。该任务由NASA和JPL合作开发，旨在通过高精度的测高数据持续追踪全球海平面的变化。这一部署对研究海洋对气候变化的响应及预测海平面上升趋势具有重要的科学参考价值。&lt;/p&gt;&lt;p&gt;★★★ · NASA · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-11-16.html"&gt;2026-11-16 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
