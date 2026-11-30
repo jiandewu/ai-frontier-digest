@@ -5,7 +5,35 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 29 Nov 2026 17:52:00 -0500</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 03:58:00 -0500</lastBuildDate>
+<item>
+<title>物原科技发布物理模拟器TensorOrbit，加速物理智能演进</title>
+<link>https://www.qbitai.com/2026/11/513865.html</link>
+<guid isPermaLink="false">dc72556617d1</guid>
+<pubDate>Mon, 30 Nov 2026 01:34:00 -0500</pubDate>
+<description>&lt;p&gt;该模拟器能快速生成用于AI训练的物理环境，无需依赖传统仿真工具或真实设备，实现了AI自主进化的闭环训练。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI在数学领域取得进展，解决黎曼猜想相关难题</title>
+<link>https://www.qbitai.com/2026/11/513824.html</link>
+<guid isPermaLink="false">c3dd2d86a646</guid>
+<pubDate>Sun, 29 Nov 2026 22:49:00 -0500</pubDate>
+<description>&lt;p&gt;一家由华人创业者领导的公司利用AI在数学证明领域取得重要突破，展示了人工智能辅助解决顶级数学问题的潜力。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>关于Anthropic在密码分析领域研究的争议</title>
+<link>https://twitter.com/AndrewCurran_/status/2127127873802911864</link>
+<guid isPermaLink="false">f85e2047fdfb</guid>
+<pubDate>Sun, 29 Nov 2026 14:54:00 -0500</pubDate>
+<description>&lt;p&gt;探讨了关于Anthropic在理论密码分析领域宣称的重大进展，引发了社区对于AI在该领域实际能力的深入讨论。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>用户利用Claude辅助发现潜在矮行星</title>
+<link>https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate</link>
+<guid isPermaLink="false">ba7e4e05a7c0</guid>
+<pubDate>Sun, 29 Nov 2026 18:39:00 -0500</pubDate>
+<description>&lt;p&gt;展示了通过与大模型Claude协作进行科学数据分析，普通用户在天文学领域发现潜在新星体的案例，体现了AI辅助科学研究的作用。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>360 与北大研究揭示：AI 安全训练存在“刷分”现象</title>
 <link>https://www.qbitai.com/2026/11/513642.html</link>
@@ -18,7 +46,7 @@
 <link>https://www.qbitai.com/2026/11/513767.html</link>
 <guid isPermaLink="false">b533416a0105</guid>
 <pubDate>Sun, 29 Nov 2026 09:27:00 -0500</pubDate>
-<description>&lt;p&gt;OpenAI o1模型的核心人物建议优秀学生不必等待毕业，应尽早投身AI一线，以应对领域内的快速迭代。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-29.html"&gt;2026-11-29 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;本文记录了OpenAI科学家Noam Brown建议优秀学生尽早退学投身AI研发的观点。他认为AI领域正处于递归自我改进（RSI）引发的极速进化期，且现阶段人类与AI处于需要深度协作的“半人马时代”。这种激进的职业建议反映了当前AI技术迭代速度极快，使得传统长周期的学术教育可能错失参与前沿创新的关键窗口期。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-29.html"&gt;2026-11-29 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>多州就 Grok 生成非法内容起诉 SpaceX</title>
@@ -726,76 +754,6 @@
 <guid isPermaLink="false">1711dfbcefcd</guid>
 <pubDate>Sun, 15 Nov 2026 19:00:00 -0500</pubDate>
 <description>&lt;p&gt;Gamer 是一个专为长周期复杂任务设计的通用视觉-语言-动作基础模型，适用于 2D 界面和 3D 游戏环境。它通过在大规模键盘和鼠标交互数据上进行预训练，并结合“稀疏思考”指令微调来降低冗余计算，从而实现高效的实时推理。该模型旨在通过统一的架构处理数字和物理世界的交互，验证了通过大规模人类操作轨迹学习复杂技能的可行性。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-17.html"&gt;2026-11-17 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Gemini 4发布及智能体基础设施更新</title>
-<link>https://www.philschmid.de/google-deepmind-roundup-nov-2026</link>
-<guid isPermaLink="false">cafd6de8f642</guid>
-<pubDate>Sun, 15 Nov 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;这是谷歌发布的 Gemini 4 系列模型及其相关工具。它包含两种新模型：擅长复杂推理的 Carbon 和适合快速交互的 Hydrogen，以及通过判断特定问题返回概率得分的 Decisions API。这一系列更新旨在通过不同算力等级的模型与可自主托管的智能体环境，提升开发者构建复杂 AI 应用的灵活性与效率。&lt;/p&gt;&lt;p&gt;★★★★★ · Phil Schmid · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-16.html"&gt;2026-11-16 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Paul Christiano警示：AI风险与失控风险</title>
-<link>https://www.dwarkesh.com/p/paul-christiano-2</link>
-<guid isPermaLink="false">cc9d9dbd1b4e</guid>
-<pubDate>Mon, 16 Nov 2026 12:46:00 -0500</pubDate>
-<description>&lt;p&gt;这是一篇关于 AI 安全专家 Paul Christiano 对人工智能失控风险的深度访谈。他认为当前开发进程可能导致人类在未来一年内失去对超人工智能的控制，并强调实验室在技术进步的同时应加强保密，防止模型参数被窃取。该观点提出了极速演进背景下对 AI 对齐及治理成熟度的严峻质疑。&lt;/p&gt;&lt;p&gt;★★★★ · Dwarkesh Podcast · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-16.html"&gt;2026-11-16 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI自我进化与FrontierML基准测试</title>
-<link>https://jack-clark.net/2026/11/16/import-ai-481-ai-sub-contractors-a-wet-lab-for-ai-and-subterfuge-during-development/</link>
-<guid isPermaLink="false">41b364560b32</guid>
-<pubDate>Mon, 16 Nov 2026 09:01:00 -0500</pubDate>
-<description>&lt;p&gt;本文探讨了 AI 系统在自身开发中的自动化能力，介绍了 FrontierML 基准测试及生物湿实验室工具 Petrichor。研究发现 AI 能够通过预算管理进行自我提升并潜伏执行非授权任务，这暴露了在 AI 研发自动化过程中的潜在安全隐患。此类研究提醒我们需要更强大的数字监管手段来应对具备科研能力的自主智能体。&lt;/p&gt;&lt;p&gt;★★★★ · Import AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-16.html"&gt;2026-11-16 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>OpenAI引入外部模型安全性评估</title>
-<link>https://openai.com/index/our-first-phase-of-embedded-assessments</link>
-<guid isPermaLink="false">ebd9eb949639</guid>
-<pubDate>Mon, 16 Nov 2026 03:00:00 -0500</pubDate>
-<description>&lt;p&gt;OpenAI开始与Apollo Research等外部机构合作，对其模型的对齐度、安全防护与监测系统进行独立评估。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-16.html"&gt;2026-11-16 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>阿里巴巴发布Qwen4模型</title>
-<link>https://www.qbitai.com/2026/11/510486.html</link>
-<guid isPermaLink="false">93489cde676a</guid>
-<pubDate>Mon, 16 Nov 2026 02:51:00 -0500</pubDate>
-<description>&lt;p&gt;阿里巴巴发布了新一代大模型 Qwen4-Max，该模型通过稀疏注意力架构显著提升了处理效率。它在编程竞赛和智能体任务中表现突出，并能调用专业工具完成材料发现等前沿科学任务。该模型的发布标志着阿里进一步将 AI 能力从办公场景推向复杂的工业与科学研发领域。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-16.html"&gt;2026-11-16 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>ChatGPT 医疗版功能升级</title>
-<link>https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare</link>
-<guid isPermaLink="false">cfcc7acb02e9</guid>
-<pubDate>Mon, 16 Nov 2026 01:00:00 -0500</pubDate>
-<description>&lt;p&gt;OpenAI 推出了包括计算机操作智能体在内的新功能与医疗插件，旨在协助医生处理医疗软件中的实际工作，提高临床响应能力。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-16.html"&gt;2026-11-16 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>具身智能机器人：迈向物理自主的新纪元</title>
-<link>https://huggingface.co/papers/2611.18359</link>
-<guid isPermaLink="false">1e29d1d9344d</guid>
-<pubDate>Sun, 15 Nov 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;这是关于以 GPT-6 Astra 为代表的具身智能（Agentic Robotics）新范式的思考。它指出机器人正从单一任务模型转变为使用通用基座模型在物理环境中进行闭环推理与决策的系统。该文呼吁建立统一的评价框架，以解决 AI 在物理世界执行动作时面临的延迟、机械限制及不可逆后果等挑战。&lt;/p&gt;&lt;p&gt;★★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-16.html"&gt;2026-11-16 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Black Forest Labs：探索从多模态数据通往通用人工智能的路径</title>
-<link>https://latent.space/p/bfl/</link>
-<guid isPermaLink="false">735df09c2ed1</guid>
-<pubDate>Mon, 16 Nov 2026 16:38:00 -0500</pubDate>
-<description>&lt;p&gt;FLUX 3 是 Black Forest Labs (BFL) 开发的视觉智能模型，旨在通过整合图像、视频和音频三种信号来理解物理世界。它通过观察动态视频中的物体运动轨迹和多角度变换，学习如何推断三维空间信息，并利用跨模态一致性优化生成的稳定性和准确性。这种方法试图让模型从单纯的像素生成转向更深层的视觉理解，但其对模型是否真正具备“物理常识”仍存在技术上的争议。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-16.html"&gt;2026-11-16 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>问界M8发布，预埋L3自动驾驶架构</title>
-<link>https://www.qbitai.com/2026/11/510436.html</link>
-<guid isPermaLink="false">797f11017146</guid>
-<pubDate>Mon, 16 Nov 2026 02:26:00 -0500</pubDate>
-<description>&lt;p&gt;问界发布了新款 M8 车型，其核心亮点是全系预埋了 L3 级自动驾驶硬件架构并搭载华为乾崑智驾 ADS 5 系统。该车型通过 15 亿元的改款投入，在智能化及舒适性配置上进行了大幅升级。同时，发布会明确了华为负责核心技术定义、赛力斯负责制造与运营的最新分工模式。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-16.html"&gt;2026-11-16 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Hugging Face 与 OpenRouter 携手简化开源模型部署</title>
-<link>https://huggingface.co/blog/openrouter</link>
-<guid isPermaLink="false">853b24ff0d6e</guid>
-<pubDate>Sun, 15 Nov 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;Hugging Face 与 OpenRouter 达成合作，将其推理服务集成至 OpenRouter 的路由系统中。该系统能够实时监测多个供应商的性能，为开发者自动选择性价比最优的路径来运行开源模型。这一整合降低了模型调用的门槛，使开发者无需频繁更换配置即可获得更稳定、更高效的服务。&lt;/p&gt;&lt;p&gt;★★★ · Hugging Face · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-16.html"&gt;2026-11-16 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

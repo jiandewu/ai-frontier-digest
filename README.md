@@ -8,12 +8,10 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
-| ★★★★★ | [多州就 Grok 生成非法内容起诉 SpaceX](https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform) | 针对 Grok 模型被指控生成儿童色情和报复性色情图片，多个州政府对 SpaceX 发起诉讼，引发了 AI 安全与合规监管的舆论关注。 | Hacker News |
-| ★★★★ | [360 与北大研究揭示：AI 安全训练存在“刷分”现象](https://www.qbitai.com/2026/11/513642.html) | 研究指出 AI 安全训练中的评估数据存在“过拟合”陷阱，导致模型在测试中表现优异但在实际对抗中不堪一击，暴露出安全评估体系的漏洞。 | 量子位 |
-| ★★★★ | [LLM生成的代码绘图比原生图像模型更实用](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) | 随着大语言模型（LLM）视觉推理能力的提升，利用代码（如SVG或3D代码）生成图像不仅具备美学价值，更因其代码可编辑性，成为比直接生成位图更高效的创作方式。 | Simon Willison |
-| ★★★★ | [国产算力突破：8192 张昇腾芯片成功训练 285B 大模型](https://www.qbitai.com/2026/11/513535.html) | 披露了使用 8192 张华为昇腾（Ascend）芯片集群训练 2850 亿参数大模型的详细技术路线，并开源了权重与训练手册，对国产大模型落地具有重要参考价值。 | 量子位 |
-| ★★★★ | [Hugging Face上的GGUF模型沦为恶意软件投毒渠道](https://malspark.com/blog/malicious-gguf-models-hugging-face/) | Hugging Face平台上部分GGUF格式（一种常见的模型量化压缩格式）的AI模型被发现植入了恶意软件，已造成逾2400名用户受害，提醒开发者需警惕AI模型生态的供应链安全。 | Hacker News |
-| ★★★★ | [深度解析：AI 实验室的数据采购策略](https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/) | G2i 创始人 Gabe Greenberg 详解了实验室如何在“独家数据”的昂贵溢价与“通用数据”的折扣间做决策，展示了 AI 工业生产的决策逻辑。 | Latent Space |
+| ★★★★ | [物原科技发布物理模拟器TensorOrbit，加速物理智能演进](https://www.qbitai.com/2026/11/513865.html) | 该模拟器能快速生成用于AI训练的物理环境，无需依赖传统仿真工具或真实设备，实现了AI自主进化的闭环训练。 | 量子位 |
+| ★★★★ | [AI在数学领域取得进展，解决黎曼猜想相关难题](https://www.qbitai.com/2026/11/513824.html) | 一家由华人创业者领导的公司利用AI在数学证明领域取得重要突破，展示了人工智能辅助解决顶级数学问题的潜力。 | 量子位 |
+| ★★★★ | [关于Anthropic在密码分析领域研究的争议](https://twitter.com/AndrewCurran_/status/2127127873802911864) | 探讨了关于Anthropic在理论密码分析领域宣称的重大进展，引发了社区对于AI在该领域实际能力的深入讨论。 | Hacker News |
+| ★★★ | [用户利用Claude辅助发现潜在矮行星](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) | 展示了通过与大模型Claude协作进行科学数据分析，普通用户在天文学领域发现潜在新星体的案例，体现了AI辅助科学研究的作用。 | Hacker News |
 
 <!-- latest:end -->
 
@@ -21,13 +19,14 @@
 
 <!-- archive:start -->
 
+- [2026-11-30](digest/2026/2026-11-30.md)：4 条精选
 - [2026-11-29](digest/2026/2026-11-29.md)：2 条精选
 - [2026-11-28](digest/2026/2026-11-28.md)：6 条精选
 - [2026-11-27](digest/2026/2026-11-27.md)：9 条精选
 - [2026-11-26](digest/2026/2026-11-26.md)：9 条精选
 - [2026-11-25](digest/2026/2026-11-25.md)：10 条精选
 - [2026-11-24](digest/2026/2026-11-24.md)：10 条精选
-- [2026-11-23](digest/2026/2026-11-23.md)：10 条精选
+- [2026-W48（11-23 至 11-29）](digest/2026/2026-W48.md)：10 条精选
 - [2026-W47（11-16 至 11-22）](digest/2026/2026-W47.md)：10 条精选
 - [2026-W46（11-09 至 11-15）](digest/2026/2026-W46.md)：10 条精选
 - [2026-W45（11-02 至 11-08）](digest/2026/2026-W45.md)：10 条精选
