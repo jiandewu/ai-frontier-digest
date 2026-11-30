@@ -28,9 +28,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-11-28",
-   "value": 59203.32,
-   "previous": 59935.67,
+   "date": "2026-11-29",
+   "value": 60034.78,
+   "previous": 59203.32,
    "source": "https://fred.stlouisfed.org/series/CBBTCUSD"
   },
   {
@@ -61,9 +61,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-11-27",
-   "value": 3668.5,
-   "previous": 3535.8,
+   "date": "2026-11-30",
+   "value": 3677.9,
+   "previous": 3639.6,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
   },
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-11-27",
-   "value": 3606.49,
-   "previous": 3476.88,
+   "date": "2026-11-30",
+   "value": 3674.49,
+   "previous": 3606.49,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -85,22 +85,29 @@
    "unit": "",
    "decimals": 0,
    "change": "abs",
-   "date": "2026-11-26",
-   "value": 536,
-   "previous": 584,
-   "detail": "cs.AI 77 · cs.CL 74 · cs.CV 242 · cs.LG 143",
+   "date": "2026-11-30",
+   "value": 855,
+   "previous": 536,
+   "detail": "cs.AI 176 · cs.CL 119 · cs.CV 342 · cs.LG 218",
    "source": "https://arxiv.org/list/cs.AI/new"
   }
  ],
  "news": [
   {
+   "section": "科学",
+   "number": "500光年",
+   "label": "Barnard 68暗分子云距离地球的距离",
+   "title": "揭秘宇宙暗云Barnard 68",
+   "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"
+  },
+  {
    "section": "美股",
-   "number": "5.8%",
-   "label": "美国黑色星期五零售额同比增长幅度",
-   "title": "万事达卡数据：美国黑色星期五零售额同比增长5.8%",
-   "link": "https://jiande.is-a.si/us-market/news/2026/2026-11-28.html#news-2"
+   "number": "20%",
+   "label": "特斯拉股东可能要求的合并溢价比例",
+   "title": "特斯拉与 SpaceX 接近达成合并协议，股东可能要求 20% 溢价",
+   "link": "https://jiande.is-a.si/us-market/news/2026/2026-11-29.html#news-1"
   }
  ],
- "newsKey": "ai-25cd82e65ef5,ai-71513c522a1e,market-2026-11-28-1,market-2026-11-28-2,market-2026-11-28-3,market-2026-11-28-4,market-2026-11-28-5,science-464fd8f43bda,science-cd832302a269,science-d90eb4ed5db5",
- "updated": "2026-11-29T21:24:47+00:00"
+ "newsKey": "ai-ba7e4e05a7c0,ai-c3dd2d86a646,ai-dc72556617d1,ai-f85e2047fdfb,market-2026-11-29-1,market-2026-11-29-2,market-2026-11-29-3,market-2026-11-29-4,market-2026-11-29-5,science-0949e1dee1f0,science-44e8297f3604,science-696306cad3c8,science-cd832302a269,science-d90eb4ed5db5",
+ "updated": "2026-11-30T10:08:56+00:00"
 }
