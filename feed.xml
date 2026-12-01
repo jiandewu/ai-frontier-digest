@@ -5,34 +5,76 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 30 Nov 2026 03:58:00 -0500</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 22:08:00 -0500</lastBuildDate>
+<item>
+<title>AI科研动态：数据中心自修复与通用机器人</title>
+<link>https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/</link>
+<guid isPermaLink="false">3f98bd070266</guid>
+<pubDate>Mon, 30 Nov 2026 08:31:00 -0500</pubDate>
+<description>&lt;p&gt;总结了包括Google自修复数据中心、自动化电气工程及通用机器人研究等前沿AI科研进展。&lt;/p&gt;&lt;p&gt;★★★★★ · Import AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>智能体群（Agent Swarms）技术解析</title>
+<link>https://www.philschmid.de/what-are-agent-swarms</link>
+<guid isPermaLink="false">03fed3412250</guid>
+<pubDate>Mon, 30 Nov 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;介绍了通过并行运行多个独立的智能体（Agent）并配合验证机制来提升任务处理效率和准确性的技术架构。&lt;/p&gt;&lt;p&gt;★★★★ · Phil Schmid · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>组织中的AI应用鸿沟</title>
+<link>https://www.oneusefulthing.org/p/the-organizational-ai-gap</link>
+<guid isPermaLink="false">1aac4b3cae94</guid>
+<pubDate>Mon, 30 Nov 2026 17:03:00 -0500</pubDate>
+<description>&lt;p&gt;讨论了在多用户协作环境下，如何解决“单人模式”AI工具难以融入组织协作流程的问题。&lt;/p&gt;&lt;p&gt;★★★★ · One Useful Thing · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>后训练与开源模型的现状分析</title>
+<link>https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post</link>
+<guid isPermaLink="false">fc5f805c35b9</guid>
+<pubDate>Mon, 30 Nov 2026 09:15:00 -0500</pubDate>
+<description>&lt;p&gt;深入探讨了模型后训练（Post-training，指模型在大规模预训练后的微调阶段）及开源模型的最新进展。&lt;/p&gt;&lt;p&gt;★★★★ · Interconnects · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>物原科技发布物理模拟器TensorOrbit，加速物理智能演进</title>
 <link>https://www.qbitai.com/2026/11/513865.html</link>
 <guid isPermaLink="false">dc72556617d1</guid>
 <pubDate>Mon, 30 Nov 2026 01:34:00 -0500</pubDate>
-<description>&lt;p&gt;该模拟器能快速生成用于AI训练的物理环境，无需依赖传统仿真工具或真实设备，实现了AI自主进化的闭环训练。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;TensorOrbit是由物原科技开发的物理世界模拟器，旨在为具身智能提供高质量的训练环境。它通过图像或视频输入，在短时间内构建出具备物理真实感的交互沙盒，利用AI代理在其中进行大规模并行试错与自主学习，从而直接在机器人上部署技能。该技术解决了传统仿真中物理失真和场景重建繁琐的局限，显著提升了机器人学习效率。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI在数学领域取得进展，解决黎曼猜想相关难题</title>
 <link>https://www.qbitai.com/2026/11/513824.html</link>
 <guid isPermaLink="false">c3dd2d86a646</guid>
 <pubDate>Sun, 29 Nov 2026 22:49:00 -0500</pubDate>
-<description>&lt;p&gt;一家由华人创业者领导的公司利用AI在数学证明领域取得重要突破，展示了人工智能辅助解决顶级数学问题的潜力。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Axiom Math公司利用AI证明了扩展黎曼猜想（ERH）在全实数域和CM域上的成立，这是继Claude证明原版黎曼猜想后的又一数学突破。AI通过建立数学构造并对行列式进行双向估计，成功克服了在处理更广数域算术结构时的工具失效问题。这一成果展示了AI在数学推演领域的飞轮效应，正在深刻改变人类数学知识的生成模式。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Anthropic：利用AI修复18年前的服务器固件漏洞</title>
+<link>https://www.anthropic.com/research/server-firmware-vulnerability</link>
+<guid isPermaLink="false">eddfebd56ea9</guid>
+<pubDate>Sun, 29 Nov 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;Anthropic通过AI辅助分析发现了服务器固件中长达18年的安全漏洞，展示了AI在提升系统安全与修复遗留代码方面的潜力。&lt;/p&gt;&lt;p&gt;★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AISI技术综述：AI如何实现自我进化</title>
+<link>https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai</link>
+<guid isPermaLink="false">8e2fe3173dc2</guid>
+<pubDate>Sun, 29 Nov 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;介绍AI研发自动化及递归自我提升（RSI，即AI自行优化自身代码以加速研发），探讨其对AI发展速度的影响及监管建议。&lt;/p&gt;&lt;p&gt;★★★★ · AISI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>OpenAI发布AI安全准则倡议</title>
+<link>https://openai.com/index/people-must-remain-in-control-of-the-future</link>
+<guid isPermaLink="false">42e75c4eeacc</guid>
+<pubDate>Sun, 29 Nov 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;OpenAI提出建立共享的AI安全标准，旨在确保人类在AI能力提升过程中持续掌握控制权。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>关于Anthropic在密码分析领域研究的争议</title>
 <link>https://twitter.com/AndrewCurran_/status/2127127873802911864</link>
 <guid isPermaLink="false">f85e2047fdfb</guid>
 <pubDate>Sun, 29 Nov 2026 14:54:00 -0500</pubDate>
-<description>&lt;p&gt;探讨了关于Anthropic在理论密码分析领域宣称的重大进展，引发了社区对于AI在该领域实际能力的深入讨论。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>用户利用Claude辅助发现潜在矮行星</title>
-<link>https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate</link>
-<guid isPermaLink="false">ba7e4e05a7c0</guid>
-<pubDate>Sun, 29 Nov 2026 18:39:00 -0500</pubDate>
-<description>&lt;p&gt;展示了通过与大模型Claude协作进行科学数据分析，普通用户在天文学领域发现潜在新星体的案例，体现了AI辅助科学研究的作用。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic在Lattice Frontier Workshop上展示了理论密码分析领域的重大进展，引发了密码学界对现有安全假设稳定性的广泛担忧。该发现涉及格密码或相关算法的理论改进，虽然目前尚未形成对现有系统的直接攻击，但预示了传统加密体系正面临AI带来的严峻安全威胁。这警示业界需尽早开发基于下一代AI模型的新型加密系统，以应对未来潜在的计算风险。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>360 与北大研究揭示：AI 安全训练存在“刷分”现象</title>
