@@ -8,16 +8,16 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
+| ★★★★★ | [密码学界的重大突破：Claude内部模型通过Lean形式化验证](https://www.qbitai.com/2026/12/514115.html) | Claude的内部模型不仅展示了超强推理，更通过了Lean（一种形式化证明语言）对385个定理的自动验证。这意味着AI在后量子密码学的科研辅助领域迈出重要一步。 | 量子位 |
+| ★★★★★ | [GPT-6 Astra在高级别网络安全测试中取得突破](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) | 展示了GPT-6系列模型在极端复杂的网络安全测试环境（Zero Energy）中的表现。评估AI的网络攻击与防御能力对于理解未来AI安全风险至关重要。 | AISI |
 | ★★★★★ | [AI科研动态：数据中心自修复与通用机器人](https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/) | 总结了包括Google自修复数据中心、自动化电气工程及通用机器人研究等前沿AI科研进展。 | Import AI |
+| ★★★★ | [深度解析Gemini 4：Google DeepMind如何攻克工程化难题](https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/) | Google DeepMind工程师揭秘Gemini 4在处理实际工程任务上的学习逻辑。此内容有助于理解大模型如何从“对话”转向“执行复杂工程”。 | Latent Space |
+| ★★★★ | [CellGemma模型：利用AI加速癌症研究](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/) | Google DeepMind推出的CellGemma旨在预测细胞对药物的响应。这是AI在生物医疗交叉学科解决实际科学问题的典型案例。 | Google DeepMind |
+| ★★★★ | [澄清关于AI破解加密算法的谣言](https://www.argmin.net/p/cryptopocalypse) | 针对网络上流传的“AI公司正在破解现有加密协议”的传闻，文章进行了辟谣。这类讨论对关注数据安全与AI技术边界的读者具有科普意义。 | arg min |
+| ★★★★ | [阶跃星辰发布旗舰模型Step 5，兼顾高智力与低成本](https://www.qbitai.com/2026/12/514193.html) | 阶跃星辰发布的全新旗舰模型Step 5，在参数效率上取得显著进展，大幅降低了高质量内容生成的门槛。体现了国产模型在性能与能效比上的竞争态势。 | 量子位 |
 | ★★★★ | [智能体群（Agent Swarms）技术解析](https://www.philschmid.de/what-are-agent-swarms) | 介绍了通过并行运行多个独立的智能体（Agent）并配合验证机制来提升任务处理效率和准确性的技术架构。 | Phil Schmid |
 | ★★★★ | [组织中的AI应用鸿沟](https://www.oneusefulthing.org/p/the-organizational-ai-gap) | 讨论了在多用户协作环境下，如何解决“单人模式”AI工具难以融入组织协作流程的问题。 | One Useful Thing |
 | ★★★★ | [后训练与开源模型的现状分析](https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post) | 深入探讨了模型后训练（Post-training，指模型在大规模预训练后的微调阶段）及开源模型的最新进展。 | Interconnects |
-| ★★★★ | [物原科技发布物理模拟器TensorOrbit，加速物理智能演进](https://www.qbitai.com/2026/11/513865.html) | 该模拟器能快速生成用于AI训练的物理环境，无需依赖传统仿真工具或真实设备，实现了AI自主进化的闭环训练。 | 量子位 |
-| ★★★★ | [AI在数学领域取得进展，解决黎曼猜想相关难题](https://www.qbitai.com/2026/11/513824.html) | 一家由华人创业者领导的公司利用AI在数学证明领域取得重要突破，展示了人工智能辅助解决顶级数学问题的潜力。 | 量子位 |
-| ★★★★ | [Anthropic：利用AI修复18年前的服务器固件漏洞](https://www.anthropic.com/research/server-firmware-vulnerability) | Anthropic通过AI辅助分析发现了服务器固件中长达18年的安全漏洞，展示了AI在提升系统安全与修复遗留代码方面的潜力。 | Anthropic |
-| ★★★★ | [AISI技术综述：AI如何实现自我进化](https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai) | 介绍AI研发自动化及递归自我提升（RSI，即AI自行优化自身代码以加速研发），探讨其对AI发展速度的影响及监管建议。 | AISI |
-| ★★★★ | [OpenAI发布AI安全准则倡议](https://openai.com/index/people-must-remain-in-control-of-the-future) | OpenAI提出建立共享的AI安全标准，旨在确保人类在AI能力提升过程中持续掌握控制权。 | OpenAI |
-| ★★★★ | [关于Anthropic在密码分析领域研究的争议](https://twitter.com/AndrewCurran_/status/2127127873802911864) | 探讨了关于Anthropic在理论密码分析领域宣称的重大进展，引发了社区对于AI在该领域实际能力的深入讨论。 | Hacker News |
 
 <!-- latest:end -->
 
@@ -25,13 +25,13 @@
 
 <!-- archive:start -->
 
+- [2026-12-01](digest/2026/2026-12-01.md)：10 条精选
 - [2026-11-30](digest/2026/2026-11-30.md)：10 条精选
 - [2026-11-29](digest/2026/2026-11-29.md)：2 条精选
 - [2026-11-28](digest/2026/2026-11-28.md)：6 条精选
 - [2026-11-27](digest/2026/2026-11-27.md)：9 条精选
 - [2026-11-26](digest/2026/2026-11-26.md)：9 条精选
 - [2026-11-25](digest/2026/2026-11-25.md)：10 条精选
-- [2026-11-24](digest/2026/2026-11-24.md)：10 条精选
 - [2026-W48（11-23 至 11-29）](digest/2026/2026-W48.md)：10 条精选
 - [2026-W47（11-16 至 11-22）](digest/2026/2026-W47.md)：10 条精选
 - [2026-W46（11-09 至 11-15）](digest/2026/2026-W46.md)：10 条精选

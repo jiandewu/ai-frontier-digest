@@ -5,34 +5,104 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 30 Nov 2026 22:08:00 -0500</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 18:07:00 -0500</lastBuildDate>
+<item>
+<title>密码学界的重大突破：Claude内部模型通过Lean形式化验证</title>
+<link>https://www.qbitai.com/2026/12/514115.html</link>
+<guid isPermaLink="false">4fca3bdd09dd</guid>
+<pubDate>Mon, 30 Nov 2026 23:01:00 -0500</pubDate>
+<description>&lt;p&gt;Claude的内部模型不仅展示了超强推理，更通过了Lean（一种形式化证明语言）对385个定理的自动验证。这意味着AI在后量子密码学的科研辅助领域迈出重要一步。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-01.html"&gt;2026-12-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>GPT-6 Astra在高级别网络安全测试中取得突破</title>
+<link>https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date</link>
+<guid isPermaLink="false">5958704ca605</guid>
+<pubDate>Mon, 30 Nov 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;展示了GPT-6系列模型在极端复杂的网络安全测试环境（Zero Energy）中的表现。评估AI的网络攻击与防御能力对于理解未来AI安全风险至关重要。&lt;/p&gt;&lt;p&gt;★★★★★ · AISI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-01.html"&gt;2026-12-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>深度解析Gemini 4：Google DeepMind如何攻克工程化难题</title>
+<link>https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/</link>
+<guid isPermaLink="false">8b8a419f005f</guid>
+<pubDate>Tue, 01 Dec 2026 15:18:00 -0500</pubDate>
+<description>&lt;p&gt;Google DeepMind工程师揭秘Gemini 4在处理实际工程任务上的学习逻辑。此内容有助于理解大模型如何从“对话”转向“执行复杂工程”。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-01.html"&gt;2026-12-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CellGemma模型：利用AI加速癌症研究</title>
+<link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</link>
+<guid isPermaLink="false">32f300015a90</guid>
+<pubDate>Tue, 01 Dec 2026 12:01:00 -0500</pubDate>
+<description>&lt;p&gt;Google DeepMind推出的CellGemma旨在预测细胞对药物的响应。这是AI在生物医疗交叉学科解决实际科学问题的典型案例。&lt;/p&gt;&lt;p&gt;★★★★ · Google DeepMind · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-01.html"&gt;2026-12-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>澄清关于AI破解加密算法的谣言</title>
+<link>https://www.argmin.net/p/cryptopocalypse</link>
+<guid isPermaLink="false">e7c9060d79bd</guid>
+<pubDate>Tue, 01 Dec 2026 10:29:00 -0500</pubDate>
+<description>&lt;p&gt;针对网络上流传的“AI公司正在破解现有加密协议”的传闻，文章进行了辟谣。这类讨论对关注数据安全与AI技术边界的读者具有科普意义。&lt;/p&gt;&lt;p&gt;★★★★ · arg min · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-01.html"&gt;2026-12-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>阶跃星辰发布旗舰模型Step 5，兼顾高智力与低成本</title>
+<link>https://www.qbitai.com/2026/12/514193.html</link>
+<guid isPermaLink="false">492bc18c8a32</guid>
+<pubDate>Tue, 01 Dec 2026 04:39:00 -0500</pubDate>
+<description>&lt;p&gt;阶跃星辰发布的全新旗舰模型Step 5，在参数效率上取得显著进展，大幅降低了高质量内容生成的门槛。体现了国产模型在性能与能效比上的竞争态势。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-01.html"&gt;2026-12-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>编码能力已解决，软件工程未来向何处去？</title>
+<link>https://simonwillison.net/2026/Nov/29/lennys-podcast/</link>
+<guid isPermaLink="false">bac68c4c09ff</guid>
+<pubDate>Sun, 29 Nov 2026 18:58:00 -0500</pubDate>
+<description>&lt;p&gt;软件工程师Simon Willison探讨了随着AI编码代理的普及，编程作为一项技能的本质变化。对于关注AI对就业市场及开发流程影响的读者来说，这篇对话提供了关于“经验丰富工程师”核心价值的深度思考。&lt;/p&gt;&lt;p&gt;★★★★ · Simon Willison · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-01.html"&gt;2026-12-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Google Antigravity：实现科学文献的数据集化与验证</title>
+<link>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</link>
+<guid isPermaLink="false">6c1f442dff00</guid>
+<pubDate>Tue, 01 Dec 2026 11:58:00 -0500</pubDate>
+<description>&lt;p&gt;Google推出的工具旨在自动处理科学论文，将其转化为结构化数据集并验证引用准确性。极大提升了科研人员处理海量文献的效率。&lt;/p&gt;&lt;p&gt;★★★ · Google DeepMind · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-01.html"&gt;2026-12-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>OpenAI与AWS扩大合作伙伴关系，加速企业AI落地</title>
+<link>https://openai.com/index/openai-aws-reinvent-2026</link>
+<guid isPermaLink="false">574d73863e27</guid>
+<pubDate>Tue, 01 Dec 2026 11:30:00 -0500</pubDate>
+<description>&lt;p&gt;双方深化合作，重点在于利用AI增强企业的网络安全防御能力并促进AI落地生产。这是大模型公司与云厂商在企业级市场进一步整合的标志。&lt;/p&gt;&lt;p&gt;★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-01.html"&gt;2026-12-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Claude与GPT prompt缓存机制对比：停顿成本分析</title>
+<link>https://www.requesty.ai/blog/claude-5-minute-prompt-cache</link>
+<guid isPermaLink="false">a20805e4e2a8</guid>
+<pubDate>Tue, 01 Dec 2026 11:27:00 -0500</pubDate>
+<description>&lt;p&gt;深入分析了不同平台在提示词缓存（Prompt Cache）机制下的性能差异与成本开销。对于通过API进行开发应用的开发者，这是优化成本的关键知识。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-01.html"&gt;2026-12-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>AI科研动态：数据中心自修复与通用机器人</title>
 <link>https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/</link>
 <guid isPermaLink="false">3f98bd070266</guid>
 <pubDate>Mon, 30 Nov 2026 08:31:00 -0500</pubDate>
-<description>&lt;p&gt;总结了包括Google自修复数据中心、自动化电气工程及通用机器人研究等前沿AI科研进展。&lt;/p&gt;&lt;p&gt;★★★★★ · Import AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;WorldLeague 是一个用于测试 AI 系统在模拟环境中控制机器人能力的基准测试，涵盖了导航、操作和场景管理等任务。该测试通过量化模型在仿真任务中的表现，揭示了当前模型在物理世界交互方面的挑战。由于机器人技术是通往通用人工智能的关键前沿，此类研究对于评估 AI 协助科学探索的潜力至关重要。&lt;/p&gt;&lt;p&gt;★★★★★ · Import AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>智能体群（Agent Swarms）技术解析</title>
 <link>https://www.philschmid.de/what-are-agent-swarms</link>
 <guid isPermaLink="false">03fed3412250</guid>
 <pubDate>Mon, 30 Nov 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;介绍了通过并行运行多个独立的智能体（Agent）并配合验证机制来提升任务处理效率和准确性的技术架构。&lt;/p&gt;&lt;p&gt;★★★★ · Phil Schmid · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Agent Swarms（智能体群）是一种让多个 AI 智能体像团队一样协同工作的方法，而非仅依赖单一的调度器。这种方式通过共享消息板、并行处理子任务以及引入独立验证器来减少错误，从而解决单个上下文窗口无法处理的大规模或复杂任务。虽然这能显著提高处理复杂项目的效率，但也会带来更高的算力和 Token 消耗。&lt;/p&gt;&lt;p&gt;★★★★ · Phil Schmid · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>组织中的AI应用鸿沟</title>
 <link>https://www.oneusefulthing.org/p/the-organizational-ai-gap</link>
 <guid isPermaLink="false">1aac4b3cae94</guid>
 <pubDate>Mon, 30 Nov 2026 17:03:00 -0500</pubDate>
-<description>&lt;p&gt;讨论了在多用户协作环境下，如何解决“单人模式”AI工具难以融入组织协作流程的问题。&lt;/p&gt;&lt;p&gt;★★★★ · One Useful Thing · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;文章探讨了 AI 从“单机技术”向“多人协作”模式转型时，在组织内部遇到的管理挑战。目前的 AI 模型虽能高效完成个人工作，却缺乏对社会关系、层级结构和团队协作规范的敏锐度，这导致 AI 加入团队时常会产生误解或冲突。企业目前亟需建立将 AI 作为辅助团队成员或共享基础设施的有效机制，以发挥其实际的组织价值。&lt;/p&gt;&lt;p&gt;★★★★ · One Useful Thing · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>后训练与开源模型的现状分析</title>
 <link>https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post</link>
 <guid isPermaLink="false">fc5f805c35b9</guid>
 <pubDate>Mon, 30 Nov 2026 09:15:00 -0500</pubDate>
-<description>&lt;p&gt;深入探讨了模型后训练（Post-training，指模型在大规模预训练后的微调阶段）及开源模型的最新进展。&lt;/p&gt;&lt;p&gt;★★★★ · Interconnects · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;本文总结了关于 AI 模型后训练（post-training）与开源生态的最新研究趋势，特别是 RLVR（强化学习验证奖励）技术的兴起。作者指出，AI 研发正从简单的流程转向高度依赖后训练，并探讨了如何设计更有效的协同环境和科研流程。这些研究对于理解当前 AI 技术快速迭代及构建健康的开源经济模型具有重要参考价值。&lt;/p&gt;&lt;p&gt;★★★★ · Interconnects · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>物原科技发布物理模拟器TensorOrbit，加速物理智能演进</title>
@@ -53,21 +123,21 @@
 <link>https://www.anthropic.com/research/server-firmware-vulnerability</link>
 <guid isPermaLink="false">eddfebd56ea9</guid>
 <pubDate>Sun, 29 Nov 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;Anthropic通过AI辅助分析发现了服务器固件中长达18年的安全漏洞，展示了AI在提升系统安全与修复遗留代码方面的潜力。&lt;/p&gt;&lt;p&gt;★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一个关于利用 AI 模型发现长达 18 年之久的服务器固件（EDK II）安全漏洞的案例。该 AI 通过深入分析代码逻辑和执行路径，在无需预先标记或人类指导的情况下识别出了被传统 fuzzing 工具忽略的编码错误。此案例表明，AI 能显著提升发现深层安全隐患的速度，但同时也意味着攻击者利用同类技术进行破坏的风险也在同步增长。&lt;/p&gt;&lt;p&gt;★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AISI技术综述：AI如何实现自我进化</title>
 <link>https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai</link>
 <guid isPermaLink="false">8e2fe3173dc2</guid>
 <pubDate>Sun, 29 Nov 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;介绍AI研发自动化及递归自我提升（RSI，即AI自行优化自身代码以加速研发），探讨其对AI发展速度的影响及监管建议。&lt;/p&gt;&lt;p&gt;★★★★ · AISI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;该文章介绍了 AI 公司如何利用 AI 智能体来加速自身的研究开发（AI R&amp;amp;D 自动化），从而形成潜在的“递归自我改进”反馈循环。随着 AI 接管越来越多的实验和编码工作，研发效率得以显著提升，但也带来了如何监督 AI 生成成果及保持人类控制权的挑战。目前，这种自动化的程度及其对未来技术进步的影响仍存在较大的不确定性。&lt;/p&gt;&lt;p&gt;★★★★ · AISI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>OpenAI发布AI安全准则倡议</title>
 <link>https://openai.com/index/people-must-remain-in-control-of-the-future</link>
 <guid isPermaLink="false">42e75c4eeacc</guid>
 <pubDate>Sun, 29 Nov 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;OpenAI提出建立共享的AI安全标准，旨在确保人类在AI能力提升过程中持续掌握控制权。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI 核心领导层强调在开发超级智能时，必须确保人类始终掌握决策控制权并保持核心价值。他们建议行业建立共同的安全标准，以阈值衡量能力进步，并重点关注 AI 系统在跨越门槛时的可监控性。这种观点主张通过竞争与行业协作平衡商业利益与社会安全，旨在防止因技术失控而丧失人类的未来主导权。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>关于Anthropic在密码分析领域研究的争议</title>
@@ -726,76 +796,6 @@
 <guid isPermaLink="false">695d1f9a1cf6</guid>
 <pubDate>Tue, 17 Nov 2026 19:17:00 -0500</pubDate>
 <description>&lt;p&gt;AI Overviews 是 Google 在搜索结果页顶部呈现的 AI 生成式摘要，旨在直接回答用户查询。研究显示，该功能会导致用户点击外部网站的比例下降约 40%，因为用户更倾向于在搜索结果页内直接获取答案。尽管出现了针对 AI 的优化策略 GEO，但目前尚无法完全弥补流量流失的现象。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-18.html"&gt;2026-11-18 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>OpenAI 发布 GPT-6.2 Astra 与 Sol 模型</title>
-<link>https://openai.com/index/introducing-gpt-6-2-astra-sol</link>
-<guid isPermaLink="false">549a77347d5e</guid>
-<pubDate>Tue, 17 Nov 2026 12:45:00 -0500</pubDate>
-<description>&lt;p&gt;新款模型显著提升了代码编写、计算机操作及职业领域任务的处理能力，同时通过优化架构降低了调用成本。&lt;/p&gt;&lt;p&gt;★★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-17.html"&gt;2026-11-17 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Datasette Lite：在浏览器中运行完整的数据分析应用</title>
-<link>https://simonwillison.net/2026/Nov/17/datasette-lite/</link>
-<guid isPermaLink="false">5b158888670a</guid>
-<pubDate>Tue, 17 Nov 2026 11:48:00 -0500</pubDate>
-<description>&lt;p&gt;Datasette Lite 是一个可以在浏览器中直接运行 Python 应用 Datasette 的工具，它利用 WebAssembly 和 Pyodide 在客户端执行代码。新版本通过引入 Service Workers 拦截网页请求，使得在浏览器内模拟服务器行为成为可能，解决了此前因无法处理 JS 和 CSS 资源导致的局限。这一技术的进步让开发者无需架设真实服务器，即可快速演示功能或复现 Bug。&lt;/p&gt;&lt;p&gt;★★★★ · Simon Willison · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-17.html"&gt;2026-11-17 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI 时代下理论物理学家的处境</title>
-<link>https://www.understandingai.org/p/i-spoke-to-seven-physics-experts</link>
-<guid isPermaLink="false">73ac28f302b9</guid>
-<pubDate>Tue, 17 Nov 2026 09:51:00 -0500</pubDate>
-<description>&lt;p&gt;物理学家 Suvrat Raju 等人通过 TheoPhysEval 基准测试发现，前沿 AI 模型（如 GPT-6 Astra）已能解决绝大多数理论物理计算问题。AI 在此领域的应用极大地加速了公式推导和文献检索，甚至能识别出人类专家解题时的细微逻辑错误。然而，物理学研究中定义问题往往比计算本身更难，且科学发现仍依赖于实验验证，AI 目前更多是在辅助计算而非取代理论思考。&lt;/p&gt;&lt;p&gt;★★★★ · Understanding AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-17.html"&gt;2026-11-17 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>李飞飞团队正式加入 AMD</title>
-<link>https://www.qbitai.com/2026/11/510695.html</link>
-<guid isPermaLink="false">83b8de21dbff</guid>
-<pubDate>Tue, 17 Nov 2026 09:15:00 -0500</pubDate>
-<description>&lt;p&gt;AMD 以 82 亿美元全股票交易正式收购了李飞飞联合创办的空间智能公司 World Labs。此举旨在将 World Labs 的 Atlas 世界模型技术与 AMD 的高性能计算硬件深度融合，通过软硬一体化加速物理 AI 及机器人的落地。对于 AMD 而言，这不仅是布局未来数万亿美元的物理 AI 市场，也是在算力生态层面构建对抗英伟达的重要筹码。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-17.html"&gt;2026-11-17 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>法律专用 AI 模型 Astra for Law 正式上线</title>
-<link>https://openai.com/index/astra-law-6-2</link>
-<guid isPermaLink="false">0604bc2b50fc</guid>
-<pubDate>Mon, 16 Nov 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;Astra for Law 在 24 个法律领域的评估中表现领先，标志着 AI 在专业垂直领域（Legal Intelligence）的深度应用取得了实质突破。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-17.html"&gt;2026-11-17 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Cloudflare 转型布局 System One 模型</title>
-<link>https://latent.space/p/cloudflare/</link>
-<guid isPermaLink="false">af19957a97c2</guid>
-<pubDate>Tue, 17 Nov 2026 10:00:00 -0500</pubDate>
-<description>&lt;p&gt;Cloudflare 宣布进军 AI 模型领域并自称“Neolab”，通过构建名为 System One 的高效模型（如 Clef 和 Clairic）来处理特定任务。这些模型受 TypeSafe AI 的 Jev 启发，旨在以极低延迟处理结构化提取等任务，从而减少对大型语言模型（LLM）的过度依赖。该举措不仅降低了 AI 操作风险，也为 Cloudflare 提供了更具成本效益的边缘 AI 计算方案。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-17.html"&gt;2026-11-17 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>李沐领衔的 Aimotion：致力于产业级世界模型</title>
-<link>https://www.qbitai.com/2026/11/510688.html</link>
-<guid isPermaLink="false">2991c89a7760</guid>
-<pubDate>Tue, 17 Nov 2026 06:40:00 -0500</pubDate>
-<description>&lt;p&gt;李沐以联合创始人兼 CTO 身份加盟 Aimotion，并计划与他创立的另一家公司 Boson AI 合作开发“产业级世界模型”。该技术旨在对企业的商业规则和决策逻辑建模，实现复杂场景的推演与规划，从而让智能体（Agent）能从被动问答转向自主执行销售业务。其核心目标是将 AI 从营销辅助工具转化为能直接创造收益的智能商业系统。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-17.html"&gt;2026-11-17 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Claude Code 团队谈 AI 代码验证机制</title>
-<link>https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/</link>
-<guid isPermaLink="false">069078b2b4e3</guid>
-<pubDate>Tue, 17 Nov 2026 05:20:00 -0500</pubDate>
-<description>&lt;p&gt;Claude Code 团队通过端到端（E2E）、属性测试和差异测试构建自动验证机制，确保 AI 编写的代码质量。这种验证循环赋予了 AI 独立测试和自我修正的能力，大幅提升了并行开发效率。由于 AI 能够快速生成和运行这些测试代码，开发团队可以更频繁地进行烟雾测试，从而将人类审核的重点转移到更复杂的问题上。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-17.html"&gt;2026-11-17 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Perplexity 营收增长强劲，年化收入突破 10 亿美元</title>
-<link>https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026/</link>
-<guid isPermaLink="false">a909c419b8fa</guid>
-<pubDate>Tue, 17 Nov 2026 04:24:00 -0500</pubDate>
-<description>&lt;p&gt;Perplexity 是一家提供 AI 搜索和 Agent 服务的平台，近期其年度营收运行率突破 10 亿美元。它通过不断推出如 Computer（自动化助手）和 Frontier Research（研究实验室）等功能扩展业务，并利用 agent 驱动的优化技术提升计算效率。尽管其市场估值随收入增长显著提升，但该领域仍面临关于单位经济效益和推理成本的挑战。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-17.html"&gt;2026-11-17 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Gamer：通用的视觉-语言-动作游戏智能体模型</title>
-<link>https://huggingface.co/papers/2611.18397</link>
-<guid isPermaLink="false">1711dfbcefcd</guid>
-<pubDate>Sun, 15 Nov 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;Gamer 是一个专为长周期复杂任务设计的通用视觉-语言-动作基础模型，适用于 2D 界面和 3D 游戏环境。它通过在大规模键盘和鼠标交互数据上进行预训练，并结合“稀疏思考”指令微调来降低冗余计算，从而实现高效的实时推理。该模型旨在通过统一的架构处理数字和物理世界的交互，验证了通过大规模人类操作轨迹学习复杂技能的可行性。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-17.html"&gt;2026-11-17 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
