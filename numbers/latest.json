@@ -6,9 +6,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-11-25",
-   "value": 7182.78,
-   "previous": 7201.09,
+   "date": "2026-11-30",
+   "value": 7344.73,
+   "previous": 7297.49,
    "source": "https://fred.stlouisfed.org/series/SP500"
   },
   {
@@ -28,9 +28,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-11-29",
-   "value": 60034.78,
-   "previous": 59203.32,
+   "date": "2026-11-30",
+   "value": 59340.39,
+   "previous": 60034.78,
    "source": "https://fred.stlouisfed.org/series/CBBTCUSD"
   },
   {
@@ -39,9 +39,9 @@
    "unit": "",
    "decimals": 4,
    "change": "abs",
-   "date": "2026-11-20",
-   "value": 6.677,
-   "previous": 6.6665,
+   "date": "2026-11-23",
+   "value": 6.6643,
+   "previous": 6.677,
    "source": "https://fred.stlouisfed.org/series/DEXCHUS"
   },
   {
@@ -62,8 +62,8 @@
    "decimals": 0,
    "change": "pct",
    "date": "2026-11-30",
-   "value": 3677.9,
-   "previous": 3639.6,
+   "value": 3657.2,
+   "previous": 3665.8,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
   },
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-11-30",
-   "value": 3674.49,
-   "previous": 3606.49,
+   "date": "2026-12-01",
+   "value": 3651.21,
+   "previous": 3674.49,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -94,20 +94,20 @@
  ],
  "news": [
   {
-   "section": "科学",
-   "number": "500光年",
-   "label": "Barnard 68暗分子云距离地球的距离",
-   "title": "揭秘宇宙暗云Barnard 68",
-   "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"
+   "section": "AI",
+   "number": "18年",
+   "label": "AI发现的服务器固件安全漏洞时长",
+   "title": "Anthropic：利用AI修复18年前的服务器固件漏洞",
+   "link": "https://www.anthropic.com/research/server-firmware-vulnerability"
   },
   {
    "section": "美股",
    "number": "20%",
-   "label": "特斯拉股东可能要求的合并溢价比例",
+   "label": "特斯拉股东可能要求的合并溢价",
    "title": "特斯拉与 SpaceX 接近达成合并协议，股东可能要求 20% 溢价",
    "link": "https://jiande.is-a.si/us-market/news/2026/2026-11-29.html#news-1"
   }
  ],
- "newsKey": "ai-ba7e4e05a7c0,ai-c3dd2d86a646,ai-dc72556617d1,ai-f85e2047fdfb,market-2026-11-29-1,market-2026-11-29-2,market-2026-11-29-3,market-2026-11-29-4,market-2026-11-29-5,science-0949e1dee1f0,science-44e8297f3604,science-696306cad3c8,science-cd832302a269,science-d90eb4ed5db5",
- "updated": "2026-11-30T10:08:56+00:00"
+ "newsKey": "ai-03fed3412250,ai-1aac4b3cae94,ai-3f98bd070266,ai-42e75c4eeacc,ai-8e2fe3173dc2,ai-c3dd2d86a646,ai-dc72556617d1,ai-eddfebd56ea9,ai-f85e2047fdfb,ai-fc5f805c35b9,market-2026-11-29-1,market-2026-11-29-2,market-2026-11-29-3,market-2026-11-29-4,market-2026-11-29-5,science-3e9a06f79aba,science-643e6ed98ab8,science-66740861c05c,science-e96a2bd9c406",
+ "updated": "2026-12-01T04:00:40+00:00"
 }
