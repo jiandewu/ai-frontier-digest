@@ -17,9 +17,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-11-27",
-   "value": 24129.5,
-   "previous": 23585.8,
+   "date": "2026-12-01",
+   "value": 24800.05,
+   "previous": 24479.21,
    "source": "https://fred.stlouisfed.org/series/NASDAQCOM"
   },
   {
@@ -28,9 +28,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-11-30",
-   "value": 59340.39,
-   "previous": 60034.78,
+   "date": "2026-12-01",
+   "value": 59737.36,
+   "previous": 59340.39,
    "source": "https://fred.stlouisfed.org/series/CBBTCUSD"
   },
   {
@@ -50,9 +50,9 @@
    "unit": "$",
    "decimals": 2,
    "change": "abs",
-   "date": "2026-11-23",
-   "value": 3.642,
-   "previous": 3.805,
+   "date": "2026-11-30",
+   "value": 3.505,
+   "previous": 3.642,
    "source": "https://fred.stlouisfed.org/series/GASREGW"
   },
   {
@@ -61,9 +61,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-11-30",
-   "value": 3657.2,
-   "previous": 3665.8,
+   "date": "2026-12-02",
+   "value": 3660.2,
+   "previous": 3627.7,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
   },
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-01",
-   "value": 3651.21,
-   "previous": 3674.49,
+   "date": "2026-12-02",
+   "value": 3667.76,
+   "previous": 3653.22,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -85,29 +85,36 @@
    "unit": "",
    "decimals": 0,
    "change": "abs",
-   "date": "2026-11-30",
-   "value": 855,
-   "previous": 536,
-   "detail": "cs.AI 176 · cs.CL 119 · cs.CV 342 · cs.LG 218",
+   "date": "2026-12-02",
+   "value": 699,
+   "previous": 855,
+   "detail": "cs.AI 151 · cs.CL 67 · cs.CV 292 · cs.LG 189",
    "source": "https://arxiv.org/list/cs.AI/new"
   }
  ],
  "news": [
   {
    "section": "AI",
-   "number": "18年",
-   "label": "AI发现的服务器固件安全漏洞时长",
-   "title": "Anthropic：利用AI修复18年前的服务器固件漏洞",
-   "link": "https://www.anthropic.com/research/server-firmware-vulnerability"
+   "number": "385",
+   "label": "通过Lean自动验证的定理数量",
+   "title": "密码学界的重大突破：Claude内部模型通过Lean形式化验证",
+   "link": "https://www.qbitai.com/2026/12/514115.html"
+  },
+  {
+   "section": "科学",
+   "number": "2℃",
+   "label": "地球气温持续一周超过工业化前的升高幅度",
+   "title": "地球首次经历连续一周气温升高超过2℃",
+   "link": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/"
   },
   {
    "section": "美股",
    "number": "20%",
-   "label": "特斯拉股东可能要求的合并溢价",
+   "label": "特斯拉股东可能要求的合并溢价比例",
    "title": "特斯拉与 SpaceX 接近达成合并协议，股东可能要求 20% 溢价",
    "link": "https://jiande.is-a.si/us-market/news/2026/2026-11-29.html#news-1"
   }
  ],
- "newsKey": "ai-03fed3412250,ai-1aac4b3cae94,ai-3f98bd070266,ai-42e75c4eeacc,ai-8e2fe3173dc2,ai-c3dd2d86a646,ai-dc72556617d1,ai-eddfebd56ea9,ai-f85e2047fdfb,ai-fc5f805c35b9,market-2026-11-29-1,market-2026-11-29-2,market-2026-11-29-3,market-2026-11-29-4,market-2026-11-29-5,science-3e9a06f79aba,science-643e6ed98ab8,science-66740861c05c,science-e96a2bd9c406",
- "updated": "2026-12-01T04:00:40+00:00"
+ "newsKey": "ai-32f300015a90,ai-492bc18c8a32,ai-4fca3bdd09dd,ai-574d73863e27,ai-5958704ca605,ai-6c1f442dff00,ai-8b8a419f005f,ai-a20805e4e2a8,ai-bac68c4c09ff,ai-e7c9060d79bd,market-2026-11-29-1,market-2026-11-29-2,market-2026-11-29-3,market-2026-11-29-4,market-2026-11-29-5,science-144d751fb6b7,science-23bd22a2b10b,science-2625f6cde36f,science-37c3ac82dcf1,science-d667743aa135,science-da3fa101772c,science-e44cd33d347d,science-eb49aa0396cf",
+ "updated": "2026-12-02T11:58:41+00:00"
 }
