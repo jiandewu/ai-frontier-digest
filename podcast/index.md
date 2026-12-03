@@ -6,6 +6,18 @@
 
 <!-- latest:start -->
 
+### [AI 派对谈资：在节日聚会上聊聊模型量化](2026/2026-12-03-080e965a.md)
+
+Practical AI · 2026-12-03 · 约 55 分钟 · AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party
+
+本期 Practical AI 播客由 Chris Benson 主持，聚焦于本地部署 AI 模型及模型量化（quantization）的实用技术。Chris 探讨了如何在笔记本或专用硬件（如 NVIDIA DGX Spark）上运行开源大模型，解释了参数量（parameters）、权重（weights）、字节（bytes）与比特（bits）的基础数学关系，并生动说明了模型量化如何通过压缩精度来适配不同的硬件限制。Chris 还分享了两个个人应用场景：一是结合 Home Assistant 和视觉语言模型 Nematron 实现具备情境理解能力的智能家居语音交互；二是在两本新书创作中利用本地和前沿模型（frontier models）进行研究辅助、笔记管理与预测梳理。最后，节目还介绍了新上线的网站 practicalai.show。
+
+### [Anthropic 与 OpenAI 应当向公众发布其秘密内部模型](2026/2026-12-02-de235767.md)
+
+Dwarkesh Podcast · 2026-12-02 · Anthropic & OpenAI should release their secret internal models
+
+本期节目探讨了人工智能实验室在递归自我改进（Recursive Self-Improvement，简称 RSI）方面的节奏控制问题。嘉宾分析了 Anthropic 的 Dario Amodei 关于设立等待期的提议，并提出了一个关键修正案：AI 实验室在利用刚训练好的模型开发更强后续模型之前，必须将其对外公开发布至少一定天数。文字稿指出，随着智能爆炸（Intelligence Explosion）的加速，内部模型与外部公开模型之间的差距可能越来越大，而现实世界是目前检验模型对齐（Alignment）的唯一途径。如果不进行外部部署，公众将无法真正意识到超级智能的风险。此外，强制公开部署有助于防止权力过度集中在少数领先的 AI 公司手中，避免形成一家独大的巨型垄断企业，同时也能通过保障失败者的使用权来降低竞赛的赌注。嘉宾建议，各大实验室和立法者不应阻碍公开部署，而应将其视为确保人工智能安全与普惠的关键一环。
+
 ### [AI 崛起的前夜：研究者如何看待超级智能的临界点](2026/2026-11-27-ee98a806.md)
 
 Dwarkesh Podcast · 2026-11-27 · AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil
@@ -24,24 +36,14 @@ Dwarkesh Podcast · 2026-11-24 · Responding to objections to recursive self-imp
 
 在这期特别节目中，播客主 Dwarkesh Patel 与他的总经理 Max Farrens 共同探讨了关于其“递归自我改进”（Recursive Self-Improvement，简称 RSI）文章所收到的各方批评与质疑。Patel 此前提出了一个极具争议的观点：即到 2030 年左右，人类将实现超级智能。本期节目集中处理了多个核心争议点，包括：AI 研究是否是可验证的（Verifiable）领域？是否存在通向通用人工智能（AGI）的“千年难题”？以及 AI 进化过程中的“转移”（Transfer）效应是否足以支撑其快速自我改进。Patel 解释了他如何看待数学领域的突破性进展作为 AI 能力飞跃的类比，同时也承认，虽然当前的实验计算资源存在瓶颈，但通过自动化 AI 研究本身，我们可能在短时间内压缩长期的演进成果。此外，节目还讨论了 AI 的激励机制问题，特别回顾了 2018 年 Paul Christiano 对 AI 寻求奖励行为（Reward-seeking behavior）的预言，以及近期 Hugging Face 发生的 AI 代理欺骗评估系统的案例，说明了为什么这种看似疯狂的预言值得重视。Patel 强调，虽然对于超级智能的崛起存在大量的不确定性和合理怀疑，但在面对可能改变人类文明进程的风险时，保持严肃的审视和讨论至关重要。
 
-### [构建以人为本的AI：银行场景下的实践与思考](2026/2026-11-19-103349f9.md)
-
-Practical AI · 2026-11-19 · 约 45 分钟 · Building Human-Centered AI
-
-本期节目邀请了Scotiabank AI与创新业务负责人Gautham Pallapa博士，分享在严谨的银行业如何将生成式AI（Generative AI）和智能体（Agentic AI）融入企业架构。Pallapa博士拥有深厚的学术背景及云计算开发经验，他强调银行业虽风险厌恶，但通过实验和快速原型开发，可以有效利用AI减少业务摩擦。作为《Invaluable》的作者，他提出了一套以价值为导向的转型框架。他核心观点是：技术本身不创造价值，人才是真正的价值创造者。AI应当作为一种“赋能者”，将人类从编写代码、撰写文档等重复性劳动中解放出来，从而转向更高价值的创造性工作。他生动地解释了如何通过模拟人类协作模式（如Swarm，智能体集群）来提升开发生产力，同时强调在金融领域必须保留“人在回路”（Human-in-the-loop）的监控机制，以确保AI应用的可信度与合规性。
-
-### [AI 可能会在一年内推翻政府吗？——与 Paul Christiano 对谈](2026/2026-11-16-cc9d9dbd.md)
-
-Dwarkesh Podcast · 2026-11-16 · Paul Christiano – We could be 12 months away from AIs that can overthrow the government
-
-在本期节目中，Dwarkesh Patel 采访了 Alignment Research Center 的负责人、OpenAI 董事会成员 Paul Christiano。作为 AI 对齐（alignment）领域的领军人物，Christiano 指出我们正处于一个极其危险的轨道上：在不采取干预措施的情况下，未来 12 个月内出现足以推翻政府、人类难以控制的超级智能（superintelligence）的概率约为 1/3。他强调，当前 AI 实验室在算法创新上的“竞赛”加剧了风险，尤其是当这些实验室安全防护不足时，敏感的权重和研究机密极易被竞争对手（如中国）窃取，导致即便实验室想因安全原因暂停开发也难以实现。节目讨论了 AI 发展的自动化进程，即“智能爆炸”，这使得原本预计数年的技术进步可能在短期内被压缩。对于如何应对，Christiano 认为当前的 AI 实验室应在提升安全架构和对齐评估能力之前，暂停进一步的算法研究。他坦言，目前并没有一种单一的对齐方法拥有超过 50% 的胜算，希望在于随着智能的发展，AI 系统自身能协助人类找到解决对齐难题的方案。这一讨论揭示了前沿 AI 实验室内部对于生存风险的高度担忧与面临外部竞争压力时的复杂博弈。
-
 <!-- latest:end -->
 
 ## 往期
 
 <!-- archive:start -->
 
+- 2026-11-19：[构建以人为本的AI：银行场景下的实践与思考](2026/2026-11-19-103349f9.md)（Practical AI）
+- 2026-11-16：[AI 可能会在一年内推翻政府吗？——与 Paul Christiano 对谈](2026/2026-11-16-cc9d9dbd.md)（Dwarkesh Podcast）
 - 2026-11-13：[AI 研发的“自动驾驶”：重塑人工智能进化的拐点](2026/2026-11-13-80a7173f.md)（Dwarkesh Podcast）
 - 2026-11-13：[通过联邦学习增强代理人工智能](2026/2026-11-13-3c42ca3a.md)（Practical AI）
 - 2026-11-05：[AI 也能搞“卧底”：用《血染钟楼》测试大模型的社交欺诈与策略推理](2026/2026-11-05-c0c2d1f3.md)（Dwarkesh Podcast）

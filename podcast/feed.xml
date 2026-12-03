@@ -5,7 +5,21 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/podcast/</link>
 <description>英文播客的中文导读：嘉宾是谁、聊了什么、值不值得听。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 27 Nov 2026 16:39:00 -0500</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 10:19:00 -0500</lastBuildDate>
+<item>
+<title>AI 派对谈资：在节日聚会上聊聊模型量化</title>
+<link>https://jiande.is-a.si/ai-frontier-digest/podcast/2026/2026-12-03-080e965a.html</link>
+<guid isPermaLink="false">podcast-080e965a87b6</guid>
+<pubDate>Thu, 03 Dec 2026 10:19:00 -0500</pubDate>
+<description>&lt;p&gt;本期 Practical AI 播客由 Chris Benson 主持，聚焦于本地部署 AI 模型及模型量化（quantization）的实用技术。Chris 探讨了如何在笔记本或专用硬件（如 NVIDIA DGX Spark）上运行开源大模型，解释了参数量（parameters）、权重（weights）、字节（bytes）与比特（bits）的基础数学关系，并生动说明了模型量化如何通过压缩精度来适配不同的硬件限制。Chris 还分享了两个个人应用场景：一是结合 Home Assistant 和视觉语言模型 Nematron 实现具备情境理解能力的智能家居语音交互；二是在两本新书创作中利用本地和前沿模型（frontier models）进行研究辅助、笔记管理与预测梳理。最后，节目还介绍了新上线的网站 practicalai.show。&lt;/p&gt;&lt;p&gt;Practical AI · 2026-12-03 · 约 55 分钟 · &lt;a href="https://share.transistor.fm/s/1d32ae52"&gt;收听原节目&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Anthropic 与 OpenAI 应当向公众发布其秘密内部模型</title>
+<link>https://jiande.is-a.si/ai-frontier-digest/podcast/2026/2026-12-02-de235767.html</link>
+<guid isPermaLink="false">podcast-de23576704ff</guid>
+<pubDate>Thu, 03 Dec 2026 10:19:00 -0500</pubDate>
+<description>&lt;p&gt;本期节目探讨了人工智能实验室在递归自我改进（Recursive Self-Improvement，简称 RSI）方面的节奏控制问题。嘉宾分析了 Anthropic 的 Dario Amodei 关于设立等待期的提议，并提出了一个关键修正案：AI 实验室在利用刚训练好的模型开发更强后续模型之前，必须将其对外公开发布至少一定天数。文字稿指出，随着智能爆炸（Intelligence Explosion）的加速，内部模型与外部公开模型之间的差距可能越来越大，而现实世界是目前检验模型对齐（Alignment）的唯一途径。如果不进行外部部署，公众将无法真正意识到超级智能的风险。此外，强制公开部署有助于防止权力过度集中在少数领先的 AI 公司手中，避免形成一家独大的巨型垄断企业，同时也能通过保障失败者的使用权来降低竞赛的赌注。嘉宾建议，各大实验室和立法者不应阻碍公开部署，而应将其视为确保人工智能安全与普惠的关键一环。&lt;/p&gt;&lt;p&gt;Dwarkesh Podcast · 2026-12-02 · &lt;a href="https://www.dwarkesh.com/p/no-internal-external-gap"&gt;收听原节目&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>AI 崛起的前夜：研究者如何看待超级智能的临界点</title>
 <link>https://jiande.is-a.si/ai-frontier-digest/podcast/2026/2026-11-27-ee98a806.html</link>
