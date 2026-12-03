@@ -6,9 +6,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-11-30",
-   "value": 7344.73,
-   "previous": 7297.49,
+   "date": "2026-12-02",
+   "value": 7401.26,
+   "previous": 7404.2,
    "source": "https://fred.stlouisfed.org/series/SP500"
   },
   {
@@ -17,9 +17,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-01",
-   "value": 24800.05,
-   "previous": 24479.21,
+   "date": "2026-12-02",
+   "value": 24689.01,
+   "previous": 24800.05,
    "source": "https://fred.stlouisfed.org/series/NASDAQCOM"
   },
   {
@@ -28,9 +28,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-01",
-   "value": 59737.36,
-   "previous": 59340.39,
+   "date": "2026-12-02",
+   "value": 59279.06,
+   "previous": 59737.36,
    "source": "https://fred.stlouisfed.org/series/CBBTCUSD"
   },
   {
@@ -61,9 +61,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-02",
-   "value": 3660.2,
-   "previous": 3627.7,
+   "date": "2026-12-03",
+   "value": 3784.2,
+   "previous": 3679.5,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
   },
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-02",
-   "value": 3667.76,
-   "previous": 3653.22,
+   "date": "2026-12-03",
+   "value": 3664.02,
+   "previous": 3667.75,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -85,36 +85,36 @@
    "unit": "",
    "decimals": 0,
    "change": "abs",
-   "date": "2026-12-02",
-   "value": 699,
-   "previous": 855,
-   "detail": "cs.AI 151 · cs.CL 67 · cs.CV 292 · cs.LG 189",
+   "date": "2026-12-03",
+   "value": 509,
+   "previous": 699,
+   "detail": "cs.AI 87 · cs.CL 48 · cs.CV 242 · cs.LG 132",
    "source": "https://arxiv.org/list/cs.AI/new"
   }
  ],
  "news": [
   {
    "section": "AI",
-   "number": "385",
-   "label": "通过Lean自动验证的定理数量",
-   "title": "密码学界的重大突破：Claude内部模型通过Lean形式化验证",
-   "link": "https://www.qbitai.com/2026/12/514115.html"
+   "number": "1.1T",
+   "label": "亚马逊开源模型的参数规模",
+   "title": "亚马逊发布 Ergo 1.1T 模型：重塑开源模型排行榜",
+   "link": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
   },
   {
    "section": "科学",
-   "number": "2℃",
-   "label": "地球气温持续一周超过工业化前的升高幅度",
-   "title": "地球首次经历连续一周气温升高超过2℃",
-   "link": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/"
+   "number": "20%",
+   "label": "套种树木的土壤碳储量增幅",
+   "title": "可可农林复合系统有助于土壤固碳",
+   "link": "https://phys.org/news/2026-12-cocoa-agroforestry-carbon-soil.html"
   },
   {
    "section": "美股",
-   "number": "20%",
-   "label": "特斯拉股东可能要求的合并溢价比例",
-   "title": "特斯拉与 SpaceX 接近达成合并协议，股东可能要求 20% 溢价",
-   "link": "https://jiande.is-a.si/us-market/news/2026/2026-11-29.html#news-1"
+   "number": "774万",
+   "label": "美国10月JOLTs职位空缺数",
+   "title": "美国10月职位空缺增至774万，创两年多新高",
+   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-01.html#news-2"
   }
  ],
- "newsKey": "ai-32f300015a90,ai-492bc18c8a32,ai-4fca3bdd09dd,ai-574d73863e27,ai-5958704ca605,ai-6c1f442dff00,ai-8b8a419f005f,ai-a20805e4e2a8,ai-bac68c4c09ff,ai-e7c9060d79bd,market-2026-11-29-1,market-2026-11-29-2,market-2026-11-29-3,market-2026-11-29-4,market-2026-11-29-5,science-144d751fb6b7,science-23bd22a2b10b,science-2625f6cde36f,science-37c3ac82dcf1,science-d667743aa135,science-da3fa101772c,science-e44cd33d347d,science-eb49aa0396cf",
- "updated": "2026-12-02T11:58:41+00:00"
+ "newsKey": "ai-43877257e4a7,ai-45c1bbf9abb4,ai-472e764eb88a,ai-622a06fa28d8,ai-792c999d46c6,ai-947ac89eed20,ai-ca736531097e,ai-de23576704ff,ai-dfe2979824a0,ai-f2921a416040,market-2026-12-01-1,market-2026-12-01-2,market-2026-12-01-3,market-2026-12-01-4,market-2026-12-01-5,science-0d00057aca4b,science-34e06c655db5,science-41fd2f62c72c,science-500cfaea1123,science-5ba9936321b5,science-89e1db3339c8,science-ae8def01936a,science-fc025bb5857b",
+ "updated": "2026-12-03T16:01:11+00:00"
 }
