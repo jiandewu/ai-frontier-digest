@@ -9,13 +9,13 @@
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
 | ★★★★★ | [11月全球气温异常飙升，提前达到气候模型预警水平](https://phys.org/news/2026-12-crazy-november-2030s.html) | 今年11月的全球平均气温远超常态，其升温幅度竟达到了气候模型此前预测在2030年代才会出现的水平，这一异常现象引起了科学界的深切担忧。 | Phys.org |
-| ★★★★★ | [地球首次经历连续一周气温升高超过2℃](https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/) | 全球气候监测显示，地球气温首次出现了持续一周超过工业化前水平2℃的极端情况，标志着气候变暖进程中一个令人担忧的新里程碑。 | Ars Technica |
-| ★★★★ | [距地球28光年处发现罕见的“不该存在”的三星系统](https://www.sciencedaily.com/releases/2026/11/261130075004.htm) | 天文学家发现了一个包含两颗死星和一颗红矮星的三星系统，其轨道布局挑战了现有的恒星演化理论，难以解释为何红矮星能在剧烈的恒星演化过程中存活。 | ScienceDaily |
-| ★★★★ | [实验室培养的人类胚胎模型存在偏差](https://www.sciencedaily.com/releases/2026/11/261128193133.htm) | 通过绘制早期人类发育的分子图谱，研究发现实验室培养的胚胎模型与真实胚胎存在显著差异，这将有助于优化模型并深入研究胚胎发育过程。 | ScienceDaily |
-| ★★★★ | [提前接种HPV疫苗可提升防癌效果](https://www.sciencenews.org/article/hpv-vaccine-kids-cancer-prevention) | 研究指出，在更小的年龄段接种人乳头瘤病毒（HPV）疫苗，能为更多青少年提供充分的癌症保护屏障。 | Science News |
-| ★★★★ | [Gaia探测器通过星体观测发现黑洞](https://www.sciencenews.org/article/gaia-spotted-26-hidden-black-holes-star) | 欧洲航天局的Gaia空间望远镜通过追踪恒星轨迹，成功发现了26个难以直接观测的“休眠黑洞”。 | Science News |
-| ★★★★ | [太空制药：太空环境下制造的抗癌药物返回地球](https://phys.org/news/2026-12-companies-medicines-space-earth-kmh.html) | 私人航天公司Varda Space Industries成功利用太空微重力环境制造并带回了一批抗癌药物，验证了太空制药的商业可行性。 | Phys.org |
-| ★★★★ | [NASA发布医疗研究AI基座模型BridgeRNA](https://science.nasa.gov/science-research/biological-foundation-model-open-source/) | NASA推出了一款名为BridgeRNA的开源机器学习模型，利用生物数据辅助科研，旨在改善太空环境及地球上的健康状况。 | NASA |
+| ★★★★★ | [NASA“欧罗巴快船”即将利用地球引力加速前往木卫二](https://www.sciencedaily.com/releases/2026/11/261129061048.htm) | NASA的Europa Clipper探测器将利用地球进行引力弹弓加速，以节省前往木星及其卫星木卫二（Europa）任务的燃料，并借此机会校准探测器的科学仪器。 | ScienceDaily |
+| ★★★★ | [物理学界关于传感器测量原理的长期假设被推翻](https://phys.org/news/2026-12-overturn-year-assumption-sensors-chemical.html) | 一项最新计算推翻了学术界沿用50年的关于传感器测量化学浓度基本原理的假设，可能促使物理学相关教研内容进行更正。 | Phys.org |
+| ★★★★ | [捕食狒狒的巨鹰可能改写人类进化史](https://www.sciencedaily.com/releases/2026/12/261202080908.htm) | 研究发现鹰类能够猎杀体型与早期人类祖先相当的成年狒狒，这推翻了以往对灵长类捕食者的认知。这种来自空中的生存威胁，可能在人类协作与交流能力的进化中起到了关键作用。 | ScienceDaily |
+| ★★★★ | [4.2万年前人类可能携带袋鼠航海](https://www.sciencenews.org/article/earliest-animal-transport-wallabies-sea) | 在印尼岛屿发现的骨骼化石表明，人类早在4.2万年前可能就已通过船只主动运输袋鼠类动物，这对研究古代人类的迁移与交流具有重要意义。 | Science News |
+| ★★★★ | [疟疾治疗老药氯喹或重获新生](https://www.sciencenews.org/article/chloroquine-malaria-drug-artemisinin) | 加纳几十年前因疟原虫产生抗药性而停用氯喹（chloroquine），研究发现该药物可能重新对疟原虫有效，为疟疾防控提供了潜在新方案。 | Science News |
+| ★★★ | [危地马拉雨林发现两座完整的玛雅皇家墓葬](https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/) | 在危地马拉雨林中发现的两座完整墓葬，有望破解关于玛雅文明关键历史时期的长期学术争论。 | Ars Technica |
+| ★★★ | [Landsat卫星助力新墨西哥州水资源管理](https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/) | 在缺水地区，通过Landsat卫星监测精准掌握水资源利用情况，对于制定有效的资源管理政策至关重要。 | NASA |
 
 <!-- latest:end -->
 
@@ -23,13 +23,13 @@
 
 <!-- archive:start -->
 
+- [2026-12-04](digest/2026/2026-12-04.md)：8 条精选
 - [2026-12-03](digest/2026/2026-12-03.md)：8 条精选
 - [2026-12-02](digest/2026/2026-12-02.md)：8 条精选
 - [2026-12-01](digest/2026/2026-12-01.md)：8 条精选
 - [2026-11-30](digest/2026/2026-11-30.md)：4 条精选
 - [2026-11-29](digest/2026/2026-11-29.md)：5 条精选
 - [2026-11-28](digest/2026/2026-11-28.md)：4 条精选
-- [2026-11-27](digest/2026/2026-11-27.md)：5 条精选
 - [2026-W48（11-23 至 11-29）](digest/2026/2026-W48.md)：8 条精选
 - [2026-W47（11-16 至 11-22）](digest/2026/2026-W47.md)：8 条精选
 - [2026-W46（11-09 至 11-15）](digest/2026/2026-W46.md)：8 条精选
