@@ -9,15 +9,15 @@
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
 | ★★★★★ | [多方联合发布后量子密码过渡声明](https://openai.com/index/joint-statement-post-quantum-cryptography) | Amazon、Google等全球巨头支持美国政府提出的加快采用NIST后量子密码标准，以应对未来量子算力风险。 | OpenAI |
+| ★★★★ | [AI 预测能力的批判性回顾](https://www.argmin.net/p/beyond-the-forecast) | 本文对 AI 预测相关研究进行了深度反思，探讨了现有预测模型在方法论和实际应用中存在的局限性，对关注 AI 趋势评估的读者具有参考价值。 | arg min |
+| ★★★★ | [无需人工标注的推理模型训练方法](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/) | Google 研究提出了一种“承诺微调”（Commitment tuning）技术，能在没有详细推理步骤标注的情况下训练模型的逻辑推理能力。 | Google Research |
+| ★★★★ | [AI 是否重新发现了 NSA 的加密攻击手法？](https://an.dywa.ng/ecc.html) | 讨论了 AI 在密码学领域表现出的潜在能力，是否意外发现了国家安全局（NSA）早已掌握的加密攻击手段，引发了关于 AI 科学发现边界的探讨。 | Hacker News |
 | ★★★★ | [OpenAI 与 xAI 达成合作，Grok 接入 GPT-6 能力](https://www.qbitai.com/2026/12/515018.html) | 奥特曼与马斯克达成合作，使 Grok 系统获准使用 GPT-6 模型，预示着 AI 行业头部力量的竞争格局发生变化。 | 量子位 |
 | ★★★★ | [AI智能体驱动公司估值暴涨，Agent赛道热度持续攀升](https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/) | AI智能体（能够自主完成复杂任务的系统）相关公司近期获得巨额融资，体现了资本市场对自动化Agent落地能力的强力看好。 | Latent Space |
 | ★★★★ | [OpenAI 融资压力增大：AI 泡沫退潮了吗？](https://futurism.com/artificial-intelligence/openai-financial-trouble) | 市场分析显示 OpenAI 面临融资挑战，探讨了资本对 AI 巨额投入产出比的担忧。 | Hacker News |
 | ★★★★ | [腾讯发布具身智能模型 Apexio-1.0](https://www.qbitai.com/2026/12/514888.html) | 该模型通过提升认知与感知行动的协作效率，显著降低了长程复杂任务的完成难度和认知成本。 | 量子位 |
+| ★★★★ | [Sierra 利用 Codex 实现开发效率大幅提升](https://openai.com/business/customer-stories/sierra-internal-ai-codex) | 通过使用 Codex 模型，Sierra 公司构建内部 AI 平台，将原本需三个月的工作量压缩至两天完成，展示了 AI 在工程效能中的应用潜力。 | OpenAI |
 | ★★★★ | [Qwen 4 发布：主打终端高性能智能](https://huggingface.co/blog/qwen4) | 通义千问系列发布最新版本 Qwen 4，优化了在移动端或本地硬件上的运行表现。 | Hugging Face |
-| ★★★★ | [Google发布MedGemma 2医疗开源模型](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/) | Google推出面向医疗AI开发者的MedGemma 2模型，旨在提供更强的医疗场景推理与处理能力。 | Google Research |
-| ★★★★ | [Molmo 3：开源视觉语言模型实现三维理解与定位](https://huggingface.co/blog/allenai/molmo3) | Molmo 3 赋予了开源视觉语言模型对 3D 空间环境的感知和理解能力，让 AI 能更准确地在空间中定位物体。 | Hugging Face |
-| ★★★★ | [OpenAI解析对齐技术的衡量标准](https://openai.com/index/how-we-measure-alignment) | OpenAI公开了评估模型对齐（使AI行为符合人类价值观）的方法，包括静态评估、实时监控及红队审计等手段。 | OpenAI |
-| ★★★★ | [EmbodiVerse：评估开放世界具身智能的基准测试](https://huggingface.co/papers/2612.04362) | EmbodiVerse 是首个针对开放世界具身智能（将 AI 赋予物理载体并控制其与环境交互）的大规模测试集，包含 143 种载体和 1000 项任务。 | HF Daily Papers |
 
 <!-- latest:end -->
 
@@ -25,7 +25,7 @@
 
 <!-- archive:start -->
 
-- [2026-12-04](digest/2026/2026-12-04.md)：9 条精选
+- [2026-12-04](digest/2026/2026-12-04.md)：10 条精选
 - [2026-12-03](digest/2026/2026-12-03.md)：10 条精选
 - [2026-12-02](digest/2026/2026-12-02.md)：10 条精选
 - [2026-12-01](digest/2026/2026-12-01.md)：10 条精选

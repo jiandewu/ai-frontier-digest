@@ -5,69 +5,76 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 04 Dec 2026 08:57:00 -0500</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 18:31:00 -0500</lastBuildDate>
+<item>
+<title>AI 预测能力的批判性回顾</title>
+<link>https://www.argmin.net/p/beyond-the-forecast</link>
+<guid isPermaLink="false">15c5a319338f</guid>
+<pubDate>Fri, 04 Dec 2026 13:04:00 -0500</pubDate>
+<description>&lt;p&gt;本文对 AI 预测相关研究进行了深度反思，探讨了现有预测模型在方法论和实际应用中存在的局限性，对关注 AI 趋势评估的读者具有参考价值。&lt;/p&gt;&lt;p&gt;★★★★ · arg min · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>无需人工标注的推理模型训练方法</title>
+<link>https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/</link>
+<guid isPermaLink="false">2f4c9c47f44a</guid>
+<pubDate>Fri, 04 Dec 2026 11:05:00 -0500</pubDate>
+<description>&lt;p&gt;Google 研究提出了一种“承诺微调”（Commitment tuning）技术，能在没有详细推理步骤标注的情况下训练模型的逻辑推理能力。&lt;/p&gt;&lt;p&gt;★★★★ · Google Research · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI 是否重新发现了 NSA 的加密攻击手法？</title>
+<link>https://an.dywa.ng/ecc.html</link>
+<guid isPermaLink="false">28b623dd60bf</guid>
+<pubDate>Fri, 04 Dec 2026 11:00:00 -0500</pubDate>
+<description>&lt;p&gt;讨论了 AI 在密码学领域表现出的潜在能力，是否意外发现了国家安全局（NSA）早已掌握的加密攻击手段，引发了关于 AI 科学发现边界的探讨。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>OpenAI 与 xAI 达成合作，Grok 接入 GPT-6 能力</title>
 <link>https://www.qbitai.com/2026/12/515018.html</link>
 <guid isPermaLink="false">520a950a4b60</guid>
 <pubDate>Fri, 04 Dec 2026 01:37:00 -0500</pubDate>
-<description>&lt;p&gt;奥特曼与马斯克达成合作，使 Grok 系统获准使用 GPT-6 模型，预示着 AI 行业头部力量的竞争格局发生变化。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI与SpaceX达成协议，撤回了对编程工具Grok Build（原Cursor）的断供决定，并向其开放了包括GPT-6.2 Astra在内的全系模型。该合作通过引入“对抗性蒸馏”防御技术，旨在防止Grok利用OpenAI输出数据训练竞品模型。尽管恢复了服务，但目前仅限高阶订阅用户使用，且需按量付费，该反转反映了硅谷竞争对手间复杂的商业博弈与技术制衡。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI智能体驱动公司估值暴涨，Agent赛道热度持续攀升</title>
 <link>https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/</link>
 <guid isPermaLink="false">ad22a68f537b</guid>
 <pubDate>Thu, 03 Dec 2026 23:47:00 -0500</pubDate>
-<description>&lt;p&gt;AI智能体（能够自主完成复杂任务的系统）相关公司近期获得巨额融资，体现了资本市场对自动化Agent落地能力的强力看好。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;本文介绍了AI领域的高额融资动态，特别是Cognition与Baseten公司在“智能体（Bots）”赛道获得巨大估值增长。同时，文中还提及了行业联合呼吁向抗量子加密算法（PQC）迁移，以及MiniMax等发布的最新开源模型。这种高估值与快速技术迭代的背后，揭示了市场对AI推理与自动化智能体潜力的持续看好。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>OpenAI 融资压力增大：AI 泡沫退潮了吗？</title>
 <link>https://futurism.com/artificial-intelligence/openai-financial-trouble</link>
 <guid isPermaLink="false">0f95fa92ee4c</guid>
 <pubDate>Thu, 03 Dec 2026 23:14:00 -0500</pubDate>
-<description>&lt;p&gt;市场分析显示 OpenAI 面临融资挑战，探讨了资本对 AI 巨额投入产出比的担忧。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI在最新一轮融资中面临压力，投资方对其财务透明度及高昂现金消耗表示担忧，导致其削减了融资额度目标。相比之下，其竞争对手Anthropic在企业级智能体市场表现稳健，并成功筹集了大量资金。这一局面标志着AI行业泡沫的降温，投资人对OpenAI的商业可持续性提出了更高要求。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>腾讯发布具身智能模型 Apexio-1.0</title>
 <link>https://www.qbitai.com/2026/12/514888.html</link>
 <guid isPermaLink="false">490cd42427d1</guid>
 <pubDate>Thu, 03 Dec 2026 20:39:00 -0500</pubDate>
-<description>&lt;p&gt;该模型通过提升认知与感知行动的协作效率，显著降低了长程复杂任务的完成难度和认知成本。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;腾讯发布了具身智能分层架构Apexio-1.0，通过将快思考、慢思考及感知行动层分层协作，实现了机器人在复杂环境下的持续自主运行。该架构利用“按需介入”机制，不仅将长程任务成功率提升至95%，还显著降低了认知层计算成本。这为具身智能体从单次指令执行迈向长期自主决策提供了一种更高效的技术范式。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Sierra 利用 Codex 实现开发效率大幅提升</title>
+<link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
+<guid isPermaLink="false">6c7d117aaa8b</guid>
+<pubDate>Thu, 03 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;通过使用 Codex 模型，Sierra 公司构建内部 AI 平台，将原本需三个月的工作量压缩至两天完成，展示了 AI 在工程效能中的应用潜力。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Qwen 4 发布：主打终端高性能智能</title>
 <link>https://huggingface.co/blog/qwen4</link>
 <guid isPermaLink="false">dbb2285f26a4</guid>
 <pubDate>Thu, 03 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;通义千问系列发布最新版本 Qwen 4，优化了在移动端或本地硬件上的运行表现。&lt;/p&gt;&lt;p&gt;★★★★ · Hugging Face · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;阿里巴巴发布了多模态MoE模型Qwen 4-35B-A3B，支持文本、图像与视频的本地输入，并具备1M token的长上下文窗口。该模型采用了先进的Hybrid设计，包括混合专家架构和层内N-gram嵌入表，旨在实现高效推理。其端到端的生态系统支持使其成为本地化高性能AI部署的重要进展。&lt;/p&gt;&lt;p&gt;★★★★ · Hugging Face · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>生成式 AI 时代下的“知识债务”</title>
-<link>https://www.noemamag.com/intellectual-debt-after-generative-ai/</link>
-<guid isPermaLink="false">31294d3d1345</guid>
-<pubDate>Fri, 04 Dec 2026 02:24:00 -0500</pubDate>
-<description>&lt;p&gt;探讨 AI 辅助创作可能带来的信息过载与人类深层理解能力弱化，即知识积累方面的隐性欠债问题。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>深入解析 Grok Bot 1.0 的企业应用实践</title>
-<link>https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/</link>
-<guid isPermaLink="false">0330433367fc</guid>
-<pubDate>Thu, 03 Dec 2026 23:16:00 -0500</pubDate>
-<description>&lt;p&gt;开发者通过将企业内部知识库接入 Grok Bot，探索了在大规模开发协作中利用 AI 自动化处理业务逻辑的可能性。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>GUI Grounding 新基准：衡量 AI 对界面的操控效率</title>
-<link>https://huggingface.co/papers/2611.41659</link>
-<guid isPermaLink="false">8e37b2ac3715</guid>
-<pubDate>Thu, 03 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;提出 ScreenSpot-Efficiency 基准测试，旨在量化 AI 操作电脑界面的效率，并对比人类操作习惯。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Recurloop Transformer：通过权重循环提升推理效率</title>
-<link>https://huggingface.co/papers/2612.03907</link>
-<guid isPermaLink="false">67b37f836c25</guid>
-<pubDate>Thu, 03 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;提出一种在现有模型参数下，通过递归重用权重来提升计算能力的新架构，旨在突破算力瓶颈。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>Anthropic 与 Ode 的 15 亿美元 AI 服务布局</title>
+<link>https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/</link>
+<guid isPermaLink="false">e835193ce520</guid>
+<pubDate>Fri, 04 Dec 2026 14:48:00 -0500</pubDate>
+<description>&lt;p&gt;探讨了在代码生成成本降低的背景下，Ode 如何通过小规模团队和独特的项目筛选机制实现 AI 服务的规模化落地。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>多方联合发布后量子密码过渡声明</title>
