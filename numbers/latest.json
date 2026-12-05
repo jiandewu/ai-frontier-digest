@@ -6,9 +6,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-02",
-   "value": 7401.26,
-   "previous": 7404.2,
+   "date": "2026-12-03",
+   "value": 7405.98,
+   "previous": 7401.26,
    "source": "https://fred.stlouisfed.org/series/SP500"
   },
   {
@@ -17,9 +17,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-03",
-   "value": 24773.02,
-   "previous": 24689.01,
+   "date": "2026-12-04",
+   "value": 24186.78,
+   "previous": 24773.02,
    "source": "https://fred.stlouisfed.org/series/NASDAQCOM"
   },
   {
@@ -28,9 +28,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-03",
-   "value": 52950.06,
-   "previous": 59279.06,
+   "date": "2026-12-04",
+   "value": 43877.55,
+   "previous": 52950.06,
    "source": "https://fred.stlouisfed.org/series/CBBTCUSD"
   },
   {
@@ -62,7 +62,7 @@
    "decimals": 0,
    "change": "pct",
    "date": "2026-12-04",
-   "value": 3661.9,
+   "value": 3783.3,
    "previous": 3770.9,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
@@ -94,27 +94,20 @@
  ],
  "news": [
   {
-   "section": "AI",
-   "number": "143 种",
-   "label": "具身智能基准测试集的载体数量",
-   "title": "EmbodiVerse：评估开放世界具身智能的基准测试",
-   "link": "https://huggingface.co/papers/2612.04362"
-  },
-  {
    "section": "科学",
-   "number": "110 万人",
-   "label": "基因组关联研究的参与人数",
-   "title": "百万人基因研究揭示性格形成的遗传基础",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm"
+   "number": "5000万人",
+   "label": "面临严重粮食安全风险的人数",
+   "title": "极端厄尔尼诺现象加剧全球粮食危机",
+   "link": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/"
   },
   {
    "section": "美股",
-   "number": "45%",
-   "label": "高盛预计美光科技股价的上涨空间",
-   "title": "高盛上调美光科技评级至买入，看好估值修复与长期增长潜力",
-   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-03.html#news-5"
+   "number": "2650亿美元",
+   "label": "台积电亚利桑那州工厂的总投资规模",
+   "title": "台积电将亚利桑那州建厂投资扩大1000亿美元，总规模达2650亿美元",
+   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-04.html#news-4"
   }
  ],
- "newsKey": "ai-06bbda4d4c78,ai-5a4c2b6e8ef8,ai-5c7705228016,ai-71b44e26c3dc,ai-7d7be1632475,ai-89c5d2b005a4,ai-97eeb16efc6f,ai-9d51c1bcf213,ai-c794660dc50f,ai-ec02305e0a9f,market-2026-12-03-1,market-2026-12-03-2,market-2026-12-03-3,market-2026-12-03-4,market-2026-12-03-5,science-2aa031ce8bf7,science-509f41794792,science-60e4979b9918,science-80e0ec30b4ba,science-8813b437d445,science-e80ae98148f1,science-f0ce7d1a05d9,science-f46917f84176",
- "updated": "2026-12-04T13:35:09+00:00"
+ "newsKey": "ai-a44dfd924a6c,market-2026-12-04-1,market-2026-12-04-2,market-2026-12-04-3,market-2026-12-04-4,market-2026-12-04-5,science-013444fdd270,science-2aa031ce8bf7,science-60e4979b9918,science-80e0ec30b4ba,science-d31dbbb5678c,science-f0ce7d1a05d9,science-f46917f84176,science-fef75f0950aa",
+ "updated": "2026-12-05T09:26:56+00:00"
 }
