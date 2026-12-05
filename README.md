@@ -8,7 +8,6 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
-| ★★★★★ | [多方联合发布后量子密码过渡声明](https://openai.com/index/joint-statement-post-quantum-cryptography) | Amazon、Google等全球巨头支持美国政府提出的加快采用NIST后量子密码标准，以应对未来量子算力风险。 | OpenAI |
 | ★★★★ | [AI 预测能力的批判性回顾](https://www.argmin.net/p/beyond-the-forecast) | 本文对 AI 预测相关研究进行了深度反思，探讨了现有预测模型在方法论和实际应用中存在的局限性，对关注 AI 趋势评估的读者具有参考价值。 | arg min |
 | ★★★★ | [无需人工标注的推理模型训练方法](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/) | Google 研究提出了一种“承诺微调”（Commitment tuning）技术，能在没有详细推理步骤标注的情况下训练模型的逻辑推理能力。 | Google Research |
 | ★★★★ | [AI 是否重新发现了 NSA 的加密攻击手法？](https://an.dywa.ng/ecc.html) | 讨论了 AI 在密码学领域表现出的潜在能力，是否意外发现了国家安全局（NSA）早已掌握的加密攻击手段，引发了关于 AI 科学发现边界的探讨。 | Hacker News |
@@ -16,6 +15,7 @@
 | ★★★★ | [AI智能体驱动公司估值暴涨，Agent赛道热度持续攀升](https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/) | AI智能体（能够自主完成复杂任务的系统）相关公司近期获得巨额融资，体现了资本市场对自动化Agent落地能力的强力看好。 | Latent Space |
 | ★★★★ | [OpenAI 融资压力增大：AI 泡沫退潮了吗？](https://futurism.com/artificial-intelligence/openai-financial-trouble) | 市场分析显示 OpenAI 面临融资挑战，探讨了资本对 AI 巨额投入产出比的担忧。 | Hacker News |
 | ★★★★ | [腾讯发布具身智能模型 Apexio-1.0](https://www.qbitai.com/2026/12/514888.html) | 该模型通过提升认知与感知行动的协作效率，显著降低了长程复杂任务的完成难度和认知成本。 | 量子位 |
+| ★★★★ | [量化模型能力：Anthropic 的前沿 AI 指标研究](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) | Jared Kaplan 分享了预训练损失曲线（pretraining loss）在评估前沿 AI 模型进展中的应用，探讨了如何通过量化指标把控技术节奏。 | Anthropic |
 | ★★★★ | [Sierra 利用 Codex 实现开发效率大幅提升](https://openai.com/business/customer-stories/sierra-internal-ai-codex) | 通过使用 Codex 模型，Sierra 公司构建内部 AI 平台，将原本需三个月的工作量压缩至两天完成，展示了 AI 在工程效能中的应用潜力。 | OpenAI |
 | ★★★★ | [Qwen 4 发布：主打终端高性能智能](https://huggingface.co/blog/qwen4) | 通义千问系列发布最新版本 Qwen 4，优化了在移动端或本地硬件上的运行表现。 | Hugging Face |
 
@@ -25,13 +25,13 @@
 
 <!-- archive:start -->
 
+- [2026-12-05](digest/2026/2026-12-05.md)：1 条精选
 - [2026-12-04](digest/2026/2026-12-04.md)：10 条精选
 - [2026-12-03](digest/2026/2026-12-03.md)：10 条精选
 - [2026-12-02](digest/2026/2026-12-02.md)：10 条精选
 - [2026-12-01](digest/2026/2026-12-01.md)：10 条精选
 - [2026-11-30](digest/2026/2026-11-30.md)：10 条精选
 - [2026-11-29](digest/2026/2026-11-29.md)：2 条精选
-- [2026-11-28](digest/2026/2026-11-28.md)：6 条精选
 - [2026-W48（11-23 至 11-29）](digest/2026/2026-W48.md)：10 条精选
 - [2026-W47（11-16 至 11-22）](digest/2026/2026-W47.md)：10 条精选
 - [2026-W46（11-09 至 11-15）](digest/2026/2026-W46.md)：10 条精选

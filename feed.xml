@@ -5,27 +5,34 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 04 Dec 2026 18:31:00 -0500</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 03:24:00 -0500</lastBuildDate>
+<item>
+<title>Anthropic 公布模型预训练曲线</title>
+<link>https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/</link>
+<guid isPermaLink="false">a44dfd924a6c</guid>
+<pubDate>Fri, 04 Dec 2026 21:53:00 -0500</pubDate>
+<description>&lt;p&gt;Anthropic 加入 OpenAI 和 MAI 的行列，公开了其大模型的预训练损失函数下降曲线，这对于分析模型规模扩展规律（Scaling Laws）及计算效率具有重要的参考价值。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-05.html"&gt;2026-12-05 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>AI 预测能力的批判性回顾</title>
 <link>https://www.argmin.net/p/beyond-the-forecast</link>
 <guid isPermaLink="false">15c5a319338f</guid>
 <pubDate>Fri, 04 Dec 2026 13:04:00 -0500</pubDate>
-<description>&lt;p&gt;本文对 AI 预测相关研究进行了深度反思，探讨了现有预测模型在方法论和实际应用中存在的局限性，对关注 AI 趋势评估的读者具有参考价值。&lt;/p&gt;&lt;p&gt;★★★★ · arg min · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一篇关于量化预测本质的反思文章，作者通过总结其研究生课程探讨了人们如何利用模型来构建对未来的确定性。文中指出，预测往往是一个将现实简化并填入预设指标体系的“量化陷阱”，这种方法虽然在提供决策依据方面有一定作用，但往往无法精准预测复杂现实。作者建议从盲目追求定量预测转向定性的情境建模，以更好地应对不确定的未来。&lt;/p&gt;&lt;p&gt;★★★★ · arg min · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>无需人工标注的推理模型训练方法</title>
 <link>https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/</link>
 <guid isPermaLink="false">2f4c9c47f44a</guid>
 <pubDate>Fri, 04 Dec 2026 11:05:00 -0500</pubDate>
-<description>&lt;p&gt;Google 研究提出了一种“承诺微调”（Commitment tuning）技术，能在没有详细推理步骤标注的情况下训练模型的逻辑推理能力。&lt;/p&gt;&lt;p&gt;★★★★ · Google Research · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一项关于提升AI推理模型训练效率的研究，提出了一种名为“承诺调优（Commitment tuning）”的新损失函数系列。通过引入一个控制训练信号强度的参数，该方法能动态放大模型在困难任务上的梯度，从而无需人工标注的推理步骤即可完成训练。这种技术不仅能让模型快速摆脱“冷启动”困境，还能有效应对噪声数据，尤其适用于推理痕迹难以用语言描述的科学或机器人领域。&lt;/p&gt;&lt;p&gt;★★★★ · Google Research · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI 是否重新发现了 NSA 的加密攻击手法？</title>
 <link>https://an.dywa.ng/ecc.html</link>
 <guid isPermaLink="false">28b623dd60bf</guid>
 <pubDate>Fri, 04 Dec 2026 11:00:00 -0500</pubDate>
-<description>&lt;p&gt;讨论了 AI 在密码学领域表现出的潜在能力，是否意外发现了国家安全局（NSA）早已掌握的加密攻击手段，引发了关于 AI 科学发现边界的探讨。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这篇文章探讨了NSA近期发布的安全公告，猜测其可能针对的是早已存在的椭圆曲线加密（ECC）弱点。作者认为，随着大语言模型（LLM）具备了复现复杂数学证明和攻击的能力，原本依赖保密性维护的加密漏洞已变得不再安全，迫使相关机构公开预警。这反映了LLM的快速演进正在根本性地改变加密安全领域的博弈策略与信息透明度。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>OpenAI 与 xAI 达成合作，Grok 接入 GPT-6 能力</title>
@@ -56,11 +63,18 @@
 <description>&lt;p&gt;腾讯发布了具身智能分层架构Apexio-1.0，通过将快思考、慢思考及感知行动层分层协作，实现了机器人在复杂环境下的持续自主运行。该架构利用“按需介入”机制，不仅将长程任务成功率提升至95%，还显著降低了认知层计算成本。这为具身智能体从单次指令执行迈向长期自主决策提供了一种更高效的技术范式。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
+<title>量化模型能力：Anthropic 的前沿 AI 指标研究</title>
+<link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
+<guid isPermaLink="false">ed911eca189b</guid>
+<pubDate>Thu, 03 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;本文探讨了如何利用“预训练损失（Pretraining loss）”等指标来监测AI模型能力增长并控制研发节奏。作者指出，虽然损失函数能有效预测模型在预训练后的基本能力，但它无法反映强化学习带来的飞跃，且存在易被操纵等缺陷。因此，建立一套更全面的能力评估指标体系，对于在AI frontier研发中实现有效的监督与风险管理至关重要。&lt;/p&gt;&lt;p&gt;★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Sierra 利用 Codex 实现开发效率大幅提升</title>
 <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
 <guid isPermaLink="false">6c7d117aaa8b</guid>
 <pubDate>Thu, 03 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;通过使用 Codex 模型，Sierra 公司构建内部 AI 平台，将原本需三个月的工作量压缩至两天完成，展示了 AI 在工程效能中的应用潜力。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这则报道介绍了初创公司Sierra如何通过使用OpenAI的Codex平台，大幅缩短内部开发周期，将原本需三个月的工作压缩至两天完成。Codex不仅提供代理框架（agent harness）来管理工具与任务，还能通过自动编排子代理并行生成代码与进行测试验证。这展示了AI智能体（Agents）在企业级软件工程中，通过自动化处理复杂架构重构与验证流程，带来的巨大生产力提升。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Qwen 4 发布：主打终端高性能智能</title>
@@ -68,13 +82,6 @@
 <guid isPermaLink="false">dbb2285f26a4</guid>
 <pubDate>Thu, 03 Dec 2026 19:00:00 -0500</pubDate>
 <description>&lt;p&gt;阿里巴巴发布了多模态MoE模型Qwen 4-35B-A3B，支持文本、图像与视频的本地输入，并具备1M token的长上下文窗口。该模型采用了先进的Hybrid设计，包括混合专家架构和层内N-gram嵌入表，旨在实现高效推理。其端到端的生态系统支持使其成为本地化高性能AI部署的重要进展。&lt;/p&gt;&lt;p&gt;★★★★ · Hugging Face · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Anthropic 与 Ode 的 15 亿美元 AI 服务布局</title>
-<link>https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/</link>
-<guid isPermaLink="false">e835193ce520</guid>
-<pubDate>Fri, 04 Dec 2026 14:48:00 -0500</pubDate>
-<description>&lt;p&gt;探讨了在代码生成成本降低的背景下，Ode 如何通过小规模团队和独特的项目筛选机制实现 AI 服务的规模化落地。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>多方联合发布后量子密码过渡声明</title>
@@ -782,34 +789,6 @@
 <guid isPermaLink="false">de5cd1a6d51d</guid>
 <pubDate>Sat, 21 Nov 2026 19:00:00 -0500</pubDate>
 <description>&lt;p&gt;OpenAI首席科学家Jakub Pachocki提出，困惑度（Perplexity）是衡量AI模型预训练进展及预测其“涌现”能力的核心指标。他认为随着模型在这一指标上不断提升，AI已展现出数学研究等领域的变革性能力，并呼吁行业开发者共享这一透明度指标以建立共同的安全标准。该文旨在建立一个科学的基础，以便在AI能力快速演进时，能通过共同的指标设置研发界限与监控机制。&lt;/p&gt;&lt;p&gt;★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-22.html"&gt;2026-11-22 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>数学家借助Claude完成黎曼猜想Lean形式化证明</title>
-<link>https://www.qbitai.com/2026/11/511727.html</link>
-<guid isPermaLink="false">287eabec793d</guid>
-<pubDate>Fri, 20 Nov 2026 11:07:00 -0500</pubDate>
-<description>&lt;p&gt;这是一份由数学家 Levent Alpöge 发布的关于解决“黎曼猜想”的 Lean 形式化证明代码。该证明借鉴了函数域中的 Stepanov 方法，并利用 Claude 提出了 Theta 提升链等关键思路来突破数论难题。虽然目前仅发布了大量 Lean 代码而非传统论文，但该方法有望改写数学史，其正确性仍需依赖数学界对形式化代码的深入检验。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-21.html"&gt;2026-11-21 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>GPT-6.2 Astra大幅提升具身智能表现</title>
-<link>https://www.qbitai.com/2026/11/511779.html</link>
-<guid isPermaLink="false">12eb3c771bfe</guid>
-<pubDate>Sat, 21 Nov 2026 01:35:00 -0500</pubDate>
-<description>&lt;p&gt;这是关于 OpenAI 的 GPT-6.2 Astra 模型在具身智能领域取得显著进展的测试报告。通过在 Ember-0 基准上的实测，该模型在打结、展开 T 恤等复杂柔性物体操作任务上的成功率大幅提升，展现出更强的空间推理与精细操作能力。尽管进步显著，但该模型在推理速度和实时响应方面相较于传统机器人策略仍存在一定挑战。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-21.html"&gt;2026-11-21 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>纳斯达克抹去2026年涨幅，AI板块抛售潮显现</title>
-<link>https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off</link>
-<guid isPermaLink="false">fd2811614640</guid>
-<pubDate>Fri, 20 Nov 2026 08:29:00 -0500</pubDate>
-<description>&lt;p&gt;这是一篇关于 Anthropic 上市后股价波动及市场对 AI 行业投资信心产生动摇的财经报道。报道指出，随着投资者对高昂的 AI 基础设施投入能否带来相应回报产生质疑，以纳斯达克为代表的科技股出现普遍下跌。这反映出市场情绪正从盲目追捧 AI 转为对企业盈利能力和可持续性的审慎评估。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-21.html"&gt;2026-11-21 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>大模型评测的真相：如何看懂排行榜与潜在漏洞</title>
-<link>https://eugeneyan.com/writing/public-evals</link>
-<guid isPermaLink="false">a4ea85254a88</guid>
-<pubDate>Wed, 18 Nov 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;这是一篇探讨当前 AI 模型公共评测基准（Evals）存在局限性的技术分析文章。文中分析了评测任务通常由指令、环境、判分器及参考答案组成，指出目前评测中常见的假阴性（误判正确结果）和假阳性（漏判错误结果）问题，并建议增加对可靠性（Pass@k）的评估以适应生产环境的实际需求。&lt;/p&gt;&lt;p&gt;★★★★ · Eugene Yan · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-21.html"&gt;2026-11-21 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
