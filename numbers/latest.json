@@ -94,20 +94,20 @@
  ],
  "news": [
   {
-   "section": "科学",
-   "number": "5000万人",
-   "label": "面临严重粮食安全风险的人数",
-   "title": "极端厄尔尼诺现象加剧全球粮食危机",
-   "link": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/"
+   "section": "AI",
+   "number": "4张",
+   "label": "实现8轮循环推理所需的GPU数量",
+   "title": "DeepSeek变身循环Transformer",
+   "link": "https://www.qbitai.com/2026/12/515552.html"
   },
   {
    "section": "美股",
    "number": "2650亿美元",
-   "label": "台积电亚利桑那州工厂的总投资规模",
+   "label": "台积电在亚利桑那州建厂项目的总投资规模",
    "title": "台积电将亚利桑那州建厂投资扩大1000亿美元，总规模达2650亿美元",
    "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-04.html#news-4"
   }
  ],
- "newsKey": "ai-a44dfd924a6c,market-2026-12-04-1,market-2026-12-04-2,market-2026-12-04-3,market-2026-12-04-4,market-2026-12-04-5,science-013444fdd270,science-2aa031ce8bf7,science-60e4979b9918,science-80e0ec30b4ba,science-d31dbbb5678c,science-f0ce7d1a05d9,science-f46917f84176,science-fef75f0950aa",
- "updated": "2026-12-05T09:26:56+00:00"
+ "newsKey": "ai-41fc9f5eef6a,ai-a44dfd924a6c,ai-adf0b0fa9efb,ai-de945fa65a8a,market-2026-12-04-1,market-2026-12-04-2,market-2026-12-04-3,market-2026-12-04-4,market-2026-12-04-5,science-059297f77e4e,science-7351d7eac03e,science-7ac549db0765,science-cfb92774a3f3",
+ "updated": "2026-12-05T21:23:07+00:00"
 }
