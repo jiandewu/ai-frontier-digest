@@ -8,10 +8,10 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
-| ★★★★ | [H5N1禽流感波及美国西北部奶牛场工人](https://phys.org/news/2026-12-bird-flu-infects-dairy-workers.html) | 欧洲疾病预防控制中心（ECDC）报告称，俄勒冈州和华盛顿州出现五例人类感染H5N1禽流感病例，与当地奶牛感染潮相关。 | Phys.org |
-| ★★★★ | [能源转化中的“双原子规则”助力燃料电池降本](https://www.sciencedaily.com/releases/2026/11/261130075031.htm) | 科学家揭示了双原子在能量转化反应中优于单原子的化学机理，该发现结合AI材料设计，有望降低燃料电池成本。 | ScienceDaily |
-| ★★★★ | [中点放大技术助力长距离量子通信](https://phys.org/news/2026-12-midpoint-amplifier-key-barrier-distance.html) | 研究者提出一种新型放大技术，旨在解决量子网络中长距离传输导致的信号丢失这一核心瓶颈。 | Phys.org |
-| ★★★★ | [氨糖补充剂可能加速阿尔茨海默病进程](https://www.sciencedaily.com/releases/2026/12/261203012316.htm) | 一项观察性研究提示，常用关节保健品氨基葡萄糖（glucosamine）与认知障碍向痴呆症转变的风险增加相关，具体因果机制有待进一步深入探索。 | ScienceDaily |
+| ★★★★★ | [Gaia任务发布银河系及更远星系探测数据](https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html) | ESA的Gaia探测器发布了其11年任务中一半的观测数据，构建了包含20亿颗恒星的详尽地图，并发现了大量系外行星与休眠黑洞。 | Phys.org |
+| ★★★★ | [造血干细胞扩增新机制](https://phys.org/news/2026-12-blood-stem-cells-ability-cell.html) | 科学家通过调节关键代谢酶，成功在实验室内将小鼠造血干细胞（blood-forming stem cells）扩增了500倍，同时保持其分化能力，为未来的人体移植治疗提供了潜力。 | Phys.org |
+| ★★★★ | [膝关节骨关节炎的非药物疗法效果研究](https://www.sciencedaily.com/releases/2026/12/261202040559.htm) | 基于近1万名患者的临床研究综述显示，护膝、水疗和针对性运动在缓解膝骨关节炎疼痛方面，效果优于多种高科技手段。 | ScienceDaily |
+| ★★★★ | [直立人曾在热带雨林生存](https://www.sciencedaily.com/releases/2026/12/261201200721.htm) | 通过化石牙齿分析发现，直立人（Homo erectus）在热带雨林环境中生存的时间比预期更长，挑战了关于早期人类演化与适应能力的传统假设。 | ScienceDaily |
 | ★★★★ | [极端厄尔尼诺现象加剧全球粮食危机](https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/) | 异常的厄尔尼诺（El Niño）气候模式导致全球气象恶化，预计将使近5000万人面临严重的粮食安全风险。 | Ars Technica |
 | ★★★★ | [4.2万年前人类可能携带袋鼠航海](https://www.sciencenews.org/article/earliest-animal-transport-wallabies-sea) | 在印尼岛屿发现的骨骼化石表明，人类早在4.2万年前可能就已通过船只主动运输袋鼠类动物，这对研究古代人类的迁移与交流具有重要意义。 | Science News |
 | ★★★★ | [疟疾治疗老药氯喹或重获新生](https://www.sciencenews.org/article/chloroquine-malaria-drug-artemisinin) | 加纳几十年前因疟原虫产生抗药性而停用氯喹（chloroquine），研究发现该药物可能重新对疟原虫有效，为疟疾防控提供了潜在新方案。 | Science News |
