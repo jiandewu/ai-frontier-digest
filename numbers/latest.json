@@ -95,26 +95,19 @@
  "news": [
   {
    "section": "AI",
-   "number": "15B",
-   "label": "具备奥数竞赛金牌水平的模型参数总量",
-   "title": "15B参数量级模型具备奥数竞赛实力",
-   "link": "https://www.qbitai.com/2026/12/515458.html"
-  },
-  {
-   "section": "科学",
-   "number": "500倍",
-   "label": "实验室小鼠造血干细胞的扩增倍数",
-   "title": "造血干细胞扩增新机制",
-   "link": "https://phys.org/news/2026-12-blood-stem-cells-ability-cell.html"
+   "number": "100美元",
+   "label": "被AI控制的无人机价值",
+   "title": "AI 操控无人机的实战实验",
+   "link": "https://oleksgorpynich.com/blog/claude-drone"
   },
   {
    "section": "美股",
    "number": "2650亿美元",
-   "label": "台积电亚利桑那州建厂的总投资额",
+   "label": "台积电亚利桑那州建厂总投资额",
    "title": "台积电追加1000亿美元投资 将亚利桑那州建厂预算增至2650亿美元",
    "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-05.html#news-4"
   }
  ],
- "newsKey": "ai-41fc9f5eef6a,ai-5e0b8e738453,ai-a44dfd924a6c,ai-adf0b0fa9efb,ai-de945fa65a8a,ai-e60e38ec0b08,market-2026-12-05-1,market-2026-12-05-2,market-2026-12-05-3,market-2026-12-05-4,market-2026-12-05-5,science-37f4fb655184,science-96ac50bf2f27,science-b7d1385f4266,science-fd07df3c77a1",
- "updated": "2026-12-06T09:06:36+00:00"
+ "newsKey": "ai-4067f4c7924d,ai-c30945aff533,ai-d2969712c869,ai-d553d0b8be39,market-2026-12-05-1,market-2026-12-05-2,market-2026-12-05-3,market-2026-12-05-4,market-2026-12-05-5,science-75ac37139c53",
+ "updated": "2026-12-06T21:24:54+00:00"
 }
