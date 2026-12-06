@@ -28,9 +28,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-04",
-   "value": 43877.55,
-   "previous": 52950.06,
+   "date": "2026-12-05",
+   "value": 43063.24,
+   "previous": 43877.55,
    "source": "https://fred.stlouisfed.org/series/CBBTCUSD"
   },
   {
@@ -95,19 +95,26 @@
  "news": [
   {
    "section": "AI",
-   "number": "4张",
-   "label": "实现8轮循环推理所需的GPU数量",
-   "title": "DeepSeek变身循环Transformer",
-   "link": "https://www.qbitai.com/2026/12/515552.html"
+   "number": "15B",
+   "label": "具备奥数竞赛金牌水平的模型参数总量",
+   "title": "15B参数量级模型具备奥数竞赛实力",
+   "link": "https://www.qbitai.com/2026/12/515458.html"
+  },
+  {
+   "section": "科学",
+   "number": "500倍",
+   "label": "实验室小鼠造血干细胞的扩增倍数",
+   "title": "造血干细胞扩增新机制",
+   "link": "https://phys.org/news/2026-12-blood-stem-cells-ability-cell.html"
   },
   {
    "section": "美股",
    "number": "2650亿美元",
-   "label": "台积电在亚利桑那州建厂项目的总投资规模",
-   "title": "台积电将亚利桑那州建厂投资扩大1000亿美元，总规模达2650亿美元",
-   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-04.html#news-4"
+   "label": "台积电亚利桑那州建厂的总投资额",
+   "title": "台积电追加1000亿美元投资 将亚利桑那州建厂预算增至2650亿美元",
+   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-05.html#news-4"
   }
  ],
- "newsKey": "ai-41fc9f5eef6a,ai-a44dfd924a6c,ai-adf0b0fa9efb,ai-de945fa65a8a,market-2026-12-04-1,market-2026-12-04-2,market-2026-12-04-3,market-2026-12-04-4,market-2026-12-04-5,science-059297f77e4e,science-7351d7eac03e,science-7ac549db0765,science-cfb92774a3f3",
- "updated": "2026-12-05T21:23:07+00:00"
+ "newsKey": "ai-41fc9f5eef6a,ai-5e0b8e738453,ai-a44dfd924a6c,ai-adf0b0fa9efb,ai-de945fa65a8a,ai-e60e38ec0b08,market-2026-12-05-1,market-2026-12-05-2,market-2026-12-05-3,market-2026-12-05-4,market-2026-12-05-5,science-37f4fb655184,science-96ac50bf2f27,science-b7d1385f4266,science-fd07df3c77a1",
+ "updated": "2026-12-06T09:06:36+00:00"
 }
