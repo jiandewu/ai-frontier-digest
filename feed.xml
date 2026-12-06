@@ -5,7 +5,7 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 05 Dec 2026 12:29:00 -0500</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 20:53:00 -0500</lastBuildDate>
 <item>
 <title>OpenAI发表四维庞加莱猜想研究论文</title>
 <link>https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf</link>
@@ -14,18 +14,25 @@
 <description>&lt;p&gt;OpenAI公开了关于利用AI手段探索四维拓扑结构及证伪光滑庞加莱猜想的详细技术论文。&lt;/p&gt;&lt;p&gt;★★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-05.html"&gt;2026-12-05 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
+<title>AI 公司警告：现有网络加密协议面临安全风险</title>
+<link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+<guid isPermaLink="false">e60e38ec0b08</guid>
+<pubDate>Fri, 04 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;两家头部 AI 公司联合警示，由于人工智能对加密算法的分析能力增强，应尽快迁移至“后量子密码学”标准，以保障网络安全。&lt;/p&gt;&lt;p&gt;★★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-05.html"&gt;2026-12-05 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>DeepSeek变身循环Transformer</title>
 <link>https://www.qbitai.com/2026/12/515552.html</link>
 <guid isPermaLink="false">41fc9f5eef6a</guid>
 <pubDate>Sat, 05 Dec 2026 04:22:00 -0500</pubDate>
-<description>&lt;p&gt;研究者通过改进架构，让DeepSeek模型能够以循环方式高效运行，仅需4张GPU即可实现8轮循环推理，大幅降低了推理成本。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-05.html"&gt;2026-12-05 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一项旨在优化Transformer架构内存占用的研究，通过将编码器层设计为循环结构并采用共享缓存策略，大幅降低了推理时的KV缓存开销。它利用深度学习模型中的循环计算来提升表达能力，同时通过“末轮缓存”机制，让多轮循环共享同一份缓存状态，成功在保持精度的情况下实现了更高的并发承载能力。该方法对于提升长上下文大模型的推理效率具有重要意义，尤其是在受限的硬件资源下能显著增加系统吞吐量。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-05.html"&gt;2026-12-05 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>15B参数量级模型具备奥数竞赛实力</title>
 <link>https://www.qbitai.com/2026/12/515458.html</link>
 <guid isPermaLink="false">de945fa65a8a</guid>
 <pubDate>Sat, 05 Dec 2026 02:43:00 -0500</pubDate>
-<description>&lt;p&gt;国产开源模型MiniCPM5-15B-A2.5B在奥数竞赛题目上表现出色，且已实现轻量化，能够在手机等移动端流畅运行。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-05.html"&gt;2026-12-05 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;MiniCPM5-15B-A2.5B是一款高性能端侧AI模型，凭借仅15B的参数总量在奥数竞赛中达到金牌水平。它是通过“稀疏混合专家（MoE）”架构，结合“前瞻专家调度（LES）”技术，实现了高效的内存管理与推理速度，使得在手机或个人电脑等本地设备上运行复杂任务成为可能。此研究展示了小型化模型在处理逻辑推理、代码修复及工具调用方面的潜力，对端侧AI的实际落地具有重要参考价值。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-05.html"&gt;2026-12-05 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Anthropic 公布模型预训练曲线</title>
@@ -33,6 +40,20 @@
 <guid isPermaLink="false">a44dfd924a6c</guid>
 <pubDate>Fri, 04 Dec 2026 21:53:00 -0500</pubDate>
 <description>&lt;p&gt;Anthropic首次公开了Claude系列模型的预训练损失曲线（pretraining-loss curve），展示了模型性能随计算量增加的变化趋势。该曲线通过绘制模型在预训练阶段的损失值变化来衡量模型学习进度，虽然各机构使用的测试集不同导致无法直接对比，但这一举措提供了行业透明度。Anthropic指出，单纯依赖预训练损失或算力（FLOP）阈值来评估模型能力具有局限性，因为后期微调（post-training）在提升实际任务表现上同样至关重要。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-05.html"&gt;2026-12-05 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Mistral Vibe：针对大规模代码库的编程代理</title>
+<link>https://mistral.ai/products/vibe/</link>
+<guid isPermaLink="false">5e0b8e738453</guid>
+<pubDate>Sat, 05 Dec 2026 10:38:00 -0500</pubDate>
+<description>&lt;p&gt;介绍了一款名为 Mistral Vibe 的编程辅助智能体（Agent），旨在帮助开发者高效处理和导航复杂的超大规模代码库。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-05.html"&gt;2026-12-05 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI 是否重新发现了 NSA 的加密攻击手法？</title>
+<link>https://an.dywa.ng/ecc.html</link>
+<guid isPermaLink="false">28b623dd60bf</guid>
+<pubDate>Fri, 04 Dec 2026 11:00:00 -0500</pubDate>
+<description>&lt;p&gt;这篇文章探讨了NSA近期发布的安全公告，猜测其可能针对的是早已存在的椭圆曲线加密（ECC）弱点。作者认为，随着大语言模型（LLM）具备了复现复杂数学证明和攻击的能力，原本依赖保密性维护的加密漏洞已变得不再安全，迫使相关机构公开预警。这反映了LLM的快速演进正在根本性地改变加密安全领域的博弈策略与信息透明度。&lt;/p&gt;&lt;p&gt;★★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI 预测能力的批判性回顾</title>
@@ -47,13 +68,6 @@
 <guid isPermaLink="false">2f4c9c47f44a</guid>
 <pubDate>Fri, 04 Dec 2026 11:05:00 -0500</pubDate>
 <description>&lt;p&gt;这是一项关于提升AI推理模型训练效率的研究，提出了一种名为“承诺调优（Commitment tuning）”的新损失函数系列。通过引入一个控制训练信号强度的参数，该方法能动态放大模型在困难任务上的梯度，从而无需人工标注的推理步骤即可完成训练。这种技术不仅能让模型快速摆脱“冷启动”困境，还能有效应对噪声数据，尤其适用于推理痕迹难以用语言描述的科学或机器人领域。&lt;/p&gt;&lt;p&gt;★★★★ · Google Research · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI 是否重新发现了 NSA 的加密攻击手法？</title>
-<link>https://an.dywa.ng/ecc.html</link>
-<guid isPermaLink="false">28b623dd60bf</guid>
-<pubDate>Fri, 04 Dec 2026 11:00:00 -0500</pubDate>
-<description>&lt;p&gt;这篇文章探讨了NSA近期发布的安全公告，猜测其可能针对的是早已存在的椭圆曲线加密（ECC）弱点。作者认为，随着大语言模型（LLM）具备了复现复杂数学证明和攻击的能力，原本依赖保密性维护的加密漏洞已变得不再安全，迫使相关机构公开预警。这反映了LLM的快速演进正在根本性地改变加密安全领域的博弈策略与信息透明度。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>OpenAI 与 xAI 达成合作，Grok 接入 GPT-6 能力</title>

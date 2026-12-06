@@ -9,10 +9,10 @@
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
 | ★★★★★ | [OpenAI发表四维庞加莱猜想研究论文](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) | OpenAI公开了关于利用AI手段探索四维拓扑结构及证伪光滑庞加莱猜想的详细技术论文。 | Hacker News |
+| ★★★★★ | [AI 是否重新发现了 NSA 的加密攻击手法？](https://an.dywa.ng/ecc.html) | 讨论了 AI 在密码学领域表现出的潜在能力，是否意外发现了国家安全局（NSA）早已掌握的加密攻击手段，引发了关于 AI 科学发现边界的探讨。 | Hacker News |
 | ★★★★ | [15B参数量级模型具备奥数竞赛实力](https://www.qbitai.com/2026/12/515458.html) | 国产开源模型MiniCPM5-15B-A2.5B在奥数竞赛题目上表现出色，且已实现轻量化，能够在手机等移动端流畅运行。 | 量子位 |
 | ★★★★ | [AI 预测能力的批判性回顾](https://www.argmin.net/p/beyond-the-forecast) | 本文对 AI 预测相关研究进行了深度反思，探讨了现有预测模型在方法论和实际应用中存在的局限性，对关注 AI 趋势评估的读者具有参考价值。 | arg min |
 | ★★★★ | [无需人工标注的推理模型训练方法](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/) | Google 研究提出了一种“承诺微调”（Commitment tuning）技术，能在没有详细推理步骤标注的情况下训练模型的逻辑推理能力。 | Google Research |
-| ★★★★ | [AI 是否重新发现了 NSA 的加密攻击手法？](https://an.dywa.ng/ecc.html) | 讨论了 AI 在密码学领域表现出的潜在能力，是否意外发现了国家安全局（NSA）早已掌握的加密攻击手段，引发了关于 AI 科学发现边界的探讨。 | Hacker News |
 | ★★★★ | [OpenAI 与 xAI 达成合作，Grok 接入 GPT-6 能力](https://www.qbitai.com/2026/12/515018.html) | 奥特曼与马斯克达成合作，使 Grok 系统获准使用 GPT-6 模型，预示着 AI 行业头部力量的竞争格局发生变化。 | 量子位 |
 | ★★★★ | [AI智能体驱动公司估值暴涨，Agent赛道热度持续攀升](https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/) | AI智能体（能够自主完成复杂任务的系统）相关公司近期获得巨额融资，体现了资本市场对自动化Agent落地能力的强力看好。 | Latent Space |
 | ★★★★ | [量化模型能力：Anthropic 的前沿 AI 指标研究](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) | Jared Kaplan 分享了预训练损失曲线（pretraining loss）在评估前沿 AI 模型进展中的应用，探讨了如何通过量化指标把控技术节奏。 | Anthropic |
@@ -25,7 +25,7 @@
 
 <!-- archive:start -->
 
-- [2026-12-05](digest/2026/2026-12-05.md)：4 条精选
+- [2026-12-05](digest/2026/2026-12-05.md)：6 条精选
 - [2026-12-04](digest/2026/2026-12-04.md)：10 条精选
 - [2026-12-03](digest/2026/2026-12-03.md)：10 条精选
 - [2026-12-02](digest/2026/2026-12-02.md)：10 条精选
