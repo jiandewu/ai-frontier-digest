@@ -5,34 +5,48 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 06 Dec 2026 08:55:00 -0500</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 17:55:00 -0500</lastBuildDate>
 <item>
-<title>2026年顶尖AI学术论文盘点</title>
-<link>https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/</link>
-<guid isPermaLink="false">c30945aff533</guid>
+<title>NeurIPS 2026 前瞻：alphaXiv 精选年度百篇顶会论文</title>
+<link>https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/</link>
+<guid isPermaLink="false">4889ad4e5a3e</guid>
 <pubDate>Sun, 06 Dec 2026 00:37:00 -0500</pubDate>
-<description>&lt;p&gt;该文章精选了2026年值得深度阅读的AI领域重磅论文，重点推荐了递归语言模型（Recursive Language Models），并提供了详细的学术索引以供参考。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;盘点递归智能体、自我蒸馏（一种模型自我进化的训练方法）及更快的推理技术等 2026 年关键 AI 趋势，是了解科研前沿的重要参考。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI 系统工程的必要性</title>
+<link>https://latent.space/p/aisys/</link>
+<guid isPermaLink="false">0065d752cf56</guid>
+<pubDate>Sun, 06 Dec 2026 16:52:00 -0500</pubDate>
+<description>&lt;p&gt;探讨如何运用系统思维构建 AI 工程，从整体架构视角而非单一算法维度来解决实际 AI 系统开发中的复杂挑战。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>大模型产品的界面设计“坏味道”与避坑指南</title>
+<link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
+<guid isPermaLink="false">ee15c5b8f713</guid>
+<pubDate>Sun, 06 Dec 2026 08:36:00 -0500</pubDate>
+<description>&lt;p&gt;深入分析大语言模型（LLM）交互界面设计中常见的反直觉设计模式（即“坏味道”），帮助开发者提升用户体验，避免交互逻辑陷阱。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>微软亚洲研究院推出开源Agent框架</title>
 <link>https://www.qbitai.com/2026/12/515599.html</link>
 <guid isPermaLink="false">d2969712c869</guid>
 <pubDate>Sat, 05 Dec 2026 23:13:00 -0500</pubDate>
-<description>&lt;p&gt;MSRA发布的全新Agent（智能体，指能自主规划并执行任务的系统）框架，通过简洁的bash交互方式实现了在性能评估中超越主流竞品，展示了高效的开发思路。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Freehand是一款由MSRA等机构推出的开源Agent框架，主打极简设计以克服传统框架中繁琐的人工预设。它通过向大模型仅提供Shell终端、自主管理的记忆文件及简短说明，让模型具备更强的自主决策能力。实验表明，该方案在大模型任务中显著提升了效率并降低了推理成本，但在较弱模型上仍显现出对人工规则的依赖。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI 操控无人机的实战实验</title>
 <link>https://oleksgorpynich.com/blog/claude-drone</link>
 <guid isPermaLink="false">4067f4c7924d</guid>
 <pubDate>Sat, 05 Dec 2026 18:13:00 -0500</pubDate>
-<description>&lt;p&gt;通过给Claude模型指令，让其控制价值100美元的无人机执行特定任务，展示了AI从虚拟指令到物理设备操控的落地潜能。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一项利用Claude控制廉价无人机执行搜索任务的实验，旨在验证大模型作为无人机“空中智能”的可行性。通过将视觉流转化为深度图像及安全检查机制（Harness），系统能引导无人机定位特定目标。尽管目前面临较高的处理延迟，该实验展示了通用AI在复杂物理环境自主操控任务中的潜力。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>首尔城市模拟器2：智能化的城市仿真系统</title>
 <link>https://huggingface.co/papers/2612.05086</link>
 <guid isPermaLink="false">d553d0b8be39</guid>
 <pubDate>Thu, 03 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;Seoul World Model 2 (SWM2) 能够根据不同场景需求自主选择视角和高度，对真实城市进行更智能的动态仿真，通过Agent化决策提升了模拟的真实感。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Seoul World Model 2 (SWM2) 是一个具备智能体特征的城市模拟系统，能够根据自然语言查询自动规划最佳观测高度与相机路径。它通过处理地理空间数据并整合街景与航拍影像，实现了城市动态场景的高质量视频合成。相比前代版本，SWM2显著提升了模拟的精准度与场景动态的一致性。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>OpenAI发表四维庞加莱猜想研究论文</title>
