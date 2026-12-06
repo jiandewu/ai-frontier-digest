@@ -5,7 +5,35 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 05 Dec 2026 20:53:00 -0500</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 08:55:00 -0500</lastBuildDate>
+<item>
+<title>2026年顶尖AI学术论文盘点</title>
+<link>https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/</link>
+<guid isPermaLink="false">c30945aff533</guid>
+<pubDate>Sun, 06 Dec 2026 00:37:00 -0500</pubDate>
+<description>&lt;p&gt;该文章精选了2026年值得深度阅读的AI领域重磅论文，重点推荐了递归语言模型（Recursive Language Models），并提供了详细的学术索引以供参考。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>微软亚洲研究院推出开源Agent框架</title>
+<link>https://www.qbitai.com/2026/12/515599.html</link>
+<guid isPermaLink="false">d2969712c869</guid>
+<pubDate>Sat, 05 Dec 2026 23:13:00 -0500</pubDate>
+<description>&lt;p&gt;MSRA发布的全新Agent（智能体，指能自主规划并执行任务的系统）框架，通过简洁的bash交互方式实现了在性能评估中超越主流竞品，展示了高效的开发思路。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI 操控无人机的实战实验</title>
+<link>https://oleksgorpynich.com/blog/claude-drone</link>
+<guid isPermaLink="false">4067f4c7924d</guid>
+<pubDate>Sat, 05 Dec 2026 18:13:00 -0500</pubDate>
+<description>&lt;p&gt;通过给Claude模型指令，让其控制价值100美元的无人机执行特定任务，展示了AI从虚拟指令到物理设备操控的落地潜能。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>首尔城市模拟器2：智能化的城市仿真系统</title>
+<link>https://huggingface.co/papers/2612.05086</link>
+<guid isPermaLink="false">d553d0b8be39</guid>
+<pubDate>Thu, 03 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;Seoul World Model 2 (SWM2) 能够根据不同场景需求自主选择视角和高度，对真实城市进行更智能的动态仿真，通过Agent化决策提升了模拟的真实感。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>OpenAI发表四维庞加莱猜想研究论文</title>
 <link>https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf</link>
@@ -18,14 +46,7 @@
 <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
 <guid isPermaLink="false">e60e38ec0b08</guid>
 <pubDate>Fri, 04 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;两家头部 AI 公司联合警示，由于人工智能对加密算法的分析能力增强，应尽快迁移至“后量子密码学”标准，以保障网络安全。&lt;/p&gt;&lt;p&gt;★★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-05.html"&gt;2026-12-05 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>DeepSeek变身循环Transformer</title>
-<link>https://www.qbitai.com/2026/12/515552.html</link>
-<guid isPermaLink="false">41fc9f5eef6a</guid>
-<pubDate>Sat, 05 Dec 2026 04:22:00 -0500</pubDate>
-<description>&lt;p&gt;这是一项旨在优化Transformer架构内存占用的研究，通过将编码器层设计为循环结构并采用共享缓存策略，大幅降低了推理时的KV缓存开销。它利用深度学习模型中的循环计算来提升表达能力，同时通过“末轮缓存”机制，让多轮循环共享同一份缓存状态，成功在保持精度的情况下实现了更高的并发承载能力。该方法对于提升长上下文大模型的推理效率具有重要意义，尤其是在受限的硬件资源下能显著增加系统吞吐量。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-05.html"&gt;2026-12-05 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic和OpenAI的研究人员在测试未发布模型时，发现了目前互联网所使用的某些密码学基础数学原理中存在弱点。这些公司通过向美国政府报告发现并加速向抗量子密码技术（Post-quantum cryptography）迁移来应对风险。该发现主要警示了需尽早迁移至更安全数学标准的必要性，目前未对公众构成直接威胁。&lt;/p&gt;&lt;p&gt;★★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-05.html"&gt;2026-12-05 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>15B参数量级模型具备奥数竞赛实力</title>
@@ -46,14 +67,14 @@
 <link>https://mistral.ai/products/vibe/</link>
 <guid isPermaLink="false">5e0b8e738453</guid>
 <pubDate>Sat, 05 Dec 2026 10:38:00 -0500</pubDate>
-<description>&lt;p&gt;介绍了一款名为 Mistral Vibe 的编程辅助智能体（Agent），旨在帮助开发者高效处理和导航复杂的超大规模代码库。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-05.html"&gt;2026-12-05 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Vibe是一款专为复杂代码库设计的AI编码助手，能够处理长时序任务并集成工具链进行自主修复。以文中SSRF漏洞修复为例，它通过分析攻击链、查询日志定位异常，并自动生成代码修改方案及配套回归测试用例。该工具展现了AI在自动化云安全漏洞响应与代码合规治理方面的实际应用能力。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-05.html"&gt;2026-12-05 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>AI 是否重新发现了 NSA 的加密攻击手法？</title>
-<link>https://an.dywa.ng/ecc.html</link>
-<guid isPermaLink="false">28b623dd60bf</guid>
-<pubDate>Fri, 04 Dec 2026 11:00:00 -0500</pubDate>
-<description>&lt;p&gt;这篇文章探讨了NSA近期发布的安全公告，猜测其可能针对的是早已存在的椭圆曲线加密（ECC）弱点。作者认为，随着大语言模型（LLM）具备了复现复杂数学证明和攻击的能力，原本依赖保密性维护的加密漏洞已变得不再安全，迫使相关机构公开预警。这反映了LLM的快速演进正在根本性地改变加密安全领域的博弈策略与信息透明度。&lt;/p&gt;&lt;p&gt;★★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>DeepSeek变身循环Transformer</title>
+<link>https://www.qbitai.com/2026/12/515552.html</link>
+<guid isPermaLink="false">41fc9f5eef6a</guid>
+<pubDate>Sat, 05 Dec 2026 04:22:00 -0500</pubDate>
+<description>&lt;p&gt;这是一项旨在优化Transformer架构内存占用的研究，通过将编码器层设计为循环结构并采用共享缓存策略，大幅降低了推理时的KV缓存开销。它利用深度学习模型中的循环计算来提升表达能力，同时通过“末轮缓存”机制，让多轮循环共享同一份缓存状态，成功在保持精度的情况下实现了更高的并发承载能力。该方法对于提升长上下文大模型的推理效率具有重要意义，尤其是在受限的硬件资源下能显著增加系统吞吐量。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-05.html"&gt;2026-12-05 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI 预测能力的批判性回顾</title>
@@ -68,6 +89,13 @@
 <guid isPermaLink="false">2f4c9c47f44a</guid>
 <pubDate>Fri, 04 Dec 2026 11:05:00 -0500</pubDate>
 <description>&lt;p&gt;这是一项关于提升AI推理模型训练效率的研究，提出了一种名为“承诺调优（Commitment tuning）”的新损失函数系列。通过引入一个控制训练信号强度的参数，该方法能动态放大模型在困难任务上的梯度，从而无需人工标注的推理步骤即可完成训练。这种技术不仅能让模型快速摆脱“冷启动”困境，还能有效应对噪声数据，尤其适用于推理痕迹难以用语言描述的科学或机器人领域。&lt;/p&gt;&lt;p&gt;★★★★ · Google Research · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI 是否重新发现了 NSA 的加密攻击手法？</title>
+<link>https://an.dywa.ng/ecc.html</link>
+<guid isPermaLink="false">28b623dd60bf</guid>
+<pubDate>Fri, 04 Dec 2026 11:00:00 -0500</pubDate>
+<description>&lt;p&gt;这篇文章探讨了NSA近期发布的安全公告，猜测其可能针对的是早已存在的椭圆曲线加密（ECC）弱点。作者认为，随着大语言模型（LLM）具备了复现复杂数学证明和攻击的能力，原本依赖保密性维护的加密漏洞已变得不再安全，迫使相关机构公开预警。这反映了LLM的快速演进正在根本性地改变加密安全领域的博弈策略与信息透明度。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-04.html"&gt;2026-12-04 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>OpenAI 与 xAI 达成合作，Grok 接入 GPT-6 能力</title>
@@ -789,41 +817,6 @@
 <guid isPermaLink="false">07b4e95a0768</guid>
 <pubDate>Sun, 22 Nov 2026 19:00:00 -0500</pubDate>
 <description>&lt;p&gt;这份研究报告基于对 58 家 Anthropic 企业客户的深入采访，探讨了 AI 在知识型工作中的实际应用现状与组织变革挑战。调查发现，企业多通过引入 AI 编码助手来提升员工产出，而非单纯依赖裁员节流，且成功的企业倾向于通过工作流重组将员工重新部署至 AI 难以胜任的高价值岗位。该研究强调了单纯的自上而下或自下而上的部署方式皆存在局限，深度整合需要以人为中心的组织适配。&lt;/p&gt;&lt;p&gt;★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-23.html"&gt;2026-11-23 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Anthropic数据中心能源结构引发争议</title>
-<link>https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/</link>
-<guid isPermaLink="false">38c61351fe0d</guid>
-<pubDate>Sun, 22 Nov 2026 03:57:00 -0500</pubDate>
-<description>&lt;p&gt;该文章讨论了人工智能数据中心建设对化石能源的巨大需求，尤其关注Anthropic公司。Anthropic通过“自带能源”（BYOP）策略，主要依赖煤炭和天然气发电来满足其算力需求，且缺乏直接使用可再生能源的实质性承诺。这种能源获取方式不仅增加了温室气体排放，还通过低效的发电设备对周围环境造成了显著的污染与健康影响。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-22.html"&gt;2026-11-22 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI推理服务中的数据隐私风险分析</title>
-<link>https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/</link>
-<guid isPermaLink="false">381628060ea9</guid>
-<pubDate>Sat, 21 Nov 2026 21:14:00 -0500</pubDate>
-<description>&lt;p&gt;OpenRouter平台报告了其部分推理服务商未能严格遵守数据保护政策的安全事件，对此OpenRouter采取了下架违规服务商和限制数据存储资格等应对措施。这些发现促使平台加强了技术校验与持续性安全审计。此举旨在维护人工智能生态链条中的数据安全，确保提供商能够达到更高的安全标准。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-22.html"&gt;2026-11-22 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>利用葡萄糖发电刺激迷走神经，糖尿病大鼠实现血糖调控</title>
-<link>https://www.qbitai.com/2026/11/511904.html</link>
-<guid isPermaLink="false">5a5efc229d82</guid>
-<pubDate>Sun, 22 Nov 2026 01:21:00 -0500</pubDate>
-<description>&lt;p&gt;该研究开发了一种名为NeuroAxis的植入式装置，它利用体内的葡萄糖发电，自动监测血糖并电刺激迷走神经来调节代谢。这一闭环系统能在糖尿病大鼠体内成功恢复正常血糖水平，甚至观察到胰岛β细胞的增殖。尽管该技术在实现自主控糖方面展现出潜力，但由于动物实验与人类生理的差异及装置的长期稳定性问题，其临床应用尚需深入研究。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-22.html"&gt;2026-11-22 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>数学家借助Claude推进千禧年难题证明</title>
-<link>https://www.qbitai.com/2026/11/511870.html</link>
-<guid isPermaLink="false">d1f67c5edc50</guid>
-<pubDate>Sun, 22 Nov 2026 01:03:00 -0500</pubDate>
-<description>&lt;p&gt;Anthropic的数学家利用Claude模型辅助证明了千禧难题Navier–Stokes方程的爆破问题，并在同日公开了相关论文与形式化验证代码。这标志着AI正在深入参与数学证明的生成与整理，引起了学界的广泛讨论。与此同时，也有人类数学家通过长期的独立研究，提交了不依赖AI的黎曼猜想证明草稿，展现了传统研究方式的坚守。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-22.html"&gt;2026-11-22 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>困惑度与人工智能智能水平</title>
-<link>https://openai.com/index/perplexity-and-intelligence</link>
-<guid isPermaLink="false">de5cd1a6d51d</guid>
-<pubDate>Sat, 21 Nov 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;OpenAI首席科学家Jakub Pachocki提出，困惑度（Perplexity）是衡量AI模型预训练进展及预测其“涌现”能力的核心指标。他认为随着模型在这一指标上不断提升，AI已展现出数学研究等领域的变革性能力，并呼吁行业开发者共享这一透明度指标以建立共同的安全标准。该文旨在建立一个科学的基础，以便在AI能力快速演进时，能通过共同的指标设置研发界限与监控机制。&lt;/p&gt;&lt;p&gt;★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-22.html"&gt;2026-11-22 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
