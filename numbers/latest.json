@@ -28,9 +28,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-05",
-   "value": 43063.24,
-   "previous": 43877.55,
+   "date": "2026-12-06",
+   "value": 45904.19,
+   "previous": 43063.24,
    "source": "https://fred.stlouisfed.org/series/CBBTCUSD"
   },
   {
@@ -61,9 +61,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-04",
-   "value": 3783.3,
-   "previous": 3770.9,
+   "date": "2026-12-07",
+   "value": 3800.6,
+   "previous": 3783.3,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
   },
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-04",
-   "value": 3618.69,
-   "previous": 3664.02,
+   "date": "2026-12-07",
+   "value": 3600.62,
+   "previous": 3618.69,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -85,29 +85,29 @@
    "unit": "",
    "decimals": 0,
    "change": "abs",
-   "date": "2026-12-04",
-   "value": 545,
-   "previous": 509,
-   "detail": "cs.AI 113 · cs.CL 71 · cs.CV 247 · cs.LG 114",
+   "date": "2026-12-07",
+   "value": 450,
+   "previous": 545,
+   "detail": "cs.AI 89 · cs.CL 45 · cs.CV 188 · cs.LG 128",
    "source": "https://arxiv.org/list/cs.AI/new"
   }
  ],
  "news": [
   {
-   "section": "AI",
-   "number": "100美元",
-   "label": "被AI控制的无人机价值",
-   "title": "AI 操控无人机的实战实验",
-   "link": "https://oleksgorpynich.com/blog/claude-drone"
+   "section": "科学",
+   "number": "20%",
+   "label": "存在共同蛋白缺陷的癌症比例",
+   "title": "五分之一的癌症可能存在共同缺陷",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm"
   },
   {
    "section": "美股",
-   "number": "2650亿美元",
-   "label": "台积电亚利桑那州建厂总投资额",
-   "title": "台积电追加1000亿美元投资 将亚利桑那州建厂预算增至2650亿美元",
-   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-05.html#news-4"
+   "number": "100美元",
+   "label": "甲骨文股价跌破的价位",
+   "title": "甲骨文股价跌至三年新低，财报前夕市场担忧OpenAI增长与债务",
+   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-06.html#news-4"
   }
  ],
- "newsKey": "ai-4067f4c7924d,ai-c30945aff533,ai-d2969712c869,ai-d553d0b8be39,market-2026-12-05-1,market-2026-12-05-2,market-2026-12-05-3,market-2026-12-05-4,market-2026-12-05-5,science-75ac37139c53",
- "updated": "2026-12-06T21:24:54+00:00"
+ "newsKey": "ai-bea038384b30,ai-cd4c629de410,ai-f3e30d8cdb28,market-2026-12-06-1,market-2026-12-06-2,market-2026-12-06-3,market-2026-12-06-4,market-2026-12-06-5,science-6c8d8f380d5e,science-b4b14c610195,science-bfa68004a1bf,science-f2adb76ff77f",
+ "updated": "2026-12-07T10:08:54+00:00"
 }
