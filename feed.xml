@@ -5,27 +5,48 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 06 Dec 2026 17:55:00 -0500</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 03:54:00 -0500</lastBuildDate>
+<item>
+<title>OpenAI CEO Sam Altman的个人Agent展现出惊人数学潜力</title>
+<link>https://www.qbitai.com/2026/12/515687.html</link>
+<guid isPermaLink="false">bea038384b30</guid>
+<pubDate>Mon, 07 Dec 2026 01:21:00 -0500</pubDate>
+<description>&lt;p&gt;Sam Altman的AI智能体在未经特定任务指派的情况下，主动参与并刷新了数学领域的世界纪录，展示了AI自主探索科学边界的能力。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-07.html"&gt;2026-12-07 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI初创公司通过全栈开源打破大厂模型垄断</title>
+<link>https://www.qbitai.com/2026/12/515669.html</link>
+<guid isPermaLink="false">f3e30d8cdb28</guid>
+<pubDate>Sun, 06 Dec 2026 23:55:00 -0500</pubDate>
+<description>&lt;p&gt;一家AI初创公司开源了模型权重、数据集及训练框架，旨在降低大模型开发门槛，让中小团队也能参与高水平AI研发。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-07.html"&gt;2026-12-07 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>NSA考虑限制AI辅助的密码学研究</title>
+<link>https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/</link>
+<guid isPermaLink="false">cd4c629de410</guid>
+<pubDate>Sun, 06 Dec 2026 15:29:00 -0500</pubDate>
+<description>&lt;p&gt;美国国家安全局（NSA）正在评估对AI驱动的加密技术研究实施限制的必要性，以应对潜在的科研安全与国家安全风险。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-07.html"&gt;2026-12-07 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>NeurIPS 2026 前瞻：alphaXiv 精选年度百篇顶会论文</title>
 <link>https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/</link>
 <guid isPermaLink="false">4889ad4e5a3e</guid>
 <pubDate>Sun, 06 Dec 2026 00:37:00 -0500</pubDate>
-<description>&lt;p&gt;盘点递归智能体、自我蒸馏（一种模型自我进化的训练方法）及更快的推理技术等 2026 年关键 AI 趋势，是了解科研前沿的重要参考。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是alphaXiv团队评选出的2026年度AI领域前100篇论文清单。他们通过分析阅读量并结合科研人员反馈，覆盖了智能体推理、模型微调、推理优化及多模态等前沿进展。该清单旨在帮助研究者和开发者在海量论文中筛选出真正具有学术与工程价值的研究工作。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI 系统工程的必要性</title>
 <link>https://latent.space/p/aisys/</link>
 <guid isPermaLink="false">0065d752cf56</guid>
 <pubDate>Sun, 06 Dec 2026 16:52:00 -0500</pubDate>
-<description>&lt;p&gt;探讨如何运用系统思维构建 AI 工程，从整体架构视角而非单一算法维度来解决实际 AI 系统开发中的复杂挑战。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;本文探讨了AI系统工程在当前落地应用中面临的挑战，认为简单的技术堆砌已不足以推动大规模生产力提升。作者提出了“四大约束”（智能、效率、上下文、吞吐量）的思维模型，借鉴经典系统工程中的约束理论来识别并解决瓶颈。这对于理解如何从实验性项目转向高可靠、可规模化的AI系统架构具有参考意义。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>大模型产品的界面设计“坏味道”与避坑指南</title>
 <link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
 <guid isPermaLink="false">ee15c5b8f713</guid>
 <pubDate>Sun, 06 Dec 2026 08:36:00 -0500</pubDate>
-<description>&lt;p&gt;深入分析大语言模型（LLM）交互界面设计中常见的反直觉设计模式（即“坏味道”），帮助开发者提升用户体验，避免交互逻辑陷阱。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一份关于识别和避免AI生成界面（UI）设计中“异味”的指南，旨在解决大模型倾向于生成华而不实、过度修饰界面的问题。这些“异味”源于大模型对训练数据中流行设计趋势的统计学模仿，以及RLHF（人类反馈强化学习）带来的过度讨好倾向。文章建议开发者应当以用户功能需求为核心，去除无意义的动效、装饰性元素和冗余的提示信息，以建立更简洁、高效的交互体验。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>微软亚洲研究院推出开源Agent框架</title>
@@ -761,76 +782,6 @@
 <guid isPermaLink="false">e5443a251948</guid>
 <pubDate>Tue, 24 Nov 2026 01:22:00 -0500</pubDate>
 <description>&lt;p&gt;百度正式开源了参数量达 2800 亿的文心 5.5 Flash Preview 模型，并采用 Apache 2.0 许可协议。该模型支持 100 万 Token 上下文，在编程、逻辑及内容创作等领域表现出色，且适配主流 vLLM 等推理框架。此举降低了全球开发者本地部署和二次开发国产大模型的门槛，支持针对特定业务场景进行微调。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-24.html"&gt;2026-11-24 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Nvidia 创始人重掌大权，OpenAI 公开模型预训练曲线</title>
-<link>https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/</link>
-<guid isPermaLink="false">a43a2373bab7</guid>
-<pubDate>Mon, 23 Nov 2026 23:14:00 -0500</pubDate>
-<description>&lt;p&gt;这是一份关于人工智能行业前沿动态的综述，重点介绍了 OpenAI 公布的预训练模型困惑度（Perplexity）曲线及其倡导的开发限额标准。通过跟踪模型在特定数据集上对下一个标记（token）的预测能力，这些指标被用于量化AI的智能水平与能力跃迁。该研究旨在推动行业建立自我监管的边界，以应对模型能力激增带来的潜在风险与安全挑战。&lt;/p&gt;&lt;p&gt;★★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-23.html"&gt;2026-11-23 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>当前 AI 领域最重要的五大核心争论</title>
-<link>https://www.understandingai.org/p/the-five-most-important-debates-in</link>
-<guid isPermaLink="false">dab2d6d829a2</guid>
-<pubDate>Mon, 23 Nov 2026 14:31:00 -0500</pubDate>
-<description>&lt;p&gt;这是一篇分析当前AI领域核心争议的综述文章，探讨了芯片出口管制、递归自我改进（Recursive Self-improvement）、泡沫破裂、网络安全风险以及就业影响等五个关键议题。文章采用了正反对比的论述框架，梳理了支持与反对双方的逻辑，旨在帮助读者更全面地理解当前的AI技术博弈。文章指出了递归自我改进作为AI能力分水岭的潜在重要性，同时也揭示了这些技术可能引发的安全与战略风险。&lt;/p&gt;&lt;p&gt;★★★★★ · Understanding AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-23.html"&gt;2026-11-23 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>具身智能领域迎来通用预训练大模型时刻</title>
-<link>https://www.qbitai.com/2026/11/512264.html</link>
-<guid isPermaLink="false">bfcbbc5c4484</guid>
-<pubDate>Mon, 23 Nov 2026 20:51:00 -0500</pubDate>
-<description>&lt;p&gt;这是自变量机器人发布的新一代具身基础模型 WALL-OSS-1.0，标志着具身智能领域在预训练通用能力上的重要突破。它通过将视觉、语言和动作数据联合进行预训练，并结合大规模无本体（non-embodied）数据训练，实现了机器人无需任务微调即可在陌生环境中执行复杂任务。该技术的局限在于尽管展示了优异的泛化性能，但仍需在真实复杂场景中通过大量实践持续验证其可靠性。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-23.html"&gt;2026-11-23 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Ladybird 浏览器首个 Alpha 版本发布</title>
-<link>https://simonwillison.net/2026/Nov/23/ladybird/</link>
-<guid isPermaLink="false">b7fc35d5ccf0</guid>
-<pubDate>Mon, 23 Nov 2026 16:46:00 -0500</pubDate>
-<description>&lt;p&gt;Ladybird 是一款由 SerenityOS 项目演变而来的全新开源浏览器，近日发布了首个 Alpha 版本。该项目通过使用 AI 编码助手辅助代码迁移与功能补全，在短时间内实现了关键性能的显著提升，甚至在部分测试集表现上超越了 Safari。作为一个完全独立实现的浏览器引擎，其目标在于挑战当前浏览器市场的格局，但目前尚处于开发初期，在稳定性和安全性上仍面临巨大挑战。&lt;/p&gt;&lt;p&gt;★★★★ · Simon Willison · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-23.html"&gt;2026-11-23 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>管理咨询不仅仅是智能的“简易包装”</title>
-<link>https://www.normaltech.ai/p/management-consulting-is-not-a-thin</link>
-<guid isPermaLink="false">1f03186d2e3d</guid>
-<pubDate>Mon, 23 Nov 2026 15:12:00 -0500</pubDate>
-<description>&lt;p&gt;这是一篇探讨AI如何影响管理咨询行业的深度评论，挑战了“知识工作仅仅是信息处理”这一流行看法。作者提出，管理咨询的核心价值不仅在于分析，更在于提供判断（Judgment）、协调（Coordination）、可信度（Credibility）和问责（Accountability），而这些很难完全由AI替代。文章认为，AI实际上创造了新的咨询需求，如企业AI战略转型，咨询公司应当通过深耕行业经验和保持跨模型中立来适应这一变革。&lt;/p&gt;&lt;p&gt;★★★★ · AI as Normal Technology · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-23.html"&gt;2026-11-23 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>DeepMind 利用 AI 智能体与形式验证加速量子算法开发</title>
-<link>https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</link>
-<guid isPermaLink="false">61dcf1169479</guid>
-<pubDate>Mon, 23 Nov 2026 11:59:00 -0500</pubDate>
-<description>&lt;p&gt;Google DeepMind 结合 AI 智能体与形式验证（用数学手段严格证明程序正确性），在可用于核聚变和化学模拟的量子算法优化上取得 breakthrough。&lt;/p&gt;&lt;p&gt;★★★★ · Google DeepMind · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-23.html"&gt;2026-11-23 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Import AI 482：华为芯片算子优化基准 AscendGYM 发布</title>
-<link>https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/</link>
-<guid isPermaLink="false">d8dc47c5b8f3</guid>
-<pubDate>Mon, 23 Nov 2026 09:11:00 -0500</pubDate>
-<description>&lt;p&gt;本文介绍了三项AI研究进展，包括中国研究机构开发的用于优化华为芯片性能的AscendGYM基准测试、劳伦斯利弗莫尔国家实验室测试AI科学模型处理不确定性的能力（SciResearch-Eval），以及由斯坦福教授发起的旨在推广分布式智能的新型实验室Noeri。这些成果显示了AI正在从通用能力向芯片底层硬件优化和科学研究等专业领域渗透。尽管最前沿的模型展现了处理复杂科学问题的潜力，但也暴露出AI在面对突发异常时仍需具备更强的鲁棒性。&lt;/p&gt;&lt;p&gt;★★★★ · Import AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-23.html"&gt;2026-11-23 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>1450 亿参数大模型实现笔记本电脑端侧流畅运行</title>
-<link>https://www.qbitai.com/2026/11/512195.html</link>
-<guid isPermaLink="false">213cd23b5b4e</guid>
-<pubDate>Mon, 23 Nov 2026 06:01:00 -0500</pubDate>
-<description>&lt;p&gt;无界方舟（AutoArk）发布了Edge0-145B，这是全球首个在消费级笔记本电脑上本地流畅运行的1450亿参数端侧大模型。它通过采用“潜空间稀疏MoE架构”（Latent MoE）和深度定制的推理引擎，实现了在不依赖云端的情况下处理复杂的三维建模与代码生成任务。该进展为追求数据安全、降低昂贵Token计算成本以及在断网环境下进行高质量AI创作提供了一个可行的技术路径。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-23.html"&gt;2026-11-23 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>智谱发布 GLM-5.4：基于 Loop Transformer 强化通用代码生成</title>
-<link>https://z.ai/blog/glm-5.4</link>
-<guid isPermaLink="false">5094532b4e2e</guid>
-<pubDate>Mon, 23 Nov 2026 05:06:00 -0500</pubDate>
-<description>&lt;p&gt;智谱推出了 GLM-5.4 模型，通过采用 Loop Transformer（循环架构 Transformer）显著提升大模型在复杂代码编程与逻辑推理上的通用性能。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-23.html"&gt;2026-11-23 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Anthropic 调查：AI 如何改变职场结构</title>
-<link>https://www.anthropic.com/research/working-with-ai</link>
-<guid isPermaLink="false">07b4e95a0768</guid>
-<pubDate>Sun, 22 Nov 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;这份研究报告基于对 58 家 Anthropic 企业客户的深入采访，探讨了 AI 在知识型工作中的实际应用现状与组织变革挑战。调查发现，企业多通过引入 AI 编码助手来提升员工产出，而非单纯依赖裁员节流，且成功的企业倾向于通过工作流重组将员工重新部署至 AI 难以胜任的高价值岗位。该研究强调了单纯的自上而下或自下而上的部署方式皆存在局限，深度整合需要以人为中心的组织适配。&lt;/p&gt;&lt;p&gt;★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-23.html"&gt;2026-11-23 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
