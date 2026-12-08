@@ -5,48 +5,69 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/science/</link>
 <description>每天精选 8 条以内最值得一读的科学新发现，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 08 Dec 2026 01:17:00 -0500</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 17:06:00 -0500</lastBuildDate>
+<item>
+<title>物理学家使宏观物体接近量子状态</title>
+<link>https://www.sciencedaily.com/releases/2026/12/261207182454.htm</link>
+<guid isPermaLink="false">f7428314b5fd</guid>
+<pubDate>Mon, 07 Dec 2026 19:42:00 -0500</pubDate>
+<description>&lt;p&gt;通过激光测量与数据过滤技术，物理学家消除了机械梁上的震动噪声，使其处于极其接近量子力学的状态，该实验有助于检验引力是否遵循量子规则。&lt;/p&gt;&lt;p&gt;★★★★★ · ScienceDaily · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>NASA发布南希·格雷斯·罗曼太空望远镜首批新照</title>
 <link>https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/</link>
 <guid isPermaLink="false">c88f4a4c35f8</guid>
 <pubDate>Mon, 07 Dec 2026 15:37:00 -0500</pubDate>
-<description>&lt;p&gt;七张全新的宇宙全景照展现了罗曼太空望远镜快速且高分辨率巡天的实力，为直接成像太阳系外行星铺平了道路。&lt;/p&gt;&lt;p&gt;★★★★★ · NASA · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;NASA的Nancy Grace Roman Space Telescope发布了首批观测图像，展示了该望远镜在高分辨率下快速巡天观测的能力。研究团队通过该望远镜的红外成像和日冕仪（coronagraph，用于遮挡恒星强光以观测周围暗弱天体）技术，对船底座星云、大麦哲伦云及银河系中心等区域进行了观测。这些图像不仅证明了其远超以往设备的巡天速度，也为未来寻找太阳系外行星及揭示暗能量（dark energy）和暗物质（dark matter）之谜奠定了基础。&lt;/p&gt;&lt;p&gt;★★★★★ · NASA · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>NASA的DART任务在小行星双卫一上撞出了巨大陨石坑</title>
-<link>https://phys.org/news/2026-12-nasa-dart-mission-huge-crater.html</link>
-<guid isPermaLink="false">da10804db9b9</guid>
-<pubDate>Mon, 07 Dec 2026 23:20:00 -0500</pubDate>
-<description>&lt;p&gt;NASA的双小行星重定向测试（DART）任务通过主动撞击小行星双卫一（Dimorphos），实地验证了撞击对小行星的影响。&lt;/p&gt;&lt;p&gt;★★★★ · Phys.org · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>复杂细胞起源的新发现：细菌贡献被低估</title>
+<link>https://phys.org/news/2026-12-parents-complex-cells-reanalysis-bacterial.html</link>
+<guid isPermaLink="false">62ebdb76c43f</guid>
+<pubDate>Tue, 08 Dec 2026 16:50:00 -0500</pubDate>
+<description>&lt;p&gt;基因组分析显示，真核生物（eukaryotes，具有复杂细胞核的生物）的起源并非单一来源，而是细菌与古菌在早期演化中各贡献了大约一半的基因物质。&lt;/p&gt;&lt;p&gt;★★★★ · Phys.org · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>计算机如何检验人工智能生成的数学证明</title>
-<link>https://phys.org/news/2026-12-ai-generated-math-proof.html</link>
-<guid isPermaLink="false">880ce0412932</guid>
-<pubDate>Mon, 07 Dec 2026 22:40:00 -0500</pubDate>
-<description>&lt;p&gt;在自主人工智能代理打破数十年未解数学难题的僵局后，数学界引发了对如何验证AI成果的热烈讨论，标志着AI在数学领域变得难以忽视。&lt;/p&gt;&lt;p&gt;★★★★ · Phys.org · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>AI工具助力新型癌症药物研发</title>
+<link>https://phys.org/news/2026-12-ai-tool-conjugate-drugs-future.html</link>
+<guid isPermaLink="false">101227815939</guid>
+<pubDate>Tue, 08 Dec 2026 16:40:00 -0500</pubDate>
+<description>&lt;p&gt;工程师开发了一种AI工具，专门用于设计“共轭药物（conjugate drugs）”，即将两种分子结合以更精准地引导细胞摧毁癌细胞。&lt;/p&gt;&lt;p&gt;★★★★ · Phys.org · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>热层中的卫星</title>
-<link>https://science.nasa.gov/svs/satellites-in-the-thermosphere/</link>
-<guid isPermaLink="false">dcb4ed5118d5</guid>
-<pubDate>Mon, 07 Dec 2026 12:00:00 -0500</pubDate>
-<description>&lt;p&gt;科学可视化展示了2024年5月多场强烈太阳耀斑和日冕物质抛射（CME）袭向地球时，对大气层高层产生的影响。&lt;/p&gt;&lt;p&gt;★★★ · NASA · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>NASA开启空间天气监测卫星星座项目</title>
+<link>https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/</link>
+<guid isPermaLink="false">dc9ca3a29354</guid>
+<pubDate>Tue, 08 Dec 2026 16:00:00 -0500</pubDate>
+<description>&lt;p&gt;NASA选中Rocket Lab与Impulse Space公司合作，利用低地球轨道卫星组网监测空间天气，旨在保护地球基础设施免受太阳活动影响。&lt;/p&gt;&lt;p&gt;★★★★ · NASA · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>从玻尔兹曼大脑的荒谬性中能学到什么？</title>
-<link>https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/</link>
-<guid isPermaLink="false">ac585878e6c9</guid>
-<pubDate>Mon, 07 Dec 2026 10:30:00 -0500</pubDate>
-<description>&lt;p&gt;统计力学（statistical mechanics）表明，宇宙尽头可能会随机产生无身体的孤立大脑；避开这一荒谬结论能为理论物理提供有用的衡量标准。&lt;/p&gt;&lt;p&gt;★★★ · Quanta Magazine · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>土卫二的天然浓缩机制或更易发现外星生命</title>
+<link>https://www.sciencedaily.com/releases/2026/12/261207182459.htm</link>
+<guid isPermaLink="false">a828fe881e21</guid>
+<pubDate>Tue, 08 Dec 2026 08:42:00 -0500</pubDate>
+<description>&lt;p&gt;土卫二（Enceladus）上的冰壳下海洋喷出的液滴在冻结过程中会将化学物质浓缩进冰粒中，这或许能让科学家更容易捕捉到生命活动的分子印记。&lt;/p&gt;&lt;p&gt;★★★★ · ScienceDaily · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>用其他语言向AI提问时，其能耗可能会飙升</title>
-<link>https://www.sciencenews.org/article/ai-question-languages-energy-english</link>
-<guid isPermaLink="false">59b1c78a985d</guid>
-<pubDate>Mon, 07 Dec 2026 09:00:00 -0500</pubDate>
-<description>&lt;p&gt;研究发现，在使用某些非英语语言时，人工智能（AI）消耗的能量可能比英语高出100倍以上，且更容易给出错误答案。&lt;/p&gt;&lt;p&gt;★★★ · Science News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>美国政府简化风电项目审批</title>
+<link>https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/</link>
+<guid isPermaLink="false">d3c234885e16</guid>
+<pubDate>Tue, 08 Dec 2026 15:14:00 -0500</pubDate>
+<description>&lt;p&gt;得益于近期的基础设施法案，美国政府加快了风力发电项目的审批流程，旨在推动清洁能源布局。&lt;/p&gt;&lt;p&gt;★★★ · Ars Technica · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>多巴超级火山仍有岩浆储备</title>
+<link>https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/</link>
+<guid isPermaLink="false">db1239298683</guid>
+<pubDate>Tue, 08 Dec 2026 11:52:00 -0500</pubDate>
+<description>&lt;p&gt;研究显示多巴（Toba）超级火山下方仍存在新鲜岩浆，表明其具备喷发潜力，但规模预计远不及历史上已知的超级喷发。&lt;/p&gt;&lt;p&gt;★★★ · Ars Technica · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>物理学家将目前最大宏观物体“挤压”至接近量子态</title>
+<link>https://phys.org/news/2026-12-physicists-largest-quantum-state.html</link>
+<guid isPermaLink="false">e2bd5e95d573</guid>
+<pubDate>Mon, 07 Dec 2026 05:00:00 -0500</pubDate>
+<description>&lt;p&gt;麻省理工学院（MIT）等机构的物理学家通过连续光学测量和条件压缩技术，成功将一个长约70微米的微型悬臂梁（cantilever）冷却并压缩至接近量子基态。研究人员利用激光在光学腔中对悬臂梁的振动进行数千次连续反射测量，并运用维纳滤波（Wiener filtering）技术，在增加动量不确定性的同时大幅减少了位移测量中的经典噪声。这是迄今为止利用条件压缩技术使之进入近量子态的最大物体，为未来探讨引力是否具有量子特性提供了重要实验平台。&lt;/p&gt;&lt;p&gt;★★★★★ · Phys.org · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-12-07.html"&gt;2026-12-07 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>联合国报告：全球近9.1亿人面临严重用水不安全问题</title>
@@ -54,13 +75,6 @@
 <guid isPermaLink="false">d36cfb22af45</guid>
 <pubDate>Mon, 07 Dec 2026 05:00:00 -0500</pubDate>
 <description>&lt;p&gt;研究者基于联合国大学（UNU）等机构发布的全球报告，首次通过基于个人经历的个体水不安全体验量表（Individual Water InSecurity Experiences，简称WISE Scales）和盖洛普世界民意调查（Gallup World Poll），估算出全球约有9.09亿人（占15岁及以上人口的14.7%）面临干扰日常生活的严重水不安全问题。研究人员通过76国的实地调查与机器学习模型对全球进行了估算，发现低收入人群、撒哈拉以南非洲以及亚太地区受影响最为严重。该研究直接衡量了人们的需求是否得到满足，为追踪和解决水危机提供了重要基准，但仍依赖自评量表。&lt;/p&gt;&lt;p&gt;★★★★★ · Phys.org · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-12-07.html"&gt;2026-12-07 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>物理学家将目前最大宏观物体“挤压”至接近量子态</title>
-<link>https://phys.org/news/2026-12-physicists-largest-quantum-state.html</link>
-<guid isPermaLink="false">e2bd5e95d573</guid>
-<pubDate>Mon, 07 Dec 2026 05:00:00 -0500</pubDate>
-<description>&lt;p&gt;麻省理工学院（MIT）等机构的物理学家通过连续光学测量和条件压缩技术，成功将一个长约70微米的微型悬臂梁（cantilever）冷却并压缩至接近量子基态。研究人员利用激光在光学腔中对悬臂梁的振动进行数千次连续反射测量，并运用维纳滤波（Wiener filtering）技术，在增加动量不确定性的同时大幅减少了位移测量中的经典噪声。这是迄今为止利用条件压缩技术使之进入近量子态的最大物体，为未来探讨引力是否具有量子特性提供了重要实验平台。&lt;/p&gt;&lt;p&gt;★★★★ · Phys.org · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-12-07.html"&gt;2026-12-07 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Columbia University 团队在金属中捕获电子波，证实百年量子预测</title>
