@@ -28,9 +28,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-06",
-   "value": 45904.19,
-   "previous": 43063.24,
+   "date": "2026-12-07",
+   "value": 46775.25,
+   "previous": 45904.19,
    "source": "https://fred.stlouisfed.org/series/CBBTCUSD"
   },
   {
@@ -62,8 +62,8 @@
    "decimals": 0,
    "change": "pct",
    "date": "2026-12-07",
-   "value": 3800.6,
-   "previous": 3783.3,
+   "value": 3805.7,
+   "previous": 3784.8,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
   },
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-07",
-   "value": 3600.62,
-   "previous": 3618.69,
+   "date": "2026-12-08",
+   "value": 3603.98,
+   "previous": 3600.62,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -94,20 +94,27 @@
  ],
  "news": [
   {
+   "section": "AI",
+   "number": "14%",
+   "label": "社会科学家使用AI工具研究启动数量提升幅度",
+   "title": "Claude Code助力社会科学研究效率",
+   "link": "https://www.anthropic.com/research/social-science-rct"
+  },
+  {
    "section": "科学",
-   "number": "20%",
-   "label": "存在共同蛋白缺陷的癌症比例",
-   "title": "五分之一的癌症可能存在共同缺陷",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm"
+   "number": "9.1亿人",
+   "label": "全球面临严重用水不安全问题的人口规模",
+   "title": "联合国报告：全球近9.1亿人面临严重用水不安全问题",
+   "link": "https://phys.org/news/2026-12-billion-struggle.html"
   },
   {
    "section": "美股",
    "number": "100美元",
-   "label": "甲骨文股价跌破的价位",
+   "label": "甲骨文跌破的三年新低股价阈值",
    "title": "甲骨文股价跌至三年新低，财报前夕市场担忧OpenAI增长与债务",
    "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-06.html#news-4"
   }
  ],
- "newsKey": "ai-bea038384b30,ai-cd4c629de410,ai-f3e30d8cdb28,market-2026-12-06-1,market-2026-12-06-2,market-2026-12-06-3,market-2026-12-06-4,market-2026-12-06-5,science-6c8d8f380d5e,science-b4b14c610195,science-bfa68004a1bf,science-f2adb76ff77f",
- "updated": "2026-12-07T10:08:54+00:00"
+ "newsKey": "ai-27d5b9900f1a,ai-40bcf391c440,ai-4292ab1b15c5,ai-bea038384b30,ai-cd4c629de410,ai-ebacc5aff535,ai-f3e30d8cdb28,ai-f9314df5b8b1,market-2026-12-06-1,market-2026-12-06-2,market-2026-12-06-3,market-2026-12-06-4,market-2026-12-06-5,science-20dd245decf0,science-d36cfb22af45,science-e2bd5e95d573,science-e83551748f6d",
+ "updated": "2026-12-08T03:07:17+00:00"
 }
