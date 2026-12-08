@@ -6,6 +6,13 @@
 <description>每天一篇值得读原文的英文长文，附中文导读。</description>
 <language>zh-CN</language>
 <item>
+<title>电话的召唤：电话技术如何重塑现代思维与社会有机体的神经系统</title>
+<link>https://jiande.is-a.si/ai-frontier-digest/longread/2026/2026-12-07.html</link>
+<guid isPermaLink="false">longread-2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 07:00:00 -0500</pubDate>
+<description>&lt;p&gt;在这篇文章中，作者玛丽亚·波波娃（Maria Popova）评述了詹姆斯·格雷克（James Gleick）的著作《电话：一部新历史》（The Telephone: A New History）。文章指出，任何通信技术不仅是工具，更是一个容纳人类价值观与自我认知的“容器”。电话作为现代计算机的前身，在历史进程中悄然改变了世界的“超大脑”（übermind）。文中回顾了电话发明初期人们如何通过隐喻（如高速公路、水库、神经系统等）来理解这一新生事物，并探讨了它如何通过“折叠”时空彻底重塑人类社会：它解放了居住空间，促进了城市化与郊区化，并催生了首批女性接线员职业。此外，文章还提到了电话在社会治理与人文关怀中的深远影响，例如首个自杀预防热线的建立，将交流视为一种心理健康与联结的媒介。作者强调，这种技术如何迅速融入人类生活的底层，成为社会有机体不可或缺的神经系统。&lt;/p&gt;&lt;p&gt;The Marginalian · &lt;a href="https://www.themarginalian.org/2026/12/06/telephone-james-gleick/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>大脑如何感知时间：神经元是在预测未来还是在记录过去？</title>
 <link>https://jiande.is-a.si/ai-frontier-digest/longread/2026/2026-12-06.html</link>
 <guid isPermaLink="false">longread-2026-12-06</guid>
@@ -207,13 +214,6 @@
 <guid isPermaLink="false">longread-2026-11-07</guid>
 <pubDate>Sat, 07 Nov 2026 07:00:00 -0500</pubDate>
 <description>&lt;p&gt;随着人工智能（AI）在解决费马大定理（Fermat’s Last Theorem）及千禧年大奖难题（Clay Millennium Prize problems）等方面取得突破，数学界陷入了乐观与恐慌并存的复杂情绪中。作者Atoosa Kasirzadeh作为哲学家与数学家，指出当前焦虑的根源在于我们过分推崇“清单模型”（checklist model），即认为数学进步仅在于破解预设的难题。作者提出了与之相对的“生成性相遇模型”（generative encounter model），回顾了George Dantzig在线性规划（linear programming）以及Norbert Wiener在控制论（cybernetics）中的工作，论证了数学的本质在于通过与现实世界的复杂遭遇（encounter），将混沌转化为结构，从而创造新的数学分支。文章主张，AI的出现不应被视为数学研究的终结，而是一个重构数学激励机制、教育体系与研究范式的契机。我们应将重点从单一的“证明难题”转向更具社会意义的命题，如构建可证明安全的网络基础设施（provably safe cyber infrastructure）和理解深度学习（deep learning）的认知机制，使数学回归到服务于人类繁荣与社会健康的核心价值上来。&lt;/p&gt;&lt;p&gt;Noema · &lt;a href="https://www.noemamag.com/a-new-dawn-for-mathematical-progress"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>从鸽子大脑到机器意识的进化路径</title>
-<link>https://jiande.is-a.si/ai-frontier-digest/longread/2026/2026-11-06.html</link>
-<guid isPermaLink="false">longread-2026-11-06</guid>
-<pubDate>Fri, 06 Nov 2026 07:00:00 -0500</pubDate>
-<description>&lt;p&gt;本文采访了比较认知研究员Edward Wasserman，探讨了动物智能、学习机制与机器意识之间的深刻关联。Wasserman四十多年来一直致力于研究鸽子的认知能力，他指出鸽子虽能掌握复杂的概念，但其背后的驱动力主要源于“效果律（law of effect）”——即基于反馈的试错学习。这种简单的进化机制不仅解释了动物行为，也是现代大语言模型（LLM）的底层逻辑。Wasserman对动物拥有主观意识（consciousness）的观点持审慎态度，认为将复杂的行为解释为心理体验（mentalistic reasoning）往往缺乏科学效用。他进一步提出，行为的稳定性与可变性之间存在一个“混沌边缘（edge of chaos）”，这不仅是生物适应环境的关键，也是优化人工智能算法的核心。他认为，虽然AI的对话表现得与人类无异，但这源于其对人类过往经验的整合，而非其具备了内在的意识。&lt;/p&gt;&lt;p&gt;Nautilus · &lt;a href="https://nautil.us/the-evolutionary-arc-from-pigeon-brains-to-machine-consciousness-1286380/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
