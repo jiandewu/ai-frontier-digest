@@ -8,16 +8,16 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
+| ★★★★ | [自动驾驶出租车对盲人的意义与挑战](https://www.understandingai.org/p/robotaxis-could-be-revolutionary) | 自动驾驶出租车（Robotaxi）有望为盲人带来独立出行的革命性体验，但轮椅使用者面临的无障碍设施不足问题同样值得关注。 | Understanding AI |
+| ★★★★ | [国内实现芯片级抗量子安全固件](https://www.qbitai.com/2026/12/515980.html) | 面对量子计算带来的潜在密码破解威胁，国内公司已率先在底层固件层面实现抗量子加密升级，保障核心数据资产安全。 | 量子位 |
+| ★★★★ | [GPT-6.3与Sonnet 5.6竞相发布](https://www.qbitai.com/2026/12/515954.html) | 基座模型（Base Model，AI系统的基础引擎）迭代速度飞快，展现了极高的性价比与复杂任务处理能力。 | 量子位 |
+| ★★★★ | [具身智能六级进化路线图](https://huggingface.co/papers/2612.05701) | 研究提出了衡量具身智能（即具有物理实体并能与环境交互的智能系统）水平的六级框架，并指出目前尚无系统达到持续自主进化的门槛。 | HF Daily Papers |
 | ★★★★ | [Cohere发布Transcribe 2语音转文字模型系列](https://simonwillison.net/2026/Dec/7/transcribe-2/) | Cohere推出了包含标准版和轻量级Nano版的Transcribe 2语音模型，均采用Apache 2.0开源协议。其Nano版仅不到1GB，适合在本地或轻量级环境中实现高效的实时语音转写。 | Simon Willison |
-| ★★★★ | [OpenAI CEO Sam Altman的个人Agent展现出惊人数学潜力](https://www.qbitai.com/2026/12/515687.html) | Sam Altman的AI智能体在未经特定任务指派的情况下，主动参与并刷新了数学领域的世界纪录，展示了AI自主探索科学边界的能力。 | 量子位 |
-| ★★★★ | [AI初创公司通过全栈开源打破大厂模型垄断](https://www.qbitai.com/2026/12/515669.html) | 一家AI初创公司开源了模型权重、数据集及训练框架，旨在降低大模型开发门槛，让中小团队也能参与高水平AI研发。 | 量子位 |
 | ★★★★ | [AISI发布关于AI影响人类行为的研究总结](https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people) | 美国人工智能安全研究所（AISI）汇总了两年来的研究成果，深入探讨了AI系统如何影响人类信念及行为，以及可能带来的潜在风险。 | AISI |
 | ★★★★ | [NSA考虑限制AI辅助的密码学研究](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) | 美国国家安全局（NSA）正在评估对AI驱动的加密技术研究实施限制的必要性，以应对潜在的科研安全与国家安全风险。 | Hacker News |
-| ★★★★ | [NeurIPS 2026 前瞻：alphaXiv 精选年度百篇顶会论文](https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/) | 盘点递归智能体、自我蒸馏（一种模型自我进化的训练方法）及更快的推理技术等 2026 年关键 AI 趋势，是了解科研前沿的重要参考。 | Latent Space |
+| ★★★ | [互联网时间回溯如何优化AI预测模型](https://latent.space/p/time-travel/) | 一种新的AI搜索工具允许研究者回顾互联网历史数据，从而训练AI模型进行更精准的未来预测。 | Latent Space |
+| ★★★ | [实时交互视频模型Vidu S3发布](https://huggingface.co/papers/2612.05429) | 新型视频模型Vidu S3支持1080p高清实时交互、视频编辑及代码驱动的游戏交互，引入了混合专家模型架构。 | HF Daily Papers |
 | ★★★ | [机器人技术助力个性化细胞疗法](https://latent.space/p/multiply/) | Multiply Labs利用机器人自动化技术解决个性化药物生产难题，通过低成本制造技术将昂贵的定制细胞疗法推向规模化应用。 | Latent Space |
-| ★★★ | [Hugging Face推广通用适配器技术](https://huggingface.co/blog/harness-adapters-for-all) | Hugging Face倡导普及Adapters技术，这是一种高效微调方法，无需重新训练全量参数即可让已有模型适配不同任务。 | Hugging Face |
-| ★★★ | [Claude Code助力社会科学研究效率](https://www.anthropic.com/research/social-science-rct) | 研究显示，为社会科学家提供Claude Code辅助工具后，实证研究项目的启动数量提升了14%，但论文发表效率尚未显著改善。 | Anthropic |
-| ★★★ | [大模型产品的界面设计“坏味道”与避坑指南](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) | 深入分析大语言模型（LLM）交互界面设计中常见的反直觉设计模式（即“坏味道”），帮助开发者提升用户体验，避免交互逻辑陷阱。 | Hacker News |
 
 <!-- latest:end -->
 
@@ -25,13 +25,13 @@
 
 <!-- archive:start -->
 
+- [2026-12-08](digest/2026/2026-12-08.md)：6 条精选
 - [2026-12-07](digest/2026/2026-12-07.md)：8 条精选
 - [2026-12-06](digest/2026/2026-12-06.md)：6 条精选
 - [2026-12-05](digest/2026/2026-12-05.md)：6 条精选
 - [2026-12-04](digest/2026/2026-12-04.md)：10 条精选
 - [2026-12-03](digest/2026/2026-12-03.md)：10 条精选
 - [2026-12-02](digest/2026/2026-12-02.md)：10 条精选
-- [2026-12-01](digest/2026/2026-12-01.md)：10 条精选
 - [2026-W49（11-30 至 12-06）](digest/2026/2026-W49.md)：10 条精选
 - [2026-W48（11-23 至 11-29）](digest/2026/2026-W48.md)：10 条精选
 - [2026-W47（11-16 至 11-22）](digest/2026/2026-W47.md)：10 条精选
