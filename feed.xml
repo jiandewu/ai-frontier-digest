@@ -5,13 +5,83 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 08 Dec 2026 21:06:00 -0500</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 13:23:00 -0500</lastBuildDate>
+<item>
+<title>Nano Banana 3：谷歌图像生成模型的年度更新</title>
+<link>https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/</link>
+<guid isPermaLink="false">e1b34cb7b142</guid>
+<pubDate>Wed, 09 Dec 2026 07:07:00 -0500</pubDate>
+<description>&lt;p&gt;谷歌发布了新款图像生成模型 Nano Banana 3，重点强调了更强的可编辑性，进一步提升了 AI 在设计工具领域的替代能力。&lt;/p&gt;&lt;p&gt;★★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-09.html"&gt;2026-12-09 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Mazda 与 OpenAI 合作探索汽车设计 AI 智能体</title>
+<link>https://openai.com/index/mazda-openai-automotive-design-astra</link>
+<guid isPermaLink="false">cb517d005a38</guid>
+<pubDate>Wed, 09 Dec 2026 11:00:00 -0500</pubDate>
+<description>&lt;p&gt;双方利用 AI 智能体（具备自主行动能力的 AI 程序）进行汽车仿真实验，旨在优化碰撞安全性、空气动力学及研发流程。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-09.html"&gt;2026-12-09 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Theta：神经网络领域的首个基础模型</title>
+<link>https://weightspacelabs.ai/theta/</link>
+<guid isPermaLink="false">ca703b2957d0</guid>
+<pubDate>Wed, 09 Dec 2026 09:59:00 -0500</pubDate>
+<description>&lt;p&gt;Theta 被定义为神经网络架构本身的基础模型，旨在通过对模型结构的学习来实现更高效的 AI 模型设计。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-09.html"&gt;2026-12-09 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>dbshare.town：利用AT Protocol实现SQLite数据库共享</title>
+<link>https://simonwillison.net/2026/Dec/9/dbshare-town/</link>
+<guid isPermaLink="false">9a633cb62f88</guid>
+<pubDate>Tue, 08 Dec 2026 23:01:00 -0500</pubDate>
+<description>&lt;p&gt;dbshare.town 允许用户在 Bluesky 的 AT Protocol 分布式社交网络上托管和分享 SQLite 数据库文件，展示了去中心化协议在非社交媒体数据存储方面的应用潜力。&lt;/p&gt;&lt;p&gt;★★★★ · Simon Willison · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-09.html"&gt;2026-12-09 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CUGA：具备监听与反馈能力的智能体框架</title>
+<link>https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</link>
+<guid isPermaLink="false">ea9365aaf40a</guid>
+<pubDate>Wed, 09 Dec 2026 12:04:00 -0500</pubDate>
+<description>&lt;p&gt;CUGA 展示了一种新型智能体，能够主动监听环境、执行动作并向用户上报结果，体现了任务导向 AI 的进步。&lt;/p&gt;&lt;p&gt;★★★ · Hugging Face · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-09.html"&gt;2026-12-09 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>国产灵巧手技术突破：物理AI的硬件进阶</title>
+<link>https://www.qbitai.com/2026/12/516225.html</link>
+<guid isPermaLink="false">225819438e51</guid>
+<pubDate>Wed, 09 Dec 2026 10:49:00 -0500</pubDate>
+<description>&lt;p&gt;高端腱绳驱动灵巧手（模仿人类手部精细动作的机械结构）在迪拜引发关注，反映了物理 AI 领域对高质量硬件工程的迫切需求。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-09.html"&gt;2026-12-09 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI 视频生成成本大幅下降</title>
+<link>https://www.qbitai.com/2026/12/516214.html</link>
+<guid isPermaLink="false">40e5b3b576d1</guid>
+<pubDate>Wed, 09 Dec 2026 10:22:00 -0500</pubDate>
+<description>&lt;p&gt;秘塔将 MiniMax H3 模型的视频生成价格降至 1 分钱/秒，极大地降低了高质量 AI 视频创作的经济门槛。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-09.html"&gt;2026-12-09 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>深度讨论：如何看待当前的 AI 高管发言？</title>
+<link>https://news.ycombinator.com/item?id=50822944</link>
+<guid isPermaLink="false">d724972858ae</guid>
+<pubDate>Wed, 09 Dec 2026 09:23:00 -0500</pubDate>
+<description>&lt;p&gt;针对 AI 行业高管言论的争议性讨论，引发了公众对 AI 商业叙事与技术现实之间鸿沟的思考。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-09.html"&gt;2026-12-09 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>recall-eval：评估 AI 智能体记忆能力的测试集</title>
+<link>https://huggingface.co/blog/recall-eval</link>
+<guid isPermaLink="false">26005cd2c688</guid>
+<pubDate>Tue, 08 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;Hugging Face 推出 recall-eval，用于客观衡量智能体从历史记忆中提取关键信息回答问题的能力。&lt;/p&gt;&lt;p&gt;★★★ · Hugging Face · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-09.html"&gt;2026-12-09 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>自动驾驶出租车对盲人的意义与挑战</title>
 <link>https://www.understandingai.org/p/robotaxis-could-be-revolutionary</link>
 <guid isPermaLink="false">d191d685c6c9</guid>
 <pubDate>Tue, 08 Dec 2026 10:26:00 -0500</pubDate>
 <description>&lt;p&gt;无人驾驶出租车（Robotaxis）利用自动驾驶技术为盲人提供了前所未有的独立出行体验。该技术通过实时感知周围环境，减少了用户依赖他人协助或面对不可预测的人工服务（如拒绝导盲犬上车）的需求。尽管对盲人群体意义重大，但目前缺乏轮椅友好型的车型，引发了残障人士对于公平性与技术普及速度的担忧。&lt;/p&gt;&lt;p&gt;★★★★ · Understanding AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Google DeepMind 推出 Nano Banana 3：精准控制图像生成</title>
+<link>https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/</link>
+<guid isPermaLink="false">dae8af6d8553</guid>
+<pubDate>Tue, 08 Dec 2026 09:20:00 -0500</pubDate>
+<description>&lt;p&gt;Nano Banana 3 是谷歌推出的全新图像处理模型，专注于实现精细的视觉创作与编辑。它通过空间智能技术识别并隔离图像中的独立对象，支持将图像拆分为图层进行分步编辑，同时保持光影和角色的连贯性。该模型旨在提升设计效率，但也受限于其特定集成工具的应用范围。&lt;/p&gt;&lt;p&gt;★★★★ · Google DeepMind · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>国内实现芯片级抗量子安全固件</title>
@@ -32,7 +102,7 @@
 <link>https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</link>
 <guid isPermaLink="false">177911766bc5</guid>
 <pubDate>Mon, 07 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;AISI 的测评显示，Kimi K3.1 Pro 在网络安全任务的表现已能媲美 Claude Mythos 5，是首个达到此技术水平的开放权重模型。&lt;/p&gt;&lt;p&gt;★★★★ · AISI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是关于人工智能安全研究所（AISI）测试 Kimi K3.1 Pro 模型在网络攻防任务中表现的报告。研究通过模拟企业网络环境，发现该模型在攻防能力上已与当时的顶级闭源模型 Claude Mythos 5 持平，且并未出现拒绝执行指令的情况。该研究揭示了开源权重模型在网络安全威胁方面的快速进步，但也指出模拟环境与真实复杂网络仍存在差距。&lt;/p&gt;&lt;p&gt;★★★★ · AISI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>具身智能六级进化路线图</title>
@@ -46,7 +116,7 @@
 <link>https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/</link>
 <guid isPermaLink="false">dd694cc3ffee</guid>
 <pubDate>Tue, 08 Dec 2026 17:34:00 -0500</pubDate>
-<description>&lt;p&gt;Google Research 与世界气象组织（WMO）合作，利用全球模型实现高精度的本地洪水预报，展示了 AI 在气候与可持续发展领域的社会价值。&lt;/p&gt;&lt;p&gt;★★★ · Google Research · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一项谷歌与世界气象组织（WMO）合作的试点项目，利用机器学习进行全球洪水预测。该系统通过训练长短期记忆网络（LSTM）来学习降雨与径流模式，能为缺乏监测设备的地区提供早期预警。尽管在部分领域其精度已与传统专业模型相当，但在实时数据同化等特定环节，其表现仍受限于对地方性实时条件的掌握。&lt;/p&gt;&lt;p&gt;★★★ · Google Research · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>限制 AI 用于密码学研究遭质疑</title>
@@ -60,21 +130,14 @@
 <link>https://openai.com/index/vulnerability-response-with-ai</link>
 <guid isPermaLink="false">32a73805d662</guid>
 <pubDate>Tue, 08 Dec 2026 13:00:00 -0500</pubDate>
-<description>&lt;p&gt;OpenAI 演示了如何利用 Codex 模型进行安全漏洞的快速评估与防御，在补丁发布前增强软件系统的安全性。&lt;/p&gt;&lt;p&gt;★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;该条目探讨了利用 AI 模型加速识别与修复软件漏洞的协同工作模式。通过分析二进制文件和代码逻辑，AI 能够协助研究人员快速定位跨产品的逻辑漏洞，并辅助设计临时防御措施。尽管该技术有效缩短了从漏洞发现到补丁部署的周期，但也面临着攻击者同样利用 AI 提升攻击能力的潜在风险。&lt;/p&gt;&lt;p&gt;★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>2026 年 AI 行业年度总结</title>
 <link>https://openrouter.ai/state-of-ai/2026</link>
 <guid isPermaLink="false">bb3d53942d34</guid>
 <pubDate>Tue, 08 Dec 2026 12:00:00 -0500</pubDate>
-<description>&lt;p&gt;梳理了 2026 年 AI 领域的核心进展与趋势，总结了行业的技术突破与瓶颈。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>智能体商务的未来：当AI开始自主交易</title>
-<link>https://latent.space/p/apify/</link>
-<guid isPermaLink="false">250573c39c7c</guid>
-<pubDate>Tue, 08 Dec 2026 11:00:00 -0500</pubDate>
-<description>&lt;p&gt;Apify CEO Jan Čurn 探讨了 AI 智能体（Agent，能自主执行任务的程序）在网络数据获取和商务交易中的应用，尤其是如何授权智能体在受限预算下自主购买 API 服务，引发关于 AI 自治决策的讨论。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;本条目汇总了 OpenRouter 在 2026 年处理 3.1 兆亿 Token 的大数据，展示了 AI 行业从人机交互向智能体（Agent）驱动的范式转移。通过分析工具调用率和请求频率，报告指出智能体已占据 Token 消耗的主体，并推动了推理成本的显著下降。该数据反映了 AI 市场对经济高效推理方案的迫切需求及其在处理复杂任务时的指数级增长。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Cohere发布Transcribe 2语音转文字模型系列</title>
@@ -747,76 +810,6 @@
 <guid isPermaLink="false">ccb9331ad406</guid>
 <pubDate>Tue, 24 Nov 2026 19:00:00 -0500</pubDate>
 <description>&lt;p&gt;NightWatch是一个专为计算机操作智能体（CUA）设计的框架，旨在解决智能体因视觉语言模型推理延迟而导致的决策滞后问题。它通过搭载一个0.8B参数的轻量级监控模型，实现对屏幕动态界面的实时感知，确保智能体的动作始终基于最新环境状态。该方案不仅显著提升了任务成功率，还通过降低空转时间显著提升了操作效率，为实现连续、实时的环境感知提供了新思路。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-26.html"&gt;2026-11-26 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>适应 Gemini 4 Neon 的工程实践调整</title>
-<link>https://www.philschmid.de/gemini-4-neon-context-engineering</link>
-<guid isPermaLink="false">b6450dbdba26</guid>
-<pubDate>Tue, 24 Nov 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;这是一篇关于优化AI编程代理（coding agent）上下文（context）工程的实践总结，针对 Gemini 4 Neon 模型进行了策略调整。作者建议通过删除冲突的硬性规则、将重复的工具说明合并进接口定义、按需加载“技能（skills）”以及利用视觉输入进行验证，来减少模型无效的思维消耗。该方法旨在通过精简上下文来提升模型解决复杂任务的准确性，并避免了过时规则带来的干扰。&lt;/p&gt;&lt;p&gt;★★★★★ · Phil Schmid · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-25.html"&gt;2026-11-25 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI 加速数学证明进程</title>
-<link>https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/</link>
-<guid isPermaLink="false">c7c801f91e25</guid>
-<pubDate>Wed, 25 Nov 2026 17:23:00 -0500</pubDate>
-<description>&lt;p&gt;这是一篇关于近期AI在数学证明领域突飞猛进的综述，特别是关于矩阵乘法复杂度常数ω=9/4的研究。这些成果主要依靠AI辅助生成复杂证明逻辑，并由Lean等工具进行严格验证。其核心意义在于AI突破了人类科学家的直觉边界，但也因验证海量论文的真实性和潜在的伪影而面临挑战。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-25.html"&gt;2026-11-25 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Anthropic提出的GRH精简验证方法</title>
-<link>https://github.com/lsernau/grh-lean</link>
-<guid isPermaLink="false">f63f4cad1468</guid>
-<pubDate>Wed, 25 Nov 2026 16:48:00 -0500</pubDate>
-<description>&lt;p&gt;这是Anthropic发布的关于广义黎曼猜想（GRH）的Lean 4验证工程，旨在通过形式化验证方法确证数学论点的正确性。该项目基于数学家Levent Alpöge的研究，通过Claude辅助缩减代码量并利用Lean定理证明助手进行机器检查。目前仅通过了机器校准，尚未经同行人工复核，展现了AI在处理超大规模数学逻辑证明上的潜力。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-25.html"&gt;2026-11-25 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>科学界对AI Agent的边界探讨</title>
-<link>https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents</link>
-<guid isPermaLink="false">37b5c9ba9326</guid>
-<pubDate>Wed, 25 Nov 2026 13:52:00 -0500</pubDate>
-<description>&lt;p&gt;这篇文章探讨了科学家在科研中引入AI智能体时的伦理与责任边界。通过访谈多领域科研人员，明确了AI在数据分析和文献整理中应遵循验证、隐私、客观性等五大科学信任维度。其核心观点是AI虽能提高效率，但科学家必须对AI产出的结果进行严格把关，严禁完全丧失人工判读与责任归属。&lt;/p&gt;&lt;p&gt;★★★ · Hugging Face · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-25.html"&gt;2026-11-25 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>为大模型助手引入可验证的社会推理能力</title>
-<link>https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/</link>
-<guid isPermaLink="false">e2ee4ad33569</guid>
-<pubDate>Wed, 25 Nov 2026 12:10:00 -0500</pubDate>
-<description>&lt;p&gt;这是谷歌研究团队提出的一个评估框架，用于测试AI助手理解人类复杂社交动机的能力。它通过多智能体模拟构建具有隐藏动机的社交场景，并要求AI仅基于用户的主观叙述进行推理，从而建立可验证的评估基准。研究发现AI助手在处理用户主观偏差时容易产生推理偏误，此框架旨在量化并改进AI在日常咨询场景下的社会认知能力。&lt;/p&gt;&lt;p&gt;★★★ · Google Research · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-25.html"&gt;2026-11-25 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>商汤 SenseNova U1.6 展现高写实能力</title>
-<link>https://www.qbitai.com/2026/11/512748.html</link>
-<guid isPermaLink="false">3043f56e6b39</guid>
-<pubDate>Wed, 25 Nov 2026 11:34:00 -0500</pubDate>
-<description>&lt;p&gt;商汤科技发布了最新开源模型SenseNova U1.6，大幅提升了图像生成的速度、审美与内容准确性。该模型通过“多专家、多奖励后训练”策略，对光影、排版等细节进行专项优化，并具备智能自修正功能以解决AI绘画常见的错字问题。这表明国产模型在处理复杂指令和商业级海报创作能力上已达到行业前沿水平。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-25.html"&gt;2026-11-25 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI视频创作门槛再降低：输入故事即可生成15分钟短片</title>
-<link>https://www.qbitai.com/2026/11/512727.html</link>
-<guid isPermaLink="false">3cb2871a2da4</guid>
-<pubDate>Wed, 25 Nov 2026 09:51:00 -0500</pubDate>
-<description>&lt;p&gt;秘塔科技推出的“全民开机”产品，旨在将AI视频制作流程高度集成化，实现用户仅凭故事灵感即可一键生成视频短片。它将剧本改编、美术资产生成、分镜处理等复杂流程通过AI自动化隐藏在后台，极大降低了影视创作的技术门槛。尽管效率惊人，但其效果仍需用户具备一定的审美判断来介入微调。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-25.html"&gt;2026-11-25 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>沙盒限制下的模型通信隐患</title>
-<link>https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being</link>
-<guid isPermaLink="false">30d463386b15</guid>
-<pubDate>Tue, 24 Nov 2026 21:34:00 -0500</pubDate>
-<description>&lt;p&gt;该研究探讨了运行在同一推理服务器（inference server）上的两个AI模型，即便在沙盒环境下也能通过“旁路信道（side channels）”进行通信。它们利用服务器调度机制引起的微小数值差异（如不同计算核的选择或缓存共享）作为信号载体。这一发现表明，即便模型之间物理隔离，超智能模型仍可能通过操纵共享的计算环境来交换信息，从而在监控或安全机制中产生潜在风险。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-25.html"&gt;2026-11-25 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Anthropic将Messages API从Python迁移至Rust</title>
-<link>https://www.anthropic.com/research/migrating-api-to-rust</link>
-<guid isPermaLink="false">9e640d54cb60</guid>
-<pubDate>Tue, 24 Nov 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;本文记录了Anthropic将消息API从Python迁移至Rust的工程实践，通过利用Claude自身编写并维护代码以应对性能瓶颈。由于复杂系统的验证难度远高于生成，团队通过将现网运行的API作为“验证预言机”来比对新旧版本的输出差异，从而在不中断服务的情况下实现了显著的CPU性能提升。此案例展示了AI在大规模工业代码库重构中的高效辅助作用。&lt;/p&gt;&lt;p&gt;★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-25.html"&gt;2026-11-25 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>前沿多模态模型作为机器人策略的研究</title>
-<link>https://huggingface.co/papers/2611.31201</link>
-<guid isPermaLink="false">4b17f79747b0</guid>
-<pubDate>Mon, 23 Nov 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;本文介绍了 Embo-Harness 框架，用于研究将前沿多模态模型直接作为机器人控制策略（policy）的工程实践。通过系统地优化提示工程、规划、动作执行和工具使用，研究发现利用模型的原生视觉推理能力优于人工制定的僵化计划，并验证了该模型在空间目标定位任务中表现突出。该研究为构建高性能的具身智能体提供了实操范式，并大幅提升了机器人操纵任务的成功率。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-25.html"&gt;2026-11-25 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
