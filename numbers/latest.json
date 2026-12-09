@@ -6,9 +6,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-03",
-   "value": 7405.98,
-   "previous": 7401.26,
+   "date": "2026-12-07",
+   "value": 7222.54,
+   "previous": 7297.07,
    "source": "https://fred.stlouisfed.org/series/SP500"
   },
   {
@@ -17,9 +17,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-04",
-   "value": 24186.78,
-   "previous": 24773.02,
+   "date": "2026-12-07",
+   "value": 23826.04,
+   "previous": 24186.78,
    "source": "https://fred.stlouisfed.org/series/NASDAQCOM"
   },
   {
@@ -39,9 +39,9 @@
    "unit": "",
    "decimals": 4,
    "change": "abs",
-   "date": "2026-11-23",
-   "value": 6.6643,
-   "previous": 6.677,
+   "date": "2026-12-04",
+   "value": 6.6701,
+   "previous": 6.66,
    "source": "https://fred.stlouisfed.org/series/DEXCHUS"
   },
   {
@@ -50,9 +50,9 @@
    "unit": "$",
    "decimals": 2,
    "change": "abs",
-   "date": "2026-11-30",
-   "value": 3.505,
-   "previous": 3.642,
+   "date": "2026-12-07",
+   "value": 3.464,
+   "previous": 3.505,
    "source": "https://fred.stlouisfed.org/series/GASREGW"
   },
   {
@@ -61,8 +61,8 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-07",
-   "value": 3805.7,
+   "date": "2026-12-08",
+   "value": 3779.2,
    "previous": 3784.8,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-08",
-   "value": 3603.98,
-   "previous": 3600.62,
+   "date": "2026-12-07",
+   "value": 3600.62,
+   "previous": 3618.69,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -85,36 +85,29 @@
    "unit": "",
    "decimals": 0,
    "change": "abs",
-   "date": "2026-12-07",
-   "value": 450,
-   "previous": 545,
-   "detail": "cs.AI 89 · cs.CL 45 · cs.CV 188 · cs.LG 128",
+   "date": "2026-12-08",
+   "value": 1112,
+   "previous": 450,
+   "detail": "cs.AI 224 · cs.CL 133 · cs.CV 451 · cs.LG 304",
    "source": "https://arxiv.org/list/cs.AI/new"
   }
  ],
  "news": [
   {
    "section": "AI",
-   "number": "14%",
-   "label": "社会科学家使用AI工具研究启动数量提升幅度",
-   "title": "Claude Code助力社会科学研究效率",
-   "link": "https://www.anthropic.com/research/social-science-rct"
-  },
-  {
-   "section": "科学",
-   "number": "9.1亿人",
-   "label": "全球面临严重用水不安全问题的人口规模",
-   "title": "联合国报告：全球近9.1亿人面临严重用水不安全问题",
-   "link": "https://phys.org/news/2026-12-billion-struggle.html"
+   "number": "1080p",
+   "label": "实时交互视频模型的分辨率支持",
+   "title": "实时交互视频模型Vidu S3发布",
+   "link": "https://huggingface.co/papers/2612.05429"
   },
   {
    "section": "美股",
-   "number": "100美元",
-   "label": "甲骨文跌破的三年新低股价阈值",
-   "title": "甲骨文股价跌至三年新低，财报前夕市场担忧OpenAI增长与债务",
-   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-06.html#news-4"
+   "number": "25个基点",
+   "label": "美联储预期的基准利率上调幅度",
+   "title": "美联储预计将于12月9日加息25个基点",
+   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-07.html#news-1"
   }
  ],
- "newsKey": "ai-27d5b9900f1a,ai-40bcf391c440,ai-4292ab1b15c5,ai-bea038384b30,ai-cd4c629de410,ai-ebacc5aff535,ai-f3e30d8cdb28,ai-f9314df5b8b1,market-2026-12-06-1,market-2026-12-06-2,market-2026-12-06-3,market-2026-12-06-4,market-2026-12-06-5,science-20dd245decf0,science-d36cfb22af45,science-e2bd5e95d573,science-e83551748f6d",
- "updated": "2026-12-08T03:07:17+00:00"
+ "newsKey": "ai-148bcaa6503c,ai-72b38a09f281,ai-7c67a7bc43e1,ai-bf2cfc9bf99b,ai-cd6cb2a72245,ai-d191d685c6c9,market-2026-12-07-1,market-2026-12-07-2,market-2026-12-07-3,market-2026-12-07-4,market-2026-12-07-5,science-101227815939,science-62ebdb76c43f,science-a828fe881e21,science-c88f4a4c35f8,science-d3c234885e16,science-db1239298683,science-dc9ca3a29354,science-f7428314b5fd",
+ "updated": "2026-12-09T00:13:02+00:00"
 }
