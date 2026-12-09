@@ -17,9 +17,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-07",
-   "value": 23826.04,
-   "previous": 24186.78,
+   "date": "2026-12-08",
+   "value": 24026.1,
+   "previous": 23826.04,
    "source": "https://fred.stlouisfed.org/series/NASDAQCOM"
   },
   {
@@ -61,9 +61,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-08",
-   "value": 3779.2,
-   "previous": 3784.8,
+   "date": "2026-12-09",
+   "value": 3801.3,
+   "previous": 3797.1,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
   },
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-07",
-   "value": 3600.62,
-   "previous": 3618.69,
+   "date": "2026-12-09",
+   "value": 3635.07,
+   "previous": 3639.59,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -85,29 +85,22 @@
    "unit": "",
    "decimals": 0,
    "change": "abs",
-   "date": "2026-12-08",
-   "value": 1112,
-   "previous": 450,
-   "detail": "cs.AI 224 · cs.CL 133 · cs.CV 451 · cs.LG 304",
+   "date": "2026-12-09",
+   "value": 543,
+   "previous": 1112,
+   "detail": "cs.AI 126 · cs.CL 80 · cs.CV 191 · cs.LG 146",
    "source": "https://arxiv.org/list/cs.AI/new"
   }
  ],
  "news": [
   {
-   "section": "AI",
-   "number": "1080p",
-   "label": "实时交互视频模型的分辨率支持",
-   "title": "实时交互视频模型Vidu S3发布",
-   "link": "https://huggingface.co/papers/2612.05429"
-  },
-  {
    "section": "美股",
-   "number": "25个基点",
-   "label": "美联储预期的基准利率上调幅度",
-   "title": "美联储预计将于12月9日加息25个基点",
-   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-07.html#news-1"
+   "number": "150亿美元",
+   "label": "强生预计四款药物销售峰值突破的金额",
+   "title": "强生公布喜忧参半财报指引 锁定四款百亿美元级重磅药物",
+   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-08.html#news-5"
   }
  ],
- "newsKey": "ai-148bcaa6503c,ai-72b38a09f281,ai-7c67a7bc43e1,ai-bf2cfc9bf99b,ai-cd6cb2a72245,ai-d191d685c6c9,market-2026-12-07-1,market-2026-12-07-2,market-2026-12-07-3,market-2026-12-07-4,market-2026-12-07-5,science-101227815939,science-62ebdb76c43f,science-a828fe881e21,science-c88f4a4c35f8,science-d3c234885e16,science-db1239298683,science-dc9ca3a29354,science-f7428314b5fd",
- "updated": "2026-12-09T00:13:02+00:00"
+ "newsKey": "ai-148bcaa6503c,ai-177911766bc5,ai-250573c39c7c,ai-32a73805d662,ai-72b38a09f281,ai-bb3d53942d34,ai-c4d12c020c93,ai-cd6cb2a72245,ai-d191d685c6c9,ai-dd694cc3ffee,market-2026-12-08-1,market-2026-12-08-2,market-2026-12-08-3,market-2026-12-08-4,market-2026-12-08-5,science-101227815939,science-62ebdb76c43f,science-a828fe881e21,science-c88f4a4c35f8,science-d3c234885e16,science-db1239298683,science-dc9ca3a29354,science-f7428314b5fd",
+ "updated": "2026-12-09T13:07:34+00:00"
 }
