@@ -5,48 +5,76 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 08 Dec 2026 10:54:00 -0500</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 21:06:00 -0500</lastBuildDate>
 <item>
 <title>自动驾驶出租车对盲人的意义与挑战</title>
 <link>https://www.understandingai.org/p/robotaxis-could-be-revolutionary</link>
 <guid isPermaLink="false">d191d685c6c9</guid>
 <pubDate>Tue, 08 Dec 2026 10:26:00 -0500</pubDate>
-<description>&lt;p&gt;自动驾驶出租车（Robotaxi）有望为盲人带来独立出行的革命性体验，但轮椅使用者面临的无障碍设施不足问题同样值得关注。&lt;/p&gt;&lt;p&gt;★★★★ · Understanding AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;无人驾驶出租车（Robotaxis）利用自动驾驶技术为盲人提供了前所未有的独立出行体验。该技术通过实时感知周围环境，减少了用户依赖他人协助或面对不可预测的人工服务（如拒绝导盲犬上车）的需求。尽管对盲人群体意义重大，但目前缺乏轮椅友好型的车型，引发了残障人士对于公平性与技术普及速度的担忧。&lt;/p&gt;&lt;p&gt;★★★★ · Understanding AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>国内实现芯片级抗量子安全固件</title>
 <link>https://www.qbitai.com/2026/12/515980.html</link>
 <guid isPermaLink="false">cd6cb2a72245</guid>
 <pubDate>Tue, 08 Dec 2026 03:12:00 -0500</pubDate>
-<description>&lt;p&gt;面对量子计算带来的潜在密码破解威胁，国内公司已率先在底层固件层面实现抗量子加密升级，保障核心数据资产安全。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一项针对芯片底层固件的抗量子加密技术，旨在防御未来量子计算对现有RSA/ECC加密体系的威胁。通过将后量子密码（PQC）算法集成至芯片硬件安全模块，它能在有限算力下保障设备启动、验签及数据加密的安全性。此举在保障车规级等智能终端生命周期安全的同时，缓解了科技界对密码算法升级的紧迫焦虑。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>GPT-6.3与Sonnet 5.6竞相发布</title>
 <link>https://www.qbitai.com/2026/12/515954.html</link>
 <guid isPermaLink="false">148bcaa6503c</guid>
 <pubDate>Tue, 08 Dec 2026 00:59:00 -0500</pubDate>
-<description>&lt;p&gt;基座模型（Base Model，AI系统的基础引擎）迭代速度飞快，展现了极高的性价比与复杂任务处理能力。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;GPT-6.3与Sonnet 5.6两款模型近期通过灰度测试展现了强大的3D视觉与前端代码生成能力。它们能够仅通过提示词一次性生成逼真的3D场景或复杂交互效果，极大地压缩了游戏与动画开发的周期及成本。尽管技术表现惊人，但目前仍处于灰度测试阶段，其逻辑判断与复杂审美能力仍有待市场的全面检验。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Kimi K3.1 Pro 网络安全能力对标顶尖模型</title>
+<link>https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</link>
+<guid isPermaLink="false">177911766bc5</guid>
+<pubDate>Mon, 07 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;AISI 的测评显示，Kimi K3.1 Pro 在网络安全任务的表现已能媲美 Claude Mythos 5，是首个达到此技术水平的开放权重模型。&lt;/p&gt;&lt;p&gt;★★★★ · AISI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>具身智能六级进化路线图</title>
 <link>https://huggingface.co/papers/2612.05701</link>
 <guid isPermaLink="false">72b38a09f281</guid>
 <pubDate>Mon, 07 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;研究提出了衡量具身智能（即具有物理实体并能与环境交互的智能系统）水平的六级框架，并指出目前尚无系统达到持续自主进化的门槛。&lt;/p&gt;&lt;p&gt;★★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;本文提出了一个衡量具身智能（Embodied Intelligence）进化的六级框架（LoEI），旨在分类评估机器人从程序化控制到自我优化学习的能力。通过对比运行中的技能保留与模型参数更新，该框架尝试建立一套标准来追踪学习周期的效率。目前研究发现，尚无公开系统能完全满足持续自主优化的标准，这为未来研发具备自主进化能力的机器人指明了实验方向。&lt;/p&gt;&lt;p&gt;★★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>互联网时间回溯如何优化AI预测模型</title>
-<link>https://latent.space/p/time-travel/</link>
-<guid isPermaLink="false">bf2cfc9bf99b</guid>
-<pubDate>Tue, 08 Dec 2026 10:00:00 -0500</pubDate>
-<description>&lt;p&gt;一种新的AI搜索工具允许研究者回顾互联网历史数据，从而训练AI模型进行更精准的未来预测。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>AI赋能全球防汛：Google Research 的洪水预测试点</title>
+<link>https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/</link>
+<guid isPermaLink="false">dd694cc3ffee</guid>
+<pubDate>Tue, 08 Dec 2026 17:34:00 -0500</pubDate>
+<description>&lt;p&gt;Google Research 与世界气象组织（WMO）合作，利用全球模型实现高精度的本地洪水预报，展示了 AI 在气候与可持续发展领域的社会价值。&lt;/p&gt;&lt;p&gt;★★★ · Google Research · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>实时交互视频模型Vidu S3发布</title>
-<link>https://huggingface.co/papers/2612.05429</link>
-<guid isPermaLink="false">7c67a7bc43e1</guid>
-<pubDate>Mon, 07 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;新型视频模型Vidu S3支持1080p高清实时交互、视频编辑及代码驱动的游戏交互，引入了混合专家模型架构。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>限制 AI 用于密码学研究遭质疑</title>
+<link>https://web.eecs.umich.edu/~paulgrub/essay.html</link>
+<guid isPermaLink="false">c4d12c020c93</guid>
+<pubDate>Tue, 08 Dec 2026 14:57:00 -0500</pubDate>
+<description>&lt;p&gt;业界针对限制大模型在密码学研究中的使用表达了担忧，认为这可能阻碍科学探索与安全领域的进步。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>OpenAI 利用 Codex 提升漏洞防御体系</title>
+<link>https://openai.com/index/vulnerability-response-with-ai</link>
+<guid isPermaLink="false">32a73805d662</guid>
+<pubDate>Tue, 08 Dec 2026 13:00:00 -0500</pubDate>
+<description>&lt;p&gt;OpenAI 演示了如何利用 Codex 模型进行安全漏洞的快速评估与防御，在补丁发布前增强软件系统的安全性。&lt;/p&gt;&lt;p&gt;★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>2026 年 AI 行业年度总结</title>
+<link>https://openrouter.ai/state-of-ai/2026</link>
+<guid isPermaLink="false">bb3d53942d34</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 -0500</pubDate>
+<description>&lt;p&gt;梳理了 2026 年 AI 领域的核心进展与趋势，总结了行业的技术突破与瓶颈。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>智能体商务的未来：当AI开始自主交易</title>
+<link>https://latent.space/p/apify/</link>
+<guid isPermaLink="false">250573c39c7c</guid>
+<pubDate>Tue, 08 Dec 2026 11:00:00 -0500</pubDate>
+<description>&lt;p&gt;Apify CEO Jan Čurn 探讨了 AI 智能体（Agent，能自主执行任务的程序）在网络数据获取和商务交易中的应用，尤其是如何授权智能体在受限预算下自主购买 API 服务，引发关于 AI 自治决策的讨论。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Cohere发布Transcribe 2语音转文字模型系列</title>
