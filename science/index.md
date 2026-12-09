@@ -9,13 +9,13 @@
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
 | ★★★★★ | [NASA发布南希·格雷斯·罗曼太空望远镜首批新照](https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/) | 七张全新的宇宙全景照展现了罗曼太空望远镜快速且高分辨率巡天的实力，为直接成像太阳系外行星铺平了道路。 | NASA |
-| ★★★★★ | [物理学家将目前最大宏观物体“挤压”至接近量子态](https://phys.org/news/2026-12-physicists-largest-quantum-state.html) | 物理学家成功将史上尺寸最大的宏观物体运动状态制备至接近量子态，进一步模糊了经典物理学与量子力学（quantum mechanics）的界限，有助于探索微观与宏观物理规律的转换点。 | Phys.org |
-| ★★★★★ | [联合国报告：全球近9.1亿人面临严重用水不安全问题](https://phys.org/news/2026-12-billion-struggle.html) | 联合国大学（UNU）在水事会议上发布报告指出，全球约9.09亿人（占青少年及成年人口的14.7%）正因水资源问题导致基本日常生活受阻。这是首个基于人类切身体验作出的全球用水不安全（water insecurity）评估。 | Phys.org |
-| ★★★★ | [NASA开启空间天气监测卫星星座项目](https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/) | NASA选中Rocket Lab与Impulse Space公司合作，利用低地球轨道卫星组网监测空间天气，旨在保护地球基础设施免受太阳活动影响。 | NASA |
-| ★★★★ | [土卫二的天然浓缩机制或更易发现外星生命](https://www.sciencedaily.com/releases/2026/12/261207182459.htm) | 土卫二（Enceladus）上的冰壳下海洋喷出的液滴在冻结过程中会将化学物质浓缩进冰粒中，这或许能让科学家更容易捕捉到生命活动的分子印记。 | ScienceDaily |
-| ★★★★ | [大脑通过“杏仁核”过滤记忆](https://www.sciencedaily.com/releases/2026/12/261202080920.htm) | 科学家发现杏仁核（amygdala）在大脑中充当了记忆过滤器，决定保留哪些体验而遗忘哪些，这一发现为治疗记忆障碍提供了潜在的新靶点。 | ScienceDaily |
-| ★★★ | [美国政府简化风电项目审批](https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/) | 得益于近期的基础设施法案，美国政府加快了风力发电项目的审批流程，旨在推动清洁能源布局。 | Ars Technica |
-| ★★★ | [多巴超级火山仍有岩浆储备](https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/) | 研究显示多巴（Toba）超级火山下方仍存在新鲜岩浆，表明其具备喷发潜力，但规模预计远不及历史上已知的超级喷发。 | Ars Technica |
+| ★★★★ | [AI皮肤癌检测APP尚不可靠，使用需谨慎](https://www.sciencenews.org/article/apps-skin-cancer-scan-ai-mole-benign) | 针对10款基于人工智能（AI）的皮肤扫描应用的研究显示，它们无法可靠区分疑似痣是癌性还是良性，用户不应盲目依赖。 | Science News |
+| ★★★★ | [科学家敦促美国环保署：气候变化对健康构成的威胁无可置疑](https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/) | 一项科学评估指出，温室气体排放对人类健康构成不可争议的危险，呼吁相关部门正视气候变化带来的公共卫生影响。 | Ars Technica |
+| ★★★★ | [在邻近恒星形成区，天文学家探测到疑似新生卫星](https://phys.org/news/2026-12-star-nursery-earth-astronomers-newborn.html) | 天文学家在太阳系外探测到疑似环绕恒星的“新生卫星”迹象，这在系外行星研究中尚属罕见，有助于理解行星系统的形成。 | Phys.org |
+| ★★★★ | [模拟研究揭示大地震引发远距离延迟地震的机制](https://www.sciencedaily.com/releases/2026/12/261208005146.htm) | 计算机模拟发现，地震产生的地震波可能增加远方断层中的流体压力，使其逐渐弱化，从而导致长距离的延迟地震爆发。 | ScienceDaily |
+| ★★★★ | [盖亚（Gaia）卫星发现数千颗潜在系外行星](https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/) | 欧空局盖亚任务（Gaia mission）通过精密测量，识别出了数千颗位于太阳系外的潜在系外行星，进一步扩充了人类的天文发现。 | NASA |
+| ★★★★ | [太阳外层高温之谜或获解](https://www.sciencedaily.com/releases/2026/12/261207182448.htm) | 科学家发现太阳大气层中的隐藏声波与磁波协同作用，像“二级火箭”一样加热并加速太阳风（Solar Wind），这一机制可能解释了为何太阳大气越远离表面反而越热的现象。 | ScienceDaily |
+| ★★★★ | [复杂细胞起源的新发现：细菌贡献被低估](https://phys.org/news/2026-12-parents-complex-cells-reanalysis-bacterial.html) | 基因组分析显示，真核生物（eukaryotes，具有复杂细胞核的生物）的起源并非单一来源，而是细菌与古菌在早期演化中各贡献了大约一半的基因物质。 | Phys.org |
 
 <!-- latest:end -->
 
@@ -23,13 +23,13 @@
 
 <!-- archive:start -->
 
+- [2026-12-09](digest/2026/2026-12-09.md)：8 条精选
 - [2026-12-08](digest/2026/2026-12-08.md)：8 条精选
 - [2026-12-07](digest/2026/2026-12-07.md)：4 条精选
 - [2026-12-06](digest/2026/2026-12-06.md)：4 条精选
 - [2026-12-05](digest/2026/2026-12-05.md)：4 条精选
 - [2026-12-04](digest/2026/2026-12-04.md)：8 条精选
 - [2026-12-03](digest/2026/2026-12-03.md)：8 条精选
-- [2026-12-02](digest/2026/2026-12-02.md)：8 条精选
 - [2026-W49（11-30 至 12-06）](digest/2026/2026-W49.md)：8 条精选
 - [2026-W48（11-23 至 11-29）](digest/2026/2026-W48.md)：8 条精选
 - [2026-W47（11-16 至 11-22）](digest/2026/2026-W47.md)：8 条精选
