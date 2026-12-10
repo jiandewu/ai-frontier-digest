@@ -6,9 +6,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-07",
-   "value": 7222.54,
-   "previous": 7297.07,
+   "date": "2026-12-08",
+   "value": 7257.08,
+   "previous": 7222.54,
    "source": "https://fred.stlouisfed.org/series/SP500"
   },
   {
@@ -28,9 +28,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-07",
-   "value": 46775.25,
-   "previous": 45904.19,
+   "date": "2026-12-09",
+   "value": 49704.0,
+   "previous": 50438.99,
    "source": "https://fred.stlouisfed.org/series/CBBTCUSD"
   },
   {
@@ -62,8 +62,8 @@
    "decimals": 0,
    "change": "pct",
    "date": "2026-12-09",
-   "value": 3801.3,
-   "previous": 3797.1,
+   "value": 3808.0,
+   "previous": 3801.8,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
   },
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-09",
-   "value": 3635.07,
-   "previous": 3639.59,
+   "date": "2026-12-10",
+   "value": 3673.08,
+   "previous": 3635.07,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -94,13 +94,20 @@
  ],
  "news": [
   {
+   "section": "AI",
+   "number": "1 分钱/秒",
+   "label": "MiniMax H3 模型视频生成价格",
+   "title": "AI 视频生成成本大幅下降",
+   "link": "https://www.qbitai.com/2026/12/516214.html"
+  },
+  {
    "section": "美股",
-   "number": "150亿美元",
-   "label": "强生预计四款药物销售峰值突破的金额",
-   "title": "强生公布喜忧参半财报指引 锁定四款百亿美元级重磅药物",
-   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-08.html#news-5"
+   "number": "200 亿美元",
+   "label": "博通推出的股票回购计划金额",
+   "title": "博通第四财季业绩大超预期，上调 2027 财年 AI 收入指引并宣布 200 亿美元回购",
+   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-09.html#news-3"
   }
  ],
- "newsKey": "ai-148bcaa6503c,ai-177911766bc5,ai-250573c39c7c,ai-32a73805d662,ai-72b38a09f281,ai-bb3d53942d34,ai-c4d12c020c93,ai-cd6cb2a72245,ai-d191d685c6c9,ai-dd694cc3ffee,market-2026-12-08-1,market-2026-12-08-2,market-2026-12-08-3,market-2026-12-08-4,market-2026-12-08-5,science-101227815939,science-62ebdb76c43f,science-a828fe881e21,science-c88f4a4c35f8,science-d3c234885e16,science-db1239298683,science-dc9ca3a29354,science-f7428314b5fd",
- "updated": "2026-12-09T13:07:34+00:00"
+ "newsKey": "ai-225819438e51,ai-26005cd2c688,ai-40e5b3b576d1,ai-9a633cb62f88,ai-ca703b2957d0,ai-cb517d005a38,ai-d724972858ae,ai-e1b34cb7b142,ai-ea9365aaf40a,market-2026-12-09-1,market-2026-12-09-2,market-2026-12-09-3,market-2026-12-09-4,market-2026-12-09-5,science-098230ab914b,science-0b0c2ab5631c,science-4e0b3593e449,science-5a2b142184c5,science-649c43833f10,science-9e1cb2305970,science-be52381b5897,science-f9f2fe3a9b7d",
+ "updated": "2026-12-10T04:23:45+00:00"
 }
