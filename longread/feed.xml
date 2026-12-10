@@ -6,6 +6,13 @@
 <description>每天一篇值得读原文的英文长文，附中文导读。</description>
 <language>zh-CN</language>
 <item>
+<title>为什么机器人能做后空翻，却换不好一张尿布？</title>
+<link>https://jiande.is-a.si/ai-frontier-digest/longread/2026/2026-12-09.html</link>
+<guid isPermaLink="false">longread-2026-12-09</guid>
+<pubDate>Wed, 09 Dec 2026 07:00:00 -0500</pubDate>
+<description>&lt;p&gt;尽管现代机器人已经能精准执行后空翻等高难度动作，但它们在处理精细、柔软的日常任务（如更换尿布或抓取酒杯）时依然笨拙且极具破坏力。机器人学专家 Katherine Kuchenbecker 在本文中指出，问题的核心在于机器人缺乏“触觉（touch）”。人类的触觉是一种精妙的工程奇迹，它将触碰感应、反馈调节与身体感知融为一体，而机器人目前几乎处于“麻木”状态。Kuchenbecker 解释了为何触觉硬件研发极具挑战——不仅因为感应器分布在全身且易损，还因为它需要对物理世界实时变化的感知，而非简单的视觉图像捕捉。她通过分享自己在手术机器人 Da Vinci 上的研究，阐述了如何利用低成本、耐用的微机电系统（MEMS）加速度计（accelerometers）赋予手术工具触觉反馈。此外，她探讨了触觉对机器人安全性的重要意义：缺失触觉的机器人就像一个感知不到自身行为后果的“蛮力机器”，而有了触觉，机器人才能在人机交互中表现得更温柔、更具鲁棒性。随着相关初创企业的兴起，触觉技术的进步被类比为电视从黑白转向彩色，未来有望让机器人真正走进人类的精细化生活场景。&lt;/p&gt;&lt;p&gt;Nautilus · &lt;a href="https://nautil.us/why-robots-can-do-a-backflip-but-cant-change-a-diaper-1287499/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>资本主义的全球底色：并非欧洲的独家发明</title>
 <link>https://jiande.is-a.si/ai-frontier-digest/longread/2026/2026-12-08.html</link>
 <guid isPermaLink="false">longread-2026-12-08</guid>
@@ -207,13 +214,6 @@
 <guid isPermaLink="false">longread-2026-11-09</guid>
 <pubDate>Mon, 09 Nov 2026 07:00:00 -0500</pubDate>
 <description>&lt;p&gt;这篇文章探讨了我们与知识之间的微妙关系，通过意大利作家 Umberto Eco 的藏书习惯，引出了“反图书馆”（antilibrary）这一核心概念。Eco 拥有三万册藏书，他认为私人图书馆不应是用于自我炫耀的装饰品，而应是研究工具。作者 Nassim Nicholas Taleb 在其著作《黑天鹅》（The Black Swan）中指出，大多数人倾向于将知识视为个人财产或地位的象征，这导致我们过度看重已知的范畴，而忽视了未知带来的可能性。相比之下，“反图书馆”由那些未读过的书籍组成，随着年龄增长，未读之书的增加反而能提醒我们自身认知的局限性。Taleb 提倡成为一名“反学者”（antischolar），即像持怀疑态度的经验主义者一样，专注于未知的领域，不将现有知识视为一种固化的自我提升手段或防御机制，从而在确定性与神秘感的博弈中找到更智慧的生存姿态。&lt;/p&gt;&lt;p&gt;The Marginalian · &lt;a href="https://www.themarginalian.org/2026/11/05/umberto-eco-antilibrary/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>地球岩石中消失的十亿年：寻找地质史上的“大不整合”之谜</title>
-<link>https://jiande.is-a.si/ai-frontier-digest/longread/2026/2026-11-08.html</link>
-<guid isPermaLink="false">longread-2026-11-08</guid>
-<pubDate>Sun, 08 Nov 2026 07:00:00 -0500</pubDate>
-<description>&lt;p&gt;在地质学界，“大不整合（Great Unconformity）”是一个困扰科学家长达150年的谜题。在地球多地的岩石记录中，存在着数亿年的地层缺失，仿佛历史书被撕去了关键的章节。最新发表在《Nature》的研究指出，这一现象的根源在于地球深处的动力过程。作者利用澳大利亚超级计算机Gadi进行建模，揭示了地球地幔（mantle）热驱动的对流运动，如何在大约10亿至5.4亿年前将Laurentia、Baltica及华北克拉通（North China）等古陆块抬升至海平面以上。地壳抬升使其表面直接暴露，恰逢“雪球地球（Snowball Earth）”时期，覆盖全球的巨型冰盖如铲刀般磨蚀了地表，带走了大量岩层。随后，随着地块沉降，新的沉积岩层才得以覆盖并保留至今。这项研究不仅填补了地质记录的空白，还提出地球深部的动力学过程可能是塑造早期生物演化环境、催生寒武纪大爆发（Cambrian explosion）的关键推手。&lt;/p&gt;&lt;p&gt;Nautilus · &lt;a href="https://nautil.us/earths-rocks-have-a-missing-layer-spanning-up-to-a-billion-years-1286417/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
