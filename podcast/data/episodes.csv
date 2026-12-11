@@ -1,4 +1,8 @@
 id,source,title,title_zh,link,published_et,minutes,words,intro_zh,points_zh,why_zh,added_et
+4247f37db411,Practical AI,Building Safer AI Agents: Zero Trust & Risk Management,构建更安全的AI智能体：零信任与风险管理实践,https://share.transistor.fm/s/0c5ed172,2026-12-10,46,8355,本期节目邀请了文档管理平台 Sweetfiles 的产品负责人 Brendon Ford，探讨了企业在引入代理式AI（Agentic AI）时的安全路径。Brendon 拥有30年行业经验，他指出，企业不应盲目为了追求速度而忽视安全，而应将“零信任”（Zero Trust）原则深入到AI智能体的任务授权中，即不仅要限制智能体的访问权限，还要将其权限精准限定在当前执行的单一任务内。针对企业普遍面临的“员工私自使用未授权AI工具”及“数据外泄”风险，他强调风险管理不应是拒绝创新，而是要通过建立风险登记册（Risk Register）和进行模拟练习，将其转化为赋能业务的工具。他分享了 Sweetfiles 的经验：通过保持“人在回路”（Human-in-the-loop）的流程，确保AI在处理敏感任务时能够随时展示证据并接受人类审核。此外，Brendon 表达了一种愿景，即利用AI捕获资深员工的知识，通过“导师与智能体辅助”的模式，重振人才培养体系，同时将AI的自动化聚焦在重复枯燥的任务上，让人类重返更具价值的创造性工作。,"企业引入代理式AI时，应采取“零信任”原则，将智能体的权限颗粒度压缩至单个具体任务，而非授予广泛访问权。
+产品研发中应平衡AI的自动化速度与人类决策的参与，确保用户在需要时能随时调取AI决策的依据。
+将风险管理从单纯的“拒绝机制”转变为“赋能机制”，利用AI进行头脑风暴以制定更完善的 mitigation（缓解计划）。
+在企业内部统一AI使用策略，通过透明的治理结构避免不同员工使用多样化AI工具导致的流程混乱。",适合关注AI落地安全、企业数字化转型及需要处理复杂合规性问题的技术管理人员与开发者阅读。,2026-12-11 01:11
 080e965a87b6,Practical AI,AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party,AI 派对谈资：在节日聚会上聊聊模型量化,https://share.transistor.fm/s/1d32ae52,2026-12-03,55,8957,本期 Practical AI 播客由 Chris Benson 主持，聚焦于本地部署 AI 模型及模型量化（quantization）的实用技术。Chris 探讨了如何在笔记本或专用硬件（如 NVIDIA DGX Spark）上运行开源大模型，解释了参数量（parameters）、权重（weights）、字节（bytes）与比特（bits）的基础数学关系，并生动说明了模型量化如何通过压缩精度来适配不同的硬件限制。Chris 还分享了两个个人应用场景：一是结合 Home Assistant 和视觉语言模型 Nematron 实现具备情境理解能力的智能家居语音交互；二是在两本新书创作中利用本地和前沿模型（frontier models）进行研究辅助、笔记管理与预测梳理。最后，节目还介绍了新上线的网站 practicalai.show。,"AI 模型由数十亿个权重（weights）组成，未压缩模型通常每个权重需要两个字节（16 比特）的存储空间。
 模型量化（quantization）通过降低精度将权重压缩到更小的比特数（如 4 比特），从而让大模型能够在本地有限的显存（VRAM）中运行。
 Chris 的智能家居方案将 Nematron 视觉语言模型与 Frigate、Home Assistant 结合，能够通过语音和视频流上下文控制家电并进行安全监控。

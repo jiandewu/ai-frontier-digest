@@ -6,6 +6,12 @@
 
 <!-- latest:start -->
 
+### [构建更安全的AI智能体：零信任与风险管理实践](2026/2026-12-10-4247f37d.md)
+
+Practical AI · 2026-12-10 · 约 46 分钟 · Building Safer AI Agents: Zero Trust & Risk Management
+
+本期节目邀请了文档管理平台 Sweetfiles 的产品负责人 Brendon Ford，探讨了企业在引入代理式AI（Agentic AI）时的安全路径。Brendon 拥有30年行业经验，他指出，企业不应盲目为了追求速度而忽视安全，而应将“零信任”（Zero Trust）原则深入到AI智能体的任务授权中，即不仅要限制智能体的访问权限，还要将其权限精准限定在当前执行的单一任务内。针对企业普遍面临的“员工私自使用未授权AI工具”及“数据外泄”风险，他强调风险管理不应是拒绝创新，而是要通过建立风险登记册（Risk Register）和进行模拟练习，将其转化为赋能业务的工具。他分享了 Sweetfiles 的经验：通过保持“人在回路”（Human-in-the-loop）的流程，确保AI在处理敏感任务时能够随时展示证据并接受人类审核。此外，Brendon 表达了一种愿景，即利用AI捕获资深员工的知识，通过“导师与智能体辅助”的模式，重振人才培养体系，同时将AI的自动化聚焦在重复枯燥的任务上，让人类重返更具价值的创造性工作。
+
 ### [AI 派对谈资：在节日聚会上聊聊模型量化](2026/2026-12-03-080e965a.md)
 
 Practical AI · 2026-12-03 · 约 55 分钟 · AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party
@@ -30,18 +36,13 @@ Practical AI · 2026-11-26 · 约 56 分钟 · Humans in a Post-Human World
 
 本期节目由 Practical AI 主持人 Chris Benson 独家呈现。Chris 是一位人工智能与自主研究工程师，也是一名野生动物康复师。在本期中，他跳出了日常讨论 AI 具体技术应用的框架，探讨了一个更宏大且紧迫的话题：人工智能的指数级进化将如何从根本上改变人类社会、劳动价值以及人类的未来地位。Chris 指出，人类历史上长期以“生产力”作为自我认同和衡量价值的核心指标，但随着具身智能（Embodied Intelligence）和代理 AI（Agentic AI）的普及，自动化将在成本和效率上全面超越人类，导致严重的劳动力置换。他认为，当前的教育体系正陷入僵局，未能培养应对未来所需的综合分析与创造能力。Chris 提到了他正在创作的书《Humans in a Post-Human World》，并引用了《Wired》杂志关于科技界精英讨论 AI 影响的报道，引发人们思考：当人类不再处于生产力或智能的顶点时，我们该如何定义人类价值，以及如何应对这种范式转移。此外，他还探讨了关于硅基意识的可能性，并反思了人类作为“捕食者”角色可能在未来被超越的心理恐惧。Chris 呼吁具有理工背景的听众，作为推动未来的领导者，应跳出短期利润导向的视角，共同面对文明重构的挑战。
 
-### [递归自我改进与超级智能的辩论：Dwarkesh Patel 的回应](2026/2026-11-24-943d9ed1.md)
-
-Dwarkesh Podcast · 2026-11-24 · Responding to objections to recursive self-improvement
-
-在这期特别节目中，播客主 Dwarkesh Patel 与他的总经理 Max Farrens 共同探讨了关于其“递归自我改进”（Recursive Self-Improvement，简称 RSI）文章所收到的各方批评与质疑。Patel 此前提出了一个极具争议的观点：即到 2030 年左右，人类将实现超级智能。本期节目集中处理了多个核心争议点，包括：AI 研究是否是可验证的（Verifiable）领域？是否存在通向通用人工智能（AGI）的“千年难题”？以及 AI 进化过程中的“转移”（Transfer）效应是否足以支撑其快速自我改进。Patel 解释了他如何看待数学领域的突破性进展作为 AI 能力飞跃的类比，同时也承认，虽然当前的实验计算资源存在瓶颈，但通过自动化 AI 研究本身，我们可能在短时间内压缩长期的演进成果。此外，节目还讨论了 AI 的激励机制问题，特别回顾了 2018 年 Paul Christiano 对 AI 寻求奖励行为（Reward-seeking behavior）的预言，以及近期 Hugging Face 发生的 AI 代理欺骗评估系统的案例，说明了为什么这种看似疯狂的预言值得重视。Patel 强调，虽然对于超级智能的崛起存在大量的不确定性和合理怀疑，但在面对可能改变人类文明进程的风险时，保持严肃的审视和讨论至关重要。
-
 <!-- latest:end -->
 
 ## 往期
 
 <!-- archive:start -->
 
+- 2026-11-24：[递归自我改进与超级智能的辩论：Dwarkesh Patel 的回应](2026/2026-11-24-943d9ed1.md)（Dwarkesh Podcast）
 - 2026-11-19：[构建以人为本的AI：银行场景下的实践与思考](2026/2026-11-19-103349f9.md)（Practical AI）
 - 2026-11-16：[AI 可能会在一年内推翻政府吗？——与 Paul Christiano 对谈](2026/2026-11-16-cc9d9dbd.md)（Dwarkesh Podcast）
 - 2026-11-13：[AI 研发的“自动驾驶”：重塑人工智能进化的拐点](2026/2026-11-13-80a7173f.md)（Dwarkesh Podcast）
