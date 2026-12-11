@@ -8,16 +8,16 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
+| ★★★★★ | [AI 安全研究所（AISI）发布首版前沿 AI 开发最佳实践](https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices) | AISI 确立了针对高风险 AI 开发的监控、透明度及合规记录准则，是推动 AI 行业安全标准化的重要一步。 | AISI |
 | ★★★★★ | [AI会破解互联网加密吗？用通俗语言解释非对称加密与AI的碰撞](https://www.understandingai.org/p/the-ai-encryption-scare-explained) | 这篇文章用最少的数学公式和专业术语，探讨了支撑整个互联网安全的公钥密码学（Public-key cryptography）未来是否会被AI攻破。了解这一议题有助于认识AI在网络安全领域的潜在双刃剑效应。 | Understanding AI |
-| ★★★★ | [美国拟议联邦立法，对前沿AI实施监管监督](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf) | 一份旨在对前沿AI（Frontier AI）建立联邦监督机制的法案草案引起了技术社区的广泛讨论。它反映了政策制定者对尖端人工智能技术加强合规与监管的最新动向。 | Hacker News |
+| ★★★★ | [AI文本检测争议与开源呼吁](https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly) | 通过介绍Pangram这一文本检测工具，探讨了当前AI内容检测面临的争议，并再次强调了开源AI的重要性。 | arg min |
+| ★★★★ | [AlphaFold Kinome助力解析细胞信号机制](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) | 利用AlphaFold预测的3D蛋白质结构，绘制了横跨六个物种的细胞信号传输图谱，为生物研究提供新视角。 | Google DeepMind |
+| ★★★★ | [国产触觉灵巧操作模型开源](https://www.qbitai.com/2026/12/516393.html) | 发布了一款全栈开源的触觉灵巧操作模型，通过大规模触觉训练数据提升性能，在榜单上表现优异。 | 量子位 |
+| ★★★★ | [GPT-6.2 Astra辅助分子结构重构研究](https://openai.com/index/reconstructing-molecular-structures-with-ai) | OpenAI与Ligo Biosciences合作，通过CryoAnalysisBench测试显示，GPT-6.2 Astra在部分分子结构任务中达到专家水平。 | OpenAI |
+| ★★★★ | [Anthropic 更新 2026 年风险评估报告](https://www.anthropic.com/news/risk-report-updates) | Anthropic 对其关于 AI 潜在灾难性风险的报告进行了更新，重点关注模型对齐失效以及自动化研发带来的风险。 | Anthropic |
 | ★★★★ | [OpenAI与Moonshot合作推出早期干预机制，预防暴力相关伤害](https://openai.com/index/violence-interventions-in-chatgpt) | OpenAI与Moonshot联手加强了ChatGPT的安全防护，引入了站内警告和临时封禁账户等措施，旨在提前预防暴力相关伤害。这项更新直接关系到AI生成内容的安全性与社会责任。 | OpenAI |
-| ★★★★ | [Mazda 与 OpenAI 合作探索汽车设计 AI 智能体](https://openai.com/index/mazda-openai-automotive-design-astra) | 双方利用 AI 智能体（具备自主行动能力的 AI 程序）进行汽车仿真实验，旨在优化碰撞安全性、空气动力学及研发流程。 | OpenAI |
-| ★★★★ | [Theta：神经网络领域的首个基础模型](https://weightspacelabs.ai/theta/) | Theta 被定义为神经网络架构本身的基础模型，旨在通过对模型结构的学习来实现更高效的 AI 模型设计。 | Hacker News |
-| ★★★★ | [Nano Banana 3：谷歌图像生成模型的年度更新](https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/) | 谷歌发布了新款图像生成模型 Nano Banana 3，重点强调了更强的可编辑性，进一步提升了 AI 在设计工具领域的替代能力。 | Latent Space |
-| ★★★★ | [dbshare.town：利用AT Protocol实现SQLite数据库共享](https://simonwillison.net/2026/Dec/9/dbshare-town/) | dbshare.town 允许用户在 Bluesky 的 AT Protocol 分布式社交网络上托管和分享 SQLite 数据库文件，展示了去中心化协议在非社交媒体数据存储方面的应用潜力。 | Simon Willison |
-| ★★★ | [个人超级智能争夺战：Muse月活突破三千万](https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/) | 介绍了AI产品Muse在用户留存率上超越ChatGPT等竞争对手的亮眼数据，展现了个人超级智能（Personal Superintelligence）领域的最新进展。这有助于了解当前AI消费级应用的市场格局。 | Latent Space |
-| ★★★ | [VLM能否从面部感知心理与生理状态？PsyPhys-Bench评测发布](https://huggingface.co/papers/2612.13820) | 研究人员推出了PsyPhys-Bench基准测试，评估31个视觉语言模型（VLM）识别人脸生理与心理状态的能力，发现改进后的模型在心率和呼吸识别上表现更佳。这拓展了AI在健康感知与情感计算领域的边界。 | HF Daily Papers |
-| ★★★ | [CUGA：具备监听与反馈能力的智能体框架](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up) | CUGA 展示了一种新型智能体，能够主动监听环境、执行动作并向用户上报结果，体现了任务导向 AI 的进步。 | Hugging Face |
+| ★★★ | [深度解析Lovable：构建百亿级价值的AI编程工具](https://latent.space/p/lovable/) | 探讨了如何通过大量AI智能体（Agent）协作进行代码生成与验证，揭示了现代AI辅助编码平台的工程化实践。 | Latent Space |
+| ★★★ | [Google DeepMind发布鲁棒语音转录技术](https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/) | Google DeepMind推出了旨在实现复杂环境下高精度、强鲁棒性的语音转录技术。 | Google DeepMind |
 
 <!-- latest:end -->
 
@@ -25,13 +25,13 @@
 
 <!-- archive:start -->
 
+- [2026-12-11](digest/2026/2026-12-11.md)：10 条精选
 - [2026-12-10](digest/2026/2026-12-10.md)：7 条精选
 - [2026-12-09](digest/2026/2026-12-09.md)：9 条精选
 - [2026-12-08](digest/2026/2026-12-08.md)：10 条精选
 - [2026-12-07](digest/2026/2026-12-07.md)：8 条精选
 - [2026-12-06](digest/2026/2026-12-06.md)：6 条精选
 - [2026-12-05](digest/2026/2026-12-05.md)：6 条精选
-- [2026-12-04](digest/2026/2026-12-04.md)：10 条精选
 - [2026-W49（11-30 至 12-06）](digest/2026/2026-W49.md)：10 条精选
 - [2026-W48（11-23 至 11-29）](digest/2026/2026-W48.md)：10 条精选
 - [2026-W47（11-16 至 11-22）](digest/2026/2026-W47.md)：10 条精选
