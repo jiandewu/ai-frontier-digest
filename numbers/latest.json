@@ -6,9 +6,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-08",
-   "value": 7257.08,
-   "previous": 7222.54,
+   "date": "2026-12-09",
+   "value": 7258.07,
+   "previous": 7257.08,
    "source": "https://fred.stlouisfed.org/series/SP500"
   },
   {
@@ -17,9 +17,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-08",
-   "value": 24026.1,
-   "previous": 23826.04,
+   "date": "2026-12-10",
+   "value": 23334.34,
+   "previous": 24063.38,
    "source": "https://fred.stlouisfed.org/series/NASDAQCOM"
   },
   {
@@ -28,9 +28,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-09",
-   "value": 49704.0,
-   "previous": 50438.99,
+   "date": "2026-12-10",
+   "value": 47324.78,
+   "previous": 46884.03,
    "source": "https://fred.stlouisfed.org/series/CBBTCUSD"
   },
   {
@@ -61,9 +61,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-09",
-   "value": 3808.0,
-   "previous": 3801.8,
+   "date": "2026-12-11",
+   "value": 3676.9,
+   "previous": 3745.8,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
   },
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-10",
-   "value": 3673.08,
-   "previous": 3635.07,
+   "date": "2026-12-11",
+   "value": 3627.28,
+   "previous": 3652.71,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -85,29 +85,29 @@
    "unit": "",
    "decimals": 0,
    "change": "abs",
-   "date": "2026-12-09",
-   "value": 543,
-   "previous": 1112,
-   "detail": "cs.AI 126 · cs.CL 80 · cs.CV 191 · cs.LG 146",
+   "date": "2026-12-11",
+   "value": 455,
+   "previous": 543,
+   "detail": "cs.AI 89 · cs.CL 64 · cs.CV 186 · cs.LG 116",
    "source": "https://arxiv.org/list/cs.AI/new"
   }
  ],
  "news": [
   {
-   "section": "AI",
-   "number": "1 分钱/秒",
-   "label": "MiniMax H3 模型视频生成价格",
-   "title": "AI 视频生成成本大幅下降",
-   "link": "https://www.qbitai.com/2026/12/516214.html"
+   "section": "科学",
+   "number": "2.7亿年前",
+   "label": "发现的头骨化石距今年代",
+   "title": "2.7亿年前头骨化石保留了陆生动物听取空气声音的最早证据",
+   "link": "https://phys.org/news/2026-12-million-year-skull-earliest-fossil.html"
   },
   {
    "section": "美股",
-   "number": "200 亿美元",
-   "label": "博通推出的股票回购计划金额",
+   "number": "200亿美元",
+   "label": "博通宣布的股票回购计划金额",
    "title": "博通第四财季业绩大超预期，上调 2027 财年 AI 收入指引并宣布 200 亿美元回购",
    "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-09.html#news-3"
   }
  ],
- "newsKey": "ai-225819438e51,ai-26005cd2c688,ai-40e5b3b576d1,ai-9a633cb62f88,ai-ca703b2957d0,ai-cb517d005a38,ai-d724972858ae,ai-e1b34cb7b142,ai-ea9365aaf40a,market-2026-12-09-1,market-2026-12-09-2,market-2026-12-09-3,market-2026-12-09-4,market-2026-12-09-5,science-098230ab914b,science-0b0c2ab5631c,science-4e0b3593e449,science-5a2b142184c5,science-649c43833f10,science-9e1cb2305970,science-be52381b5897,science-f9f2fe3a9b7d",
- "updated": "2026-12-10T04:23:45+00:00"
+ "newsKey": "ai-26704865ba4f,ai-27d1cb96a513,ai-2ec9060bd953,ai-309d0c9ecfc1,ai-3ce4c12107fd,ai-6426c15cebff,ai-86761cf8babb,ai-a60cb28c3574,ai-f21ee4ef23ad,ai-fd74f962158c,market-2026-12-09-1,market-2026-12-09-2,market-2026-12-09-3,market-2026-12-09-4,market-2026-12-09-5,science-20969db80762,science-39ca54296ea7,science-5e309e35a57a,science-69da7ac0ee48,science-7ece3d6cf900,science-98be4fe553ee,science-da9e07453ee2,science-e039efa3e332",
+ "updated": "2026-12-11T06:43:51+00:00"
 }
