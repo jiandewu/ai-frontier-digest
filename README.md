@@ -8,16 +8,16 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
-| ★★★★★ | [AI 安全研究所（AISI）发布首版前沿 AI 开发最佳实践](https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices) | AISI 确立了针对高风险 AI 开发的监控、透明度及合规记录准则，是推动 AI 行业安全标准化的重要一步。 | AISI |
+| ★★★★★ | [OpenAI 发布旗舰模型 GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) | OpenAI 推出新一代旗舰模型 GPT-6.3 Astra，旨在处理更高复杂度的任务。 | OpenAI |
+| ★★★★★ | [AlphaFold Kinome助力解析细胞信号机制](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) | 利用AlphaFold预测的3D蛋白质结构，绘制了横跨六个物种的细胞信号传输图谱，为生物研究提供新视角。 | Google DeepMind |
 | ★★★★★ | [AI会破解互联网加密吗？用通俗语言解释非对称加密与AI的碰撞](https://www.understandingai.org/p/the-ai-encryption-scare-explained) | 这篇文章用最少的数学公式和专业术语，探讨了支撑整个互联网安全的公钥密码学（Public-key cryptography）未来是否会被AI攻破。了解这一议题有助于认识AI在网络安全领域的潜在双刃剑效应。 | Understanding AI |
+| ★★★★ | [Claude Duet 全量上线](https://www.qbitai.com/2026/12/516515.html) | Anthropic 推出 Claude Duet，集成 Opus 5.5 模型、云端运行环境及代码指令能力，大幅扩展了工作流集成潜力。 | 量子位 |
 | ★★★★ | [AI文本检测争议与开源呼吁](https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly) | 通过介绍Pangram这一文本检测工具，探讨了当前AI内容检测面临的争议，并再次强调了开源AI的重要性。 | arg min |
-| ★★★★ | [AlphaFold Kinome助力解析细胞信号机制](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) | 利用AlphaFold预测的3D蛋白质结构，绘制了横跨六个物种的细胞信号传输图谱，为生物研究提供新视角。 | Google DeepMind |
 | ★★★★ | [国产触觉灵巧操作模型开源](https://www.qbitai.com/2026/12/516393.html) | 发布了一款全栈开源的触觉灵巧操作模型，通过大规模触觉训练数据提升性能，在榜单上表现优异。 | 量子位 |
 | ★★★★ | [GPT-6.2 Astra辅助分子结构重构研究](https://openai.com/index/reconstructing-molecular-structures-with-ai) | OpenAI与Ligo Biosciences合作，通过CryoAnalysisBench测试显示，GPT-6.2 Astra在部分分子结构任务中达到专家水平。 | OpenAI |
+| ★★★★ | [美国拟议联邦立法，对前沿AI实施监管监督](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf) | 一份旨在对前沿AI（Frontier AI）建立联邦监督机制的法案草案引起了技术社区的广泛讨论。它反映了政策制定者对尖端人工智能技术加强合规与监管的最新动向。 | Hacker News |
+| ★★★★ | [AI 安全研究所（AISI）发布首版前沿 AI 开发最佳实践](https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices) | AISI 确立了针对高风险 AI 开发的监控、透明度及合规记录准则，是推动 AI 行业安全标准化的重要一步。 | AISI |
 | ★★★★ | [Anthropic 更新 2026 年风险评估报告](https://www.anthropic.com/news/risk-report-updates) | Anthropic 对其关于 AI 潜在灾难性风险的报告进行了更新，重点关注模型对齐失效以及自动化研发带来的风险。 | Anthropic |
-| ★★★★ | [OpenAI与Moonshot合作推出早期干预机制，预防暴力相关伤害](https://openai.com/index/violence-interventions-in-chatgpt) | OpenAI与Moonshot联手加强了ChatGPT的安全防护，引入了站内警告和临时封禁账户等措施，旨在提前预防暴力相关伤害。这项更新直接关系到AI生成内容的安全性与社会责任。 | OpenAI |
-| ★★★ | [深度解析Lovable：构建百亿级价值的AI编程工具](https://latent.space/p/lovable/) | 探讨了如何通过大量AI智能体（Agent）协作进行代码生成与验证，揭示了现代AI辅助编码平台的工程化实践。 | Latent Space |
-| ★★★ | [Google DeepMind发布鲁棒语音转录技术](https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/) | Google DeepMind推出了旨在实现复杂环境下高精度、强鲁棒性的语音转录技术。 | Google DeepMind |
 
 <!-- latest:end -->
 

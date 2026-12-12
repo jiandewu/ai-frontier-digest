@@ -5,83 +5,76 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 11 Dec 2026 01:08:00 -0500</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 20:53:00 -0500</lastBuildDate>
 <item>
-<title>AI 安全研究所（AISI）发布首版前沿 AI 开发最佳实践</title>
-<link>https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices</link>
-<guid isPermaLink="false">3ce4c12107fd</guid>
-<pubDate>Wed, 09 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;AISI 确立了针对高风险 AI 开发的监控、透明度及合规记录准则，是推动 AI 行业安全标准化的重要一步。&lt;/p&gt;&lt;p&gt;★★★★★ · AISI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI文本检测争议与开源呼吁</title>
-<link>https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly</link>
-<guid isPermaLink="false">a60cb28c3574</guid>
-<pubDate>Thu, 10 Dec 2026 10:37:00 -0500</pubDate>
-<description>&lt;p&gt;通过介绍Pangram这一文本检测工具，探讨了当前AI内容检测面临的争议，并再次强调了开源AI的重要性。&lt;/p&gt;&lt;p&gt;★★★★ · arg min · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>OpenAI 发布旗舰模型 GPT-6.3 Astra</title>
+<link>https://openai.com/index/introducing-gpt-6-3-astra</link>
+<guid isPermaLink="false">a0beaac744c1</guid>
+<pubDate>Fri, 11 Dec 2026 14:00:00 -0500</pubDate>
+<description>&lt;p&gt;OpenAI 推出新一代旗舰模型 GPT-6.3 Astra，旨在处理更高复杂度的任务。&lt;/p&gt;&lt;p&gt;★★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AlphaFold Kinome助力解析细胞信号机制</title>
 <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</link>
 <guid isPermaLink="false">309d0c9ecfc1</guid>
 <pubDate>Thu, 10 Dec 2026 08:59:00 -0500</pubDate>
-<description>&lt;p&gt;利用AlphaFold预测的3D蛋白质结构，绘制了横跨六个物种的细胞信号传输图谱，为生物研究提供新视角。&lt;/p&gt;&lt;p&gt;★★★★ · Google DeepMind · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;利用AlphaFold预测的3D蛋白质结构，绘制了横跨六个物种的细胞信号传输图谱，为生物研究提供新视角。&lt;/p&gt;&lt;p&gt;★★★★★ · Google DeepMind · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>TRACE 法案对开源模型的影响争议</title>
+<link>https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</link>
+<guid isPermaLink="false">c1f065810919</guid>
+<pubDate>Fri, 11 Dec 2026 07:28:00 -0500</pubDate>
+<description>&lt;p&gt;社区讨论了 TRACE 法案是否可能通过立法限制手段威胁开源大模型的生存空间，引发了技术伦理与政策的激烈争论。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Claude Duet 全量上线</title>
+<link>https://www.qbitai.com/2026/12/516515.html</link>
+<guid isPermaLink="false">043929fbd304</guid>
+<pubDate>Thu, 10 Dec 2026 21:50:00 -0500</pubDate>
+<description>&lt;p&gt;Anthropic 推出 Claude Duet，集成 Opus 5.5 模型、云端运行环境及代码指令能力，大幅扩展了工作流集成潜力。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI文本检测争议与开源呼吁</title>
+<link>https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly</link>
+<guid isPermaLink="false">a60cb28c3574</guid>
+<pubDate>Thu, 10 Dec 2026 10:37:00 -0500</pubDate>
+<description>&lt;p&gt;Wizard Boxer 是一个完全开源、透明的 AI 文体检测工具。它通过收集人类和 AI 生成的文本作为训练集，对 BERT 模型进行微调来实现文本分类。虽然目前其检测准确率略低于商业软件 Pangram，但它为公众提供了一种低成本、可验证的去中心化评估方案，旨在探讨 AI 检测的公平性及社会争议。&lt;/p&gt;&lt;p&gt;★★★★ · arg min · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>国产触觉灵巧操作模型开源</title>
 <link>https://www.qbitai.com/2026/12/516393.html</link>
 <guid isPermaLink="false">fd74f962158c</guid>
 <pubDate>Thu, 10 Dec 2026 03:54:00 -0500</pubDate>
-<description>&lt;p&gt;发布了一款全栈开源的触觉灵巧操作模型，通过大规模触觉训练数据提升性能，在榜单上表现优异。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;TouchWAM 是一款全栈开源的触觉灵巧操作模型，能让机器人实现细腻的物体抓取与实时力度微调。它通过统一不同硬件平台的触觉编码器和物理坐标系，解决了跨硬件数据不兼容的难题。该模型通过引入触觉反射机制，在系统层面上提升了机器人在面对突发状况时的响应速度与交互稳定性。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>GPT-6.2 Astra辅助分子结构重构研究</title>
 <link>https://openai.com/index/reconstructing-molecular-structures-with-ai</link>
 <guid isPermaLink="false">f21ee4ef23ad</guid>
 <pubDate>Thu, 10 Dec 2026 03:00:00 -0500</pubDate>
-<description>&lt;p&gt;OpenAI与Ligo Biosciences合作，通过CryoAnalysisBench测试显示，GPT-6.2 Astra在部分分子结构任务中达到专家水平。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;CryoAnalysisBench 是一项用于评估 AI 系统解析冷冻电镜（cryo-EM）数据能力的基准测试。研究显示，GPT-6.2 Astra 模型能独立完成从原始显微镜图像处理到原子模型构建的全流程，无需依赖传统专业软件。这表明 frontier AI 在处理复杂科学数据和自主执行专业分析任务方面展现出极高的潜力。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI 安全研究所（AISI）发布首版前沿 AI 开发最佳实践</title>
+<link>https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices</link>
+<guid isPermaLink="false">3ce4c12107fd</guid>
+<pubDate>Wed, 09 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;英国人工智能安全研究所（AISI）发布了首批三项 frontier AI 开发技术实践指南，旨在提升 AI 系统的监控透明度及高风险活动的文档记录规范。指南要求开发者以可测试、可验证的方式披露模型安全性能，确保在 AI 能力迅速提升的同时，人类始终能有效掌控系统的运行。这是政府推动 AI 行业透明化与安全标准建设的重要一步。&lt;/p&gt;&lt;p&gt;★★★★ · AISI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Anthropic 更新 2026 年风险评估报告</title>
 <link>https://www.anthropic.com/news/risk-report-updates</link>
 <guid isPermaLink="false">27d1cb96a513</guid>
 <pubDate>Wed, 09 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;Anthropic 对其关于 AI 潜在灾难性风险的报告进行了更新，重点关注模型对齐失效以及自动化研发带来的风险。&lt;/p&gt;&lt;p&gt;★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic 更新了其风险评估报告，指出由于模型能力增长，AI 对齐风险有所上升，且对 AI 自动化研发带来的风险评估已转为“不确定”。为应对挑战，公司采取了放缓预训练节奏、加强模型权重安全加密及引入负责任扩展官（RSO）审批制度等缓解措施。此举旨在提升 AI 研发过程的安全性，并促进业界对前沿模型风险评估的透明度。&lt;/p&gt;&lt;p&gt;★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>深度解析Lovable：构建百亿级价值的AI编程工具</title>
-<link>https://latent.space/p/lovable/</link>
-<guid isPermaLink="false">86761cf8babb</guid>
-<pubDate>Thu, 10 Dec 2026 16:51:00 -0500</pubDate>
-<description>&lt;p&gt;探讨了如何通过大量AI智能体（Agent）协作进行代码生成与验证，揭示了现代AI辅助编码平台的工程化实践。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Google DeepMind发布鲁棒语音转录技术</title>
-<link>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</link>
-<guid isPermaLink="false">2ec9060bd953</guid>
-<pubDate>Thu, 10 Dec 2026 12:06:00 -0500</pubDate>
-<description>&lt;p&gt;Google DeepMind推出了旨在实现复杂环境下高精度、强鲁棒性的语音转录技术。&lt;/p&gt;&lt;p&gt;★★★ · Google DeepMind · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI工具调用安全评估：Gemini的表现优于竞争对手</title>
-<link>https://latent.space/p/decision-models-security/</link>
-<guid isPermaLink="false">6426c15cebff</guid>
-<pubDate>Thu, 10 Dec 2026 09:00:00 -0500</pubDate>
-<description>&lt;p&gt;对比测试了Gemini等模型在处理工具调用（Tool Calls）安全时的表现，旨在防止恶意操作的同时保持正常功能调用。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>OpenAI发布人权捍卫者支持资源</title>
-<link>https://openai.com/index/honoring-human-rights-defenders</link>
-<guid isPermaLink="false">26704865ba4f</guid>
-<pubDate>Thu, 10 Dec 2026 09:00:00 -0500</pubDate>
-<description>&lt;p&gt;在国际人权日发布指南，帮助使用AI的人权捍卫者提升账户安全与隐私保护。&lt;/p&gt;&lt;p&gt;★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>美国拟议联邦立法，对前沿AI实施监管监督</title>
-<link>https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</link>
-<guid isPermaLink="false">1eeca6e0621d</guid>
-<pubDate>Wed, 09 Dec 2026 23:24:00 -0500</pubDate>
-<description>&lt;p&gt;这是一份关于建立前沿AI联邦监管机制的法案草案。它旨在通过法律手段对高性能AI模型实施监管，明确联邦层面的监督权力和相关企业的合规责任。该文件值得关注是因为它反映了政府正试图建立针对AI发展的安全治理框架，以应对AI技术快速演进带来的潜在风险。&lt;/p&gt;&lt;p&gt;★★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-10.html"&gt;2026-12-10 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>AI 辅助眼科筛查十年回顾</title>
+<link>https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/</link>
+<guid isPermaLink="false">6bfe8dfb4e39</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 -0500</pubDate>
+<description>&lt;p&gt;回顾了 AI 医疗影像分析技术从论文到完成百万次筛查的历程，体现了 AI 在医疗健康领域的重大影响力。&lt;/p&gt;&lt;p&gt;★★★ · Google Research · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI会破解互联网加密吗？用通俗语言解释非对称加密与AI的碰撞</title>
@@ -89,6 +82,13 @@
 <guid isPermaLink="false">dd9f2e509728</guid>
 <pubDate>Wed, 09 Dec 2026 16:45:00 -0500</pubDate>
 <description>&lt;p&gt;本文讨论了AI是否会破解当前互联网加密体系的担忧。其通过解释公钥加密（Public-key cryptography）的基本原理，指出当前的加密依赖于复杂的数学函数，而随着AI能力的提升，理论上存在被破解的风险。尽管目前尚无严重的现实威胁，但其提醒人们加密体系的安全性需要与时俱进，向抗量子或抗AI的加密标准过渡。&lt;/p&gt;&lt;p&gt;★★★★★ · Understanding AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-10.html"&gt;2026-12-10 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>美国拟议联邦立法，对前沿AI实施监管监督</title>
+<link>https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</link>
+<guid isPermaLink="false">1eeca6e0621d</guid>
+<pubDate>Wed, 09 Dec 2026 23:24:00 -0500</pubDate>
+<description>&lt;p&gt;这是一份关于建立前沿AI联邦监管机制的法案草案。它旨在通过法律手段对高性能AI模型实施监管，明确联邦层面的监督权力和相关企业的合规责任。该文件值得关注是因为它反映了政府正试图建立针对AI发展的安全治理框架，以应对AI技术快速演进带来的潜在风险。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-10.html"&gt;2026-12-10 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>OpenAI与Moonshot合作推出早期干预机制，预防暴力相关伤害</title>
