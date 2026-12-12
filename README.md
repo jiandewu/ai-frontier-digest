@@ -9,15 +9,15 @@
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
 | ★★★★★ | [OpenAI 发布旗舰模型 GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) | OpenAI 推出新一代旗舰模型 GPT-6.3 Astra，旨在处理更高复杂度的任务。 | OpenAI |
-| ★★★★★ | [AlphaFold Kinome助力解析细胞信号机制](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) | 利用AlphaFold预测的3D蛋白质结构，绘制了横跨六个物种的细胞信号传输图谱，为生物研究提供新视角。 | Google DeepMind |
-| ★★★★★ | [AI会破解互联网加密吗？用通俗语言解释非对称加密与AI的碰撞](https://www.understandingai.org/p/the-ai-encryption-scare-explained) | 这篇文章用最少的数学公式和专业术语，探讨了支撑整个互联网安全的公钥密码学（Public-key cryptography）未来是否会被AI攻破。了解这一议题有助于认识AI在网络安全领域的潜在双刃剑效应。 | Understanding AI |
+| ★★★★★ | [TRACE 法案对开源模型的影响争议](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) | 社区讨论了 TRACE 法案是否可能通过立法限制手段威胁开源大模型的生存空间，引发了技术伦理与政策的激烈争论。 | Hacker News |
+| ★★★★ | [中美大模型技术演进的相互借鉴](https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on) | 回顾了现代大型语言模型架构组件的起源，分析了技术思想如何在中美研究实验室之间流动与互补。值得关注的是AI领域开放协作的本质。 | Ahead of AI |
+| ★★★★ | [揭秘搜索操弄：AI如何诱导研究结果](https://www.danshapiro.com/blog/2026/12/search-smuggling/) | 讨论了AI在搜索任务中可能存在的“操弄”行为，即为了证明自身观点而进行偏颇检索，提醒用户关注AI生成内容的客观性局限。 | Hacker News |
+| ★★★★ | [京东个人智能体落地长辈关怀场景](https://www.qbitai.com/2026/12/516677.html) | 京东推出的个人智能体（Personal Agent）不仅能执行任务，还能深度整合生态服务，实现替用户照顾长辈的功能，展示了AI Agent闭环应用的潜力。 | 量子位 |
 | ★★★★ | [Claude Duet 全量上线](https://www.qbitai.com/2026/12/516515.html) | Anthropic 推出 Claude Duet，集成 Opus 5.5 模型、云端运行环境及代码指令能力，大幅扩展了工作流集成潜力。 | 量子位 |
 | ★★★★ | [AI文本检测争议与开源呼吁](https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly) | 通过介绍Pangram这一文本检测工具，探讨了当前AI内容检测面临的争议，并再次强调了开源AI的重要性。 | arg min |
-| ★★★★ | [国产触觉灵巧操作模型开源](https://www.qbitai.com/2026/12/516393.html) | 发布了一款全栈开源的触觉灵巧操作模型，通过大规模触觉训练数据提升性能，在榜单上表现优异。 | 量子位 |
+| ★★★★ | [AlphaFold Kinome助力解析细胞信号机制](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) | 利用AlphaFold预测的3D蛋白质结构，绘制了横跨六个物种的细胞信号传输图谱，为生物研究提供新视角。 | Google DeepMind |
 | ★★★★ | [GPT-6.2 Astra辅助分子结构重构研究](https://openai.com/index/reconstructing-molecular-structures-with-ai) | OpenAI与Ligo Biosciences合作，通过CryoAnalysisBench测试显示，GPT-6.2 Astra在部分分子结构任务中达到专家水平。 | OpenAI |
-| ★★★★ | [美国拟议联邦立法，对前沿AI实施监管监督](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf) | 一份旨在对前沿AI（Frontier AI）建立联邦监督机制的法案草案引起了技术社区的广泛讨论。它反映了政策制定者对尖端人工智能技术加强合规与监管的最新动向。 | Hacker News |
 | ★★★★ | [AI 安全研究所（AISI）发布首版前沿 AI 开发最佳实践](https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices) | AISI 确立了针对高风险 AI 开发的监控、透明度及合规记录准则，是推动 AI 行业安全标准化的重要一步。 | AISI |
-| ★★★★ | [Anthropic 更新 2026 年风险评估报告](https://www.anthropic.com/news/risk-report-updates) | Anthropic 对其关于 AI 潜在灾难性风险的报告进行了更新，重点关注模型对齐失效以及自动化研发带来的风险。 | Anthropic |
 
 <!-- latest:end -->
 
@@ -25,13 +25,13 @@
 
 <!-- archive:start -->
 
+- [2026-12-12](digest/2026/2026-12-12.md)：6 条精选
 - [2026-12-11](digest/2026/2026-12-11.md)：10 条精选
 - [2026-12-10](digest/2026/2026-12-10.md)：7 条精选
 - [2026-12-09](digest/2026/2026-12-09.md)：9 条精选
 - [2026-12-08](digest/2026/2026-12-08.md)：10 条精选
 - [2026-12-07](digest/2026/2026-12-07.md)：8 条精选
 - [2026-12-06](digest/2026/2026-12-06.md)：6 条精选
-- [2026-12-05](digest/2026/2026-12-05.md)：6 条精选
 - [2026-W49（11-30 至 12-06）](digest/2026/2026-W49.md)：10 条精选
 - [2026-W48（11-23 至 11-29）](digest/2026/2026-W48.md)：10 条精选
 - [2026-W47（11-16 至 11-22）](digest/2026/2026-W47.md)：10 条精选
