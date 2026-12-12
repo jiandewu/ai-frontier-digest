@@ -6,6 +6,13 @@
 <description>每天一篇值得读原文的英文长文，附中文导读。</description>
 <language>zh-CN</language>
 <item>
+<title>恩斯特·马赫的胜利？物理学描述的是客观现实还是观测信息</title>
+<link>https://jiande.is-a.si/ai-frontier-digest/longread/2026/2026-12-11.html</link>
+<guid isPermaLink="false">longread-2026-12-11</guid>
+<pubDate>Fri, 11 Dec 2026 07:00:00 -0500</pubDate>
+<description>&lt;p&gt;这篇文章探讨了物理学史上著名的争论：物理学究竟是在描述独立于人的“客观现实”，还是仅仅在描述我们的“观测结果”。19世纪末，奥地利物理学家恩斯特·马赫（Ernst Mach）提出物理学应专注于描述感官经验，而非假设一个不可知的“物自体（thing-in-itself）”。这一观点遭到了以马克斯·普朗克（Max Planck）为代表的、坚持客观现实论的学界主流强烈抵制。然而，随着量子力学的诞生与发展，特别是贝尔定理（Bell’s Theorem）及其后的实验验证（如2022年诺贝尔奖相关工作）显示，局部隐变量理论无法解释量子观测结果，马赫的视角在现代物理中被赋予了新的意义。作者指出，马赫的哲学为量子力学中的纠缠（entanglement）等谜题提供了更深刻的解释视角——即物质与意识并非对立，而是同一事物的两面，正如薛定谔（Erwin Schrödinger）所理解的那样，世界最终由“观测信息”构成，而非由某种独立于人的“实体”组成。&lt;/p&gt;&lt;p&gt;Aeon · &lt;a href="https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>我们的生命保障系统：为何重塑生态视角至关重要</title>
 <link>https://jiande.is-a.si/ai-frontier-digest/longread/2026/2026-12-10.html</link>
 <guid isPermaLink="false">longread-2026-12-10</guid>
@@ -207,13 +214,6 @@
 <guid isPermaLink="false">longread-2026-11-11</guid>
 <pubDate>Wed, 11 Nov 2026 07:00:00 -0500</pubDate>
 <description>&lt;p&gt;本文探讨了由精神科医生Stephen Porges提出的多迷走神经理论（polyvagal theory）。该理论揭示了迷走神经（vagus nerve）如何通过两个不同的通路影响我们的情绪与行为：一个是古老的背侧迷走系统，负责应对恐惧与生理防御；另一个是哺乳动物特有的腹侧迷走系统，负责社交、连接与安全感。作者指出，人类不仅是心理生物，更是生理生物，我们的思维往往在事后为神经系统的生理状态“编造”叙事。早期童年经历中若缺乏共同调节（co-regulation），会导致神经系统将环境误判为危险（神经感知，neuroception），进而影响成年后的社交模式。不过，好消息是由于神经系统的可塑性，我们可以通过安全、互惠的人际关系重新校准这些通路，从防御状态转向开放与连接的腹侧迷走状态。&lt;/p&gt;&lt;p&gt;The Marginalian · &lt;a href="https://www.themarginalian.org/2026/11/03/polyvagal-theory/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>我们是靠语言思考的吗？认知科学揭示思维的本质</title>
-<link>https://jiande.is-a.si/ai-frontier-digest/longread/2026/2026-11-10.html</link>
-<guid isPermaLink="false">longread-2026-11-10</guid>
-<pubDate>Tue, 10 Nov 2026 07:00:00 -0500</pubDate>
-<description>&lt;p&gt;长期以来，人们倾向于认为“语言即思维”，甚至将内心的独白视为思考的全部。然而，麻省理工学院（MIT）认知科学家Evelina Fedorenko通过行为研究、脑成像及计算建模指出，人类的思维与语言在生物学上是分离的。Fedorenko提出，人类的思考更像是某种“概率性思维语言”（probabilistic language of thought, PLOT），本质上更接近计算机代码而非语言。文章通过两个关键证据支撑这一论点：首先，患有严重失语症（aphasia）的患者在语言功能受损后，依然能进行数学逻辑、空间导航及社交判断；其次，功能性核磁共振（functional MRI）成像显示，语言处理区域在进行非语言任务时并不活跃。针对语言影响认知的观点，作者强调那是文化影响了思维方式，语言仅是沟通工具，负责将已形成的思维“输出”。此外，文章探讨了大型语言模型（LLM）的发展：当模型被注入计算机代码训练后，其认知能力显著提升，且其大脑内部也呈现出语言模块与思维模块分离的现象，这为人类认知研究提供了全新的视角。&lt;/p&gt;&lt;p&gt;Nautilus · &lt;a href="https://nautil.us/do-we-think-in-pictures-words-or-code-1286476/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
