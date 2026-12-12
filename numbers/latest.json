@@ -6,9 +6,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-09",
-   "value": 7258.07,
-   "previous": 7257.08,
+   "date": "2026-12-11",
+   "value": 7066.17,
+   "previous": 7046.57,
    "source": "https://fred.stlouisfed.org/series/SP500"
   },
   {
@@ -17,9 +17,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-10",
-   "value": 23334.34,
-   "previous": 24063.38,
+   "date": "2026-12-11",
+   "value": 23587.96,
+   "previous": 23334.34,
    "source": "https://fred.stlouisfed.org/series/NASDAQCOM"
   },
   {
@@ -28,9 +28,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-10",
-   "value": 47324.78,
-   "previous": 46884.03,
+   "date": "2026-12-11",
+   "value": 47242.56,
+   "previous": 46934.52,
    "source": "https://fred.stlouisfed.org/series/CBBTCUSD"
   },
   {
@@ -62,7 +62,7 @@
    "decimals": 0,
    "change": "pct",
    "date": "2026-12-11",
-   "value": 3676.9,
+   "value": 3743.7,
    "previous": 3745.8,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
@@ -74,7 +74,7 @@
    "decimals": 0,
    "change": "pct",
    "date": "2026-12-11",
-   "value": 3627.28,
+   "value": 3629.1,
    "previous": 3652.71,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
@@ -108,6 +108,6 @@
    "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-09.html#news-3"
   }
  ],
- "newsKey": "ai-26704865ba4f,ai-27d1cb96a513,ai-2ec9060bd953,ai-309d0c9ecfc1,ai-3ce4c12107fd,ai-6426c15cebff,ai-86761cf8babb,ai-a60cb28c3574,ai-f21ee4ef23ad,ai-fd74f962158c,market-2026-12-09-1,market-2026-12-09-2,market-2026-12-09-3,market-2026-12-09-4,market-2026-12-09-5,science-20969db80762,science-39ca54296ea7,science-5e309e35a57a,science-69da7ac0ee48,science-7ece3d6cf900,science-98be4fe553ee,science-da9e07453ee2,science-e039efa3e332",
- "updated": "2026-12-11T06:43:51+00:00"
+ "newsKey": "ai-043929fbd304,ai-27d1cb96a513,ai-309d0c9ecfc1,ai-3ce4c12107fd,ai-6bfe8dfb4e39,ai-a0beaac744c1,ai-a60cb28c3574,ai-c1f065810919,ai-f21ee4ef23ad,ai-fd74f962158c,market-2026-12-10-1,market-2026-12-10-2,market-2026-12-10-3,market-2026-12-10-4,market-2026-12-10-5,science-3f18d390895a,science-45498801eed1,science-50aa7b9992d1,science-60553b2687e1,science-bbe1c7a09a57,science-ea196ac39a58,science-efe237d74f0f,science-f52bfb3fa42c",
+ "updated": "2026-12-12T06:40:36+00:00"
 }
