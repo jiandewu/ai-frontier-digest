@@ -28,9 +28,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-11",
-   "value": 47242.56,
-   "previous": 46934.52,
+   "date": "2026-12-12",
+   "value": 47710.83,
+   "previous": 47606.49,
    "source": "https://fred.stlouisfed.org/series/CBBTCUSD"
   },
   {
@@ -94,20 +94,13 @@
  ],
  "news": [
   {
-   "section": "科学",
-   "number": "2.7亿年前",
-   "label": "发现的头骨化石距今年代",
-   "title": "2.7亿年前头骨化石保留了陆生动物听取空气声音的最早证据",
-   "link": "https://phys.org/news/2026-12-million-year-skull-earliest-fossil.html"
-  },
-  {
    "section": "美股",
-   "number": "200亿美元",
-   "label": "博通宣布的股票回购计划金额",
-   "title": "博通第四财季业绩大超预期，上调 2027 财年 AI 收入指引并宣布 200 亿美元回购",
-   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-09.html#news-3"
+   "number": "97%",
+   "label": "博通第四季度营收同比增幅",
+   "title": "博通第四季度营收大增97% 定制AI芯片业务强劲",
+   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-11.html#news-3"
   }
  ],
- "newsKey": "ai-043929fbd304,ai-27d1cb96a513,ai-309d0c9ecfc1,ai-3ce4c12107fd,ai-6bfe8dfb4e39,ai-a0beaac744c1,ai-a60cb28c3574,ai-c1f065810919,ai-f21ee4ef23ad,ai-fd74f962158c,market-2026-12-10-1,market-2026-12-10-2,market-2026-12-10-3,market-2026-12-10-4,market-2026-12-10-5,science-3f18d390895a,science-45498801eed1,science-50aa7b9992d1,science-60553b2687e1,science-bbe1c7a09a57,science-ea196ac39a58,science-efe237d74f0f,science-f52bfb3fa42c",
- "updated": "2026-12-12T06:40:36+00:00"
+ "newsKey": "ai-184f8807af67,ai-5355003ce5c8,ai-5756eef17ec6,ai-736ec04c4140,ai-b4ac807f8d77,ai-b9e4a669246d,market-2026-12-11-1,market-2026-12-11-2,market-2026-12-11-3,market-2026-12-11-4,market-2026-12-11-5,science-1a4df1b3f026,science-615ebd96dfc0,science-7323f8f46344,science-afbcaa12d17e,science-fa5412b61f1e",
+ "updated": "2026-12-13T05:19:40+00:00"
 }
