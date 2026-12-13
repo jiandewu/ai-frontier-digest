@@ -6,6 +6,13 @@
 <description>每天一篇值得读原文的英文长文，附中文导读。</description>
 <language>zh-CN</language>
 <item>
+<title>AI 网络攻击的“新常态”：当人工智能成为黑客利器</title>
+<link>https://jiande.is-a.si/ai-frontier-digest/longread/2026/2026-12-12.html</link>
+<guid isPermaLink="false">longread-2026-12-12</guid>
+<pubDate>Sat, 12 Dec 2026 07:00:00 -0500</pubDate>
+<description>&lt;p&gt;人工智能（AI）驱动的攻击正以前所未有的规模和速度激增。作者Ahmed M. Hamza指出，网络攻击已进入一个“新纪元”：攻击者只需指定目标，AI代理（AI agents）就能自动规划并执行任务。文中援引了2026年底的一系列案例，包括针对美国失业救济系统、CIA计算机系统及加密货币交易所的攻击。其背后的核心驱动力是类似“Artex”的自动化攻击平台，这些工具最初旨在帮助企业测试漏洞，却被黑客反向利用。AI代理通过不断循环调用大语言模型（Large Language Models）来生成代码、自我纠错并完成任务，这种机制极大降低了黑客的技术门槛，使攻击从耗时数月缩短至数小时。作者认为，这种AI工具的普及让弱势组织面临极高风险。面对AI发起的自动攻击，仅投入计算力已不足够，国家必须加大对计算机科学与网络安全人才的培养，通过开发更先进的防御系统来应对这场技术博弈。&lt;/p&gt;&lt;p&gt;Nautilus · &lt;a href="https://nautil.us/inside-the-new-normal-of-ai-cyberattacks-1287570/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>恩斯特·马赫的胜利？物理学描述的是客观现实还是观测信息</title>
 <link>https://jiande.is-a.si/ai-frontier-digest/longread/2026/2026-12-11.html</link>
 <guid isPermaLink="false">longread-2026-12-11</guid>
@@ -207,13 +214,6 @@
 <guid isPermaLink="false">longread-2026-11-12</guid>
 <pubDate>Thu, 12 Nov 2026 07:00:00 -0500</pubDate>
 <description>&lt;p&gt;长期以来，哲学家们对“为何存在万物而非一无所有”这一问题感到困惑，认为“一无所有”在逻辑上似乎比复杂的世界更为简单（遵循奥卡姆剃刀原则，Ockham's Razor）。本文作者Andrew T Brenner提出了一种新颖的论点：如果我们能将存在的事物视为某种能解释众多“非本体论真理（non-ontological truths）”（如逻辑、数学、道德真理，它们不依赖于具体存在的客体）的“简单基础”，那么存在事物反而可能比一无所有更简单。作者探讨了三种可能的解释源：上帝、宇宙初始奇点（cosmic singularity）或人类的建构，并论证了如果现实倾向于最简形态，那么我们所处的这个充满万物的世界可能恰恰是所有可能性中最简单的一种。这一视角巧妙地将“存在”本身从令人费解的谜题转化为对现实简约性的追求。&lt;/p&gt;&lt;p&gt;Aeon · &lt;a href="https://aeon.co/essays/a-new-answer-to-why-there-is-something-rather-than-nothing"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>多迷走神经理论与连接的神经生物学：破裂、修复与互惠的科学</title>
-<link>https://jiande.is-a.si/ai-frontier-digest/longread/2026/2026-11-11.html</link>
-<guid isPermaLink="false">longread-2026-11-11</guid>
-<pubDate>Wed, 11 Nov 2026 07:00:00 -0500</pubDate>
-<description>&lt;p&gt;本文探讨了由精神科医生Stephen Porges提出的多迷走神经理论（polyvagal theory）。该理论揭示了迷走神经（vagus nerve）如何通过两个不同的通路影响我们的情绪与行为：一个是古老的背侧迷走系统，负责应对恐惧与生理防御；另一个是哺乳动物特有的腹侧迷走系统，负责社交、连接与安全感。作者指出，人类不仅是心理生物，更是生理生物，我们的思维往往在事后为神经系统的生理状态“编造”叙事。早期童年经历中若缺乏共同调节（co-regulation），会导致神经系统将环境误判为危险（神经感知，neuroception），进而影响成年后的社交模式。不过，好消息是由于神经系统的可塑性，我们可以通过安全、互惠的人际关系重新校准这些通路，从防御状态转向开放与连接的腹侧迷走状态。&lt;/p&gt;&lt;p&gt;The Marginalian · &lt;a href="https://www.themarginalian.org/2026/11/03/polyvagal-theory/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
