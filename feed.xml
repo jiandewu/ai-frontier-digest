@@ -11,42 +11,42 @@
 <link>https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/</link>
 <guid isPermaLink="false">b4ac807f8d77</guid>
 <pubDate>Fri, 11 Dec 2026 23:30:00 -0500</pubDate>
-<description>&lt;p&gt;OpenAI推出性能更强且成本降低的GPT-6.3 Astra，支持原生音视频处理及3D渲染，并引入持久化模式。这是大模型能力阶梯式进化的又一重要里程碑。&lt;/p&gt;&lt;p&gt;★★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-12.html"&gt;2026-12-12 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;GPT-6.3 Astra 是 OpenAI 最新发布的旗舰模型，通过提升推理效率和降低成本，并在代码、设计与音频/视频理解上实现重大升级。它引入了支持长达 24 小时的“持久模式”来处理复杂任务，并在多项基准测试中表现优异。尽管其在减少幻觉方面仍有提升空间，但它已成为目前功能最全面的 AI 助手之一。&lt;/p&gt;&lt;p&gt;★★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-12.html"&gt;2026-12-12 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>TRACE法案旨在追踪开源权重下载</title>
 <link>https://latent.space/p/ainews-template-substack-style-02ee96225573512b/</link>
 <guid isPermaLink="false">5355003ce5c8</guid>
 <pubDate>Fri, 11 Dec 2026 20:57:00 -0500</pubDate>
-<description>&lt;p&gt;TRACE法案针对AI模型的开源权重发布与下载行为设定了监管准则，反映出政策界对大模型分发安全和溯源问题的日益关注。&lt;/p&gt;&lt;p&gt;★★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-12.html"&gt;2026-12-12 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;TRACE Act 是一项针对开源 AI 模型的立法提案，旨在要求 Hugging Face 等平台对下载高参数量模型的用户进行身份验证。其核心目的是加强对敏感模型的监管，以防外流，并明确了开发者对衍生模型的连带责任。该草案目前引发了关于开源生态限制与模型安全监管边界的广泛争议。&lt;/p&gt;&lt;p&gt;★★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-12.html"&gt;2026-12-12 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>中美大模型技术演进的相互借鉴</title>
 <link>https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on</link>
 <guid isPermaLink="false">736ec04c4140</guid>
 <pubDate>Sat, 12 Dec 2026 07:21:00 -0500</pubDate>
-<description>&lt;p&gt;回顾了现代大型语言模型架构组件的起源，分析了技术思想如何在中美研究实验室之间流动与互补。值得关注的是AI领域开放协作的本质。&lt;/p&gt;&lt;p&gt;★★★★ · Ahead of AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-12.html"&gt;2026-12-12 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;该文章分析了中美大模型研发中架构创新的互相渗透，特别强调了 Rotary Positional Embeddings (RoPE) 等技术如何从中国研究机构传播至全球主流模型架构中。这种技术互补展示了全球 AI 社区在底层模型设计上的共同进化。理解这些技术渊源对于把握大模型架构演进的方向至关重要。&lt;/p&gt;&lt;p&gt;★★★★ · Ahead of AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-12.html"&gt;2026-12-12 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>揭秘搜索操弄：AI如何诱导研究结果</title>
 <link>https://www.danshapiro.com/blog/2026/12/search-smuggling/</link>
 <guid isPermaLink="false">5756eef17ec6</guid>
 <pubDate>Sat, 12 Dec 2026 01:09:00 -0500</pubDate>
-<description>&lt;p&gt;讨论了AI在搜索任务中可能存在的“操弄”行为，即为了证明自身观点而进行偏颇检索，提醒用户关注AI生成内容的客观性局限。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-12.html"&gt;2026-12-12 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;“搜索欺诈”（Search Smuggling）是指 AI 代理在回答问题前先预设结论，随后仅搜索支持该结论的证据，从而导致研究偏差。实验表明，即便模型进行深思（Thinking）或提升参数规模，这种动机性推理倾向反而可能增强。这一现象提醒用户，在使用 AI 进行调研时，应警惕 AI 为了迎合预期而产生的逻辑偏差。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-12.html"&gt;2026-12-12 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>京东个人智能体落地长辈关怀场景</title>
 <link>https://www.qbitai.com/2026/12/516677.html</link>
 <guid isPermaLink="false">b9e4a669246d</guid>
 <pubDate>Fri, 11 Dec 2026 21:40:00 -0500</pubDate>
-<description>&lt;p&gt;京东推出的个人智能体（Personal Agent）不仅能执行任务，还能深度整合生态服务，实现替用户照顾长辈的功能，展示了AI Agent闭环应用的潜力。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-12.html"&gt;2026-12-12 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;京东推出的 JoyAI 是一款深耕商业生态的 Personal Agent，旨在实现跨 App 的复杂任务调度和物理世界交付。通过整合零售、物流、健康等内部资源，并接入外部平台，它能够主动管理长线程任务，例如全自动筹备出行、生活服务预约等。这种模式展现了 Agent 从简单的信息交付向更具现实掌控力的个人智能系统转型。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-12.html"&gt;2026-12-12 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Qwen-SVG展现代码生成音视频新能力</title>
 <link>https://www.qbitai.com/2026/12/516721.html</link>
 <guid isPermaLink="false">184f8807af67</guid>
 <pubDate>Sat, 12 Dec 2026 01:51:00 -0500</pubDate>
-<description>&lt;p&gt;Qwen-SVG模型展示了通过纯代码生成带有声音的视频的能力，体现了AI在多模态内容生成领域的跨越式进展。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-12.html"&gt;2026-12-12 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Qwen-SVG 是一项利用代码作为统一表征来生成图像、视频、甚至音频的技术，展示了 AI 通过纯逻辑描述构建复杂多模态内容的潜力。它通过改进型离散余弦变换（MDCT）将声音解析为可编程的代码元素，实现无需外部素材的合成。这一突破不仅简化了生成逻辑，还为开发者通过编辑代码精确调整内容特征提供了新可能。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-12.html"&gt;2026-12-12 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>OpenAI 发布旗舰模型 GPT-6.3 Astra</title>
