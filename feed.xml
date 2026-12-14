@@ -5,20 +5,55 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 12 Dec 2026 15:04:00 -0500</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 22:59:00 -0500</lastBuildDate>
+<item>
+<title>OpenAI 模型证明数学难题：π 与 e 代数独立</title>
+<link>https://www.qbitai.com/2026/12/516837.html</link>
+<guid isPermaLink="false">1bd890979664</guid>
+<pubDate>Sun, 13 Dec 2026 01:30:00 -0500</pubDate>
+<description>&lt;p&gt;OpenAI 内部模型通过一篇 21 页的论文，证明了数学史上悬置百年的“π 与 e 代数独立”问题，展现了 AI 在数学推理上的重大突破。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-13.html"&gt;2026-12-13 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI 攻克数学巅峰：黎曼猜想获证明</title>
+<link>https://www.qbitai.com/2026/12/516751.html</link>
+<guid isPermaLink="false">10f494f37ac0</guid>
+<pubDate>Sat, 12 Dec 2026 22:54:00 -0500</pubDate>
+<description>&lt;p&gt;OpenAI 使用一种全新方法成功证明了黎曼猜想（Riemann Hypothesis，数学界最难的未解猜想之一），且相关证明已得到数学家验证。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-13.html"&gt;2026-12-13 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI 代理正在重塑编程语言的设计趋势</title>
+<link>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</link>
+<guid isPermaLink="false">edc8c6642e9c</guid>
+<pubDate>Sat, 12 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;随着 AI 代理（Agent，能够自动执行任务的程序）生态爆发，开发者发现 AI 不仅需要专门的语言，甚至已开始自主构建适合自身的语言环境。&lt;/p&gt;&lt;p&gt;★★★★ · Armin Ronacher · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-13.html"&gt;2026-12-13 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI 代理成功破解 HDMI 加密技术</title>
+<link>https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/</link>
+<guid isPermaLink="false">ed455fa4563c</guid>
+<pubDate>Sat, 12 Dec 2026 16:18:00 -0500</pubDate>
+<description>&lt;p&gt;研究者利用 AI 代理分析来自 303 台显示器的密钥数据，成功破解了 HDMI 的 HDCP 2.x 加密协议，凸显了 AI 在安全分析领域的威胁与能力。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-13.html"&gt;2026-12-13 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>NeurIPS 2026 主题演讲：评估体系的深度与前沿</title>
+<link>https://eugeneyan.com/speaking/neurips-2026</link>
+<guid isPermaLink="false">75f4c14e1a54</guid>
+<pubDate>Fri, 11 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;探讨了 AI 模型“评估（Evals）”分数背后的复杂性，分析了当前评估体系的局限以及未来 AI 评估发展的演进方向。&lt;/p&gt;&lt;p&gt;★★★★ · Eugene Yan · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-13.html"&gt;2026-12-13 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI 产出内容的惊人速度：每 15 天生成互联网规模数据</title>
+<link>https://www.sid.ai/research/llm-output-vs-human-text</link>
+<guid isPermaLink="false">d80592ee5eb6</guid>
+<pubDate>Sun, 13 Dec 2026 14:06:00 -0500</pubDate>
+<description>&lt;p&gt;数据统计显示，AI 目前产出内容的规模相当于每 15 天就生成整个公共互联网总量，引发关于内容生产与信息过载的讨论。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-13.html"&gt;2026-12-13 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>OpenAI发布GPT-6.3 Astra及重大性能升级</title>
 <link>https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/</link>
 <guid isPermaLink="false">b4ac807f8d77</guid>
 <pubDate>Fri, 11 Dec 2026 23:30:00 -0500</pubDate>
 <description>&lt;p&gt;GPT-6.3 Astra 是 OpenAI 最新发布的旗舰模型，通过提升推理效率和降低成本，并在代码、设计与音频/视频理解上实现重大升级。它引入了支持长达 24 小时的“持久模式”来处理复杂任务，并在多项基准测试中表现优异。尽管其在减少幻觉方面仍有提升空间，但它已成为目前功能最全面的 AI 助手之一。&lt;/p&gt;&lt;p&gt;★★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-12.html"&gt;2026-12-12 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>TRACE法案旨在追踪开源权重下载</title>
-<link>https://latent.space/p/ainews-template-substack-style-02ee96225573512b/</link>
-<guid isPermaLink="false">5355003ce5c8</guid>
-<pubDate>Fri, 11 Dec 2026 20:57:00 -0500</pubDate>
-<description>&lt;p&gt;TRACE Act 是一项针对开源 AI 模型的立法提案，旨在要求 Hugging Face 等平台对下载高参数量模型的用户进行身份验证。其核心目的是加强对敏感模型的监管，以防外流，并明确了开发者对衍生模型的连带责任。该草案目前引发了关于开源生态限制与模型安全监管边界的广泛争议。&lt;/p&gt;&lt;p&gt;★★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-12.html"&gt;2026-12-12 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>中美大模型技术演进的相互借鉴</title>
@@ -42,6 +77,13 @@
 <description>&lt;p&gt;京东推出的 JoyAI 是一款深耕商业生态的 Personal Agent，旨在实现跨 App 的复杂任务调度和物理世界交付。通过整合零售、物流、健康等内部资源，并接入外部平台，它能够主动管理长线程任务，例如全自动筹备出行、生活服务预约等。这种模式展现了 Agent 从简单的信息交付向更具现实掌控力的个人智能系统转型。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-12.html"&gt;2026-12-12 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
+<title>TRACE法案旨在追踪开源权重下载</title>
+<link>https://latent.space/p/ainews-template-substack-style-02ee96225573512b/</link>
+<guid isPermaLink="false">5355003ce5c8</guid>
+<pubDate>Fri, 11 Dec 2026 20:57:00 -0500</pubDate>
+<description>&lt;p&gt;TRACE Act 是一项针对开源 AI 模型的立法提案，旨在要求 Hugging Face 等平台对下载高参数量模型的用户进行身份验证。其核心目的是加强对敏感模型的监管，以防外流，并明确了开发者对衍生模型的连带责任。该草案目前引发了关于开源生态限制与模型安全监管边界的广泛争议。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-12.html"&gt;2026-12-12 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Qwen-SVG展现代码生成音视频新能力</title>
 <link>https://www.qbitai.com/2026/12/516721.html</link>
 <guid isPermaLink="false">184f8807af67</guid>
@@ -60,7 +102,7 @@
 <link>https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</link>
 <guid isPermaLink="false">c1f065810919</guid>
 <pubDate>Fri, 11 Dec 2026 07:28:00 -0500</pubDate>
-<description>&lt;p&gt;社区讨论了 TRACE 法案是否可能通过立法限制手段威胁开源大模型的生存空间，引发了技术伦理与政策的激烈争论。&lt;/p&gt;&lt;p&gt;★★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;社区讨论了 TRACE 法案是否可能通过立法限制手段威胁开源大模型的生存空间，引发了技术伦理与政策的激烈争论。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Claude Duet 全量上线</title>
@@ -789,20 +831,6 @@
 <guid isPermaLink="false">f85e2047fdfb</guid>
 <pubDate>Sun, 29 Nov 2026 14:54:00 -0500</pubDate>
 <description>&lt;p&gt;Anthropic在Lattice Frontier Workshop上展示了理论密码分析领域的重大进展，引发了密码学界对现有安全假设稳定性的广泛担忧。该发现涉及格密码或相关算法的理论改进，虽然目前尚未形成对现有系统的直接攻击，但预示了传统加密体系正面临AI带来的严峻安全威胁。这警示业界需尽早开发基于下一代AI模型的新型加密系统，以应对未来潜在的计算风险。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>360 与北大研究揭示：AI 安全训练存在“刷分”现象</title>
-<link>https://www.qbitai.com/2026/11/513642.html</link>
-<guid isPermaLink="false">71513c522a1e</guid>
-<pubDate>Sat, 28 Nov 2026 23:23:00 -0500</pubDate>
-<description>&lt;p&gt;TriPlay-RL 是一种通过将红队（攻击者）、蓝队（防御者）和评估者纳入同一个强化学习闭环，以提升大模型安全性的训练框架。该方法通过多模型交互生成训练数据，并引入多样性惩罚与多专家反馈，引导红队探索多元化攻击手段，同时督促蓝队在拒绝恶意请求的同时提供更有帮助的引导。该方案有效防止了红队通过重复固定攻击模板“刷分”，有助于解决模型安全训练中评估标准单一或模型针对性失效的问题。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-29.html"&gt;2026-11-29 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>OpenAI o1关键开发者建议学生尽早投入AI研究</title>
-<link>https://www.qbitai.com/2026/11/513767.html</link>
-<guid isPermaLink="false">b533416a0105</guid>
-<pubDate>Sun, 29 Nov 2026 09:27:00 -0500</pubDate>
-<description>&lt;p&gt;本文记录了OpenAI科学家Noam Brown建议优秀学生尽早退学投身AI研发的观点。他认为AI领域正处于递归自我改进（RSI）引发的极速进化期，且现阶段人类与AI处于需要深度协作的“半人马时代”。这种激进的职业建议反映了当前AI技术迭代速度极快，使得传统长周期的学术教育可能错失参与前沿创新的关键窗口期。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-29.html"&gt;2026-11-29 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
