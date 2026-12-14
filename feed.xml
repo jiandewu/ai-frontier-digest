@@ -5,27 +5,76 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 13 Dec 2026 22:59:00 -0500</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 16:34:00 -0500</lastBuildDate>
+<item>
+<title>开源模型进展概览：DeepSeek 新版本及多模态模型动态</title>
+<link>https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek</link>
+<guid isPermaLink="false">ed86357ab265</guid>
+<pubDate>Mon, 14 Dec 2026 08:46:00 -0500</pubDate>
+<description>&lt;p&gt;介绍了 DeepSeek 及 Kimi K3.1 Pro 等多个前沿开源或闭源模型的最新发布，展示了当前 AI 模型快速迭代与监管环境交织的行业趋势。&lt;/p&gt;&lt;p&gt;★★★★★ · Interconnects · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Skydive：ChatGPT 可实时控制 Mac 电脑</title>
+<link>https://openai.com/index/meet-skydive</link>
+<guid isPermaLink="false">250fe17bbcbb</guid>
+<pubDate>Mon, 14 Dec 2026 13:00:00 -0500</pubDate>
+<description>&lt;p&gt;OpenAI 推出的 Skydive 功能使 ChatGPT 能够实时观察并操作 Mac 桌面，实现了 AI 对计算机环境的主动交互。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>DeepSeek-v4.1-Flash 版本发布</title>
+<link>https://api-docs.deepseek.com/zh-cn/updates/</link>
+<guid isPermaLink="false">cf9e7f8b7e08</guid>
+<pubDate>Mon, 14 Dec 2026 07:40:00 -0500</pubDate>
+<description>&lt;p&gt;DeepSeek 发布了最新的 Flash 版本，进一步推进了高效能推理模型的进展。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>医疗专用模型 LingSante-3.1-flash 发布</title>
+<link>https://huggingface.co/papers/2612.16318</link>
+<guid isPermaLink="false">ecfc2e1d2206</guid>
+<pubDate>Sun, 13 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;LingSante-3.1-flash 是一款专为医疗推理设计的专家混合模型（MoE），旨在提升临床证据解读与医疗决策支持的准确性。&lt;/p&gt;&lt;p&gt;★★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Gemini Agent 动态速览</title>
+<link>https://gemini.google/overview/agent/</link>
+<guid isPermaLink="false">7887a50cfe26</guid>
+<pubDate>Mon, 14 Dec 2026 12:12:00 -0500</pubDate>
+<description>&lt;p&gt;简要介绍了 Gemini 智能体相关的最新讨论与技术动向，反映了当前行业对 Agent 能力的高度关注。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>蚂蚁集团顾进杰：医疗大模型的落地核心在于“智效比”</title>
+<link>https://www.qbitai.com/2026/12/517194.html</link>
+<guid isPermaLink="false">69ddf4feaed9</guid>
+<pubDate>Mon, 14 Dec 2026 02:28:00 -0500</pubDate>
+<description>&lt;p&gt;专家指出医疗 AI 的真正价值不在于排行榜分数，而在于能否在实际医疗场景中实现智能与效率的平衡。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>百曜科技融资启动“登月计划”攻克虚拟细胞</title>
+<link>https://www.qbitai.com/2026/12/517193.html</link>
+<guid isPermaLink="false">52a6a55f3e7f</guid>
+<pubDate>Mon, 14 Dec 2026 02:27:00 -0500</pubDate>
+<description>&lt;p&gt;生物科技公司百曜科技通过融资推动“虚拟细胞”研究，展示了 AI 在生命科学领域模拟复杂生物系统的深度应用。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>OpenAI 模型证明数学难题：π 与 e 代数独立</title>
 <link>https://www.qbitai.com/2026/12/516837.html</link>
 <guid isPermaLink="false">1bd890979664</guid>
 <pubDate>Sun, 13 Dec 2026 01:30:00 -0500</pubDate>
-<description>&lt;p&gt;OpenAI 内部模型通过一篇 21 页的论文，证明了数学史上悬置百年的“π 与 e 代数独立”问题，展现了 AI 在数学推理上的重大突破。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-13.html"&gt;2026-12-13 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;该成果证明了π和e在代数上是独立的，即不存在非零有理系数多项式能将两者联系起来。OpenAI通过构建“算术张量几何”（Arithmetic Tensor Geometry）理论，成功证明了超越数论中关键的“沙努埃尔猜想”（Schanuel’s Conjecture），从而解决了多个数学难题。这一突破不仅确立了π与e及其指数运算的独立性，还终结了实指数域的一阶判定问题，展示了AI在基础数学领域自主构建理论工具的潜力。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-13.html"&gt;2026-12-13 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI 攻克数学巅峰：黎曼猜想获证明</title>
 <link>https://www.qbitai.com/2026/12/516751.html</link>
 <guid isPermaLink="false">10f494f37ac0</guid>
 <pubDate>Sat, 12 Dec 2026 22:54:00 -0500</pubDate>
-<description>&lt;p&gt;OpenAI 使用一种全新方法成功证明了黎曼猜想（Riemann Hypothesis，数学界最难的未解猜想之一），且相关证明已得到数学家验证。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-13.html"&gt;2026-12-13 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI利用自主研发的“算术张量几何”理论，给出了一份关于广义黎曼猜想（ERH）的证明。该方法将数论问题转化为张量构造，通过分析非平凡零点导致的素数分布异常与几何约束之间的矛盾来完成论证。该成果通过了MIT数学家使用192核服务器进行的Lean形式化验证，是AI在解决顶级数学难题方面取得的又一重大进展。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-13.html"&gt;2026-12-13 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI 代理正在重塑编程语言的设计趋势</title>
 <link>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</link>
 <guid isPermaLink="false">edc8c6642e9c</guid>
 <pubDate>Sat, 12 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;随着 AI 代理（Agent，能够自动执行任务的程序）生态爆发，开发者发现 AI 不仅需要专门的语言，甚至已开始自主构建适合自身的语言环境。&lt;/p&gt;&lt;p&gt;★★★★ · Armin Ronacher · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-13.html"&gt;2026-12-13 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;文章探讨了AI辅助编程背景下，编程语言开发模式的演变。作者指出，AI不仅在加速现有语言（如Rust）的演化，甚至正在催生专门为AI智能体（Agents）设计的语言，这类代码更追求Token效率而非人类可读性。这种趋势引发了关于人类编程社区归属感及代码维护责任的深刻反思，即人类与AI在代码生产方式上的分歧可能导致新的技术范式转型。&lt;/p&gt;&lt;p&gt;★★★★ · Armin Ronacher · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-13.html"&gt;2026-12-13 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI 代理成功破解 HDMI 加密技术</title>
@@ -39,14 +88,14 @@
 <link>https://eugeneyan.com/speaking/neurips-2026</link>
 <guid isPermaLink="false">75f4c14e1a54</guid>
 <pubDate>Fri, 11 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;探讨了 AI 模型“评估（Evals）”分数背后的复杂性，分析了当前评估体系的局限以及未来 AI 评估发展的演进方向。&lt;/p&gt;&lt;p&gt;★★★★ · Eugene Yan · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-13.html"&gt;2026-12-13 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这篇演讲针对当前大模型评测（Evals）的局限性进行了深入剖析。演讲指出，单一的评分指标往往忽略了评估过程中的“冰山之下”，如评分器错误（Grader Errors）、基础设施影响以及难以衡量的外部效度。作者建议通过更严谨的对抗性测试、减少主观偏差及审视资源限制对性能的影响，来建立更具鲁棒性和真实应用参考价值的评价体系。&lt;/p&gt;&lt;p&gt;★★★★ · Eugene Yan · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-13.html"&gt;2026-12-13 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI 产出内容的惊人速度：每 15 天生成互联网规模数据</title>
 <link>https://www.sid.ai/research/llm-output-vs-human-text</link>
 <guid isPermaLink="false">d80592ee5eb6</guid>
 <pubDate>Sun, 13 Dec 2026 14:06:00 -0500</pubDate>
-<description>&lt;p&gt;数据统计显示，AI 目前产出内容的规模相当于每 15 天就生成整个公共互联网总量，引发关于内容生产与信息过载的讨论。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-13.html"&gt;2026-12-13 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;该研究量化分析了AI生成文本的规模，指出2026年AI生成的Token总量已远超人类历史上所有数字化文本的总和。数据表明，2026年平均每15天产生的AI输出总量就相当于整个索引公共互联网的信息量，且这一速度仍在持续增长。该研究通过顶层收益估算和厂商数据核算等方法，直观展示了AI生成内容对数字信息生态的巨大冲击。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-13.html"&gt;2026-12-13 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>OpenAI发布GPT-6.3 Astra及重大性能升级</title>
@@ -761,76 +810,6 @@
 <guid isPermaLink="false">a20805e4e2a8</guid>
 <pubDate>Tue, 01 Dec 2026 11:27:00 -0500</pubDate>
 <description>&lt;p&gt;这是关于Claude与GPT系列模型在代码任务中“提示词缓存”（Prompt Caching）机制的成本分析报告。报告指出，由于Claude的默认缓存过期时间（TTL）仅为5分钟，远短于GPT的30分钟，导致开发者在处理代码任务时会产生频繁的缓存失效及昂贵的重复构建成本。这显示了在长链路开发任务中，合理的缓存时间设置对控制AI调用账单具有关键影响。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-01.html"&gt;2026-12-01 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI科研动态：数据中心自修复与通用机器人</title>
-<link>https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/</link>
-<guid isPermaLink="false">3f98bd070266</guid>
-<pubDate>Mon, 30 Nov 2026 08:31:00 -0500</pubDate>
-<description>&lt;p&gt;WorldLeague 是一个用于测试 AI 系统在模拟环境中控制机器人能力的基准测试，涵盖了导航、操作和场景管理等任务。该测试通过量化模型在仿真任务中的表现，揭示了当前模型在物理世界交互方面的挑战。由于机器人技术是通往通用人工智能的关键前沿，此类研究对于评估 AI 协助科学探索的潜力至关重要。&lt;/p&gt;&lt;p&gt;★★★★★ · Import AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>智能体群（Agent Swarms）技术解析</title>
-<link>https://www.philschmid.de/what-are-agent-swarms</link>
-<guid isPermaLink="false">03fed3412250</guid>
-<pubDate>Mon, 30 Nov 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;Agent Swarms（智能体群）是一种让多个 AI 智能体像团队一样协同工作的方法，而非仅依赖单一的调度器。这种方式通过共享消息板、并行处理子任务以及引入独立验证器来减少错误，从而解决单个上下文窗口无法处理的大规模或复杂任务。虽然这能显著提高处理复杂项目的效率，但也会带来更高的算力和 Token 消耗。&lt;/p&gt;&lt;p&gt;★★★★ · Phil Schmid · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>组织中的AI应用鸿沟</title>
-<link>https://www.oneusefulthing.org/p/the-organizational-ai-gap</link>
-<guid isPermaLink="false">1aac4b3cae94</guid>
-<pubDate>Mon, 30 Nov 2026 17:03:00 -0500</pubDate>
-<description>&lt;p&gt;文章探讨了 AI 从“单机技术”向“多人协作”模式转型时，在组织内部遇到的管理挑战。目前的 AI 模型虽能高效完成个人工作，却缺乏对社会关系、层级结构和团队协作规范的敏锐度，这导致 AI 加入团队时常会产生误解或冲突。企业目前亟需建立将 AI 作为辅助团队成员或共享基础设施的有效机制，以发挥其实际的组织价值。&lt;/p&gt;&lt;p&gt;★★★★ · One Useful Thing · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>后训练与开源模型的现状分析</title>
-<link>https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post</link>
-<guid isPermaLink="false">fc5f805c35b9</guid>
-<pubDate>Mon, 30 Nov 2026 09:15:00 -0500</pubDate>
-<description>&lt;p&gt;本文总结了关于 AI 模型后训练（post-training）与开源生态的最新研究趋势，特别是 RLVR（强化学习验证奖励）技术的兴起。作者指出，AI 研发正从简单的流程转向高度依赖后训练，并探讨了如何设计更有效的协同环境和科研流程。这些研究对于理解当前 AI 技术快速迭代及构建健康的开源经济模型具有重要参考价值。&lt;/p&gt;&lt;p&gt;★★★★ · Interconnects · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>物原科技发布物理模拟器TensorOrbit，加速物理智能演进</title>
-<link>https://www.qbitai.com/2026/11/513865.html</link>
-<guid isPermaLink="false">dc72556617d1</guid>
-<pubDate>Mon, 30 Nov 2026 01:34:00 -0500</pubDate>
-<description>&lt;p&gt;TensorOrbit是由物原科技开发的物理世界模拟器，旨在为具身智能提供高质量的训练环境。它通过图像或视频输入，在短时间内构建出具备物理真实感的交互沙盒，利用AI代理在其中进行大规模并行试错与自主学习，从而直接在机器人上部署技能。该技术解决了传统仿真中物理失真和场景重建繁琐的局限，显著提升了机器人学习效率。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI在数学领域取得进展，解决黎曼猜想相关难题</title>
-<link>https://www.qbitai.com/2026/11/513824.html</link>
-<guid isPermaLink="false">c3dd2d86a646</guid>
-<pubDate>Sun, 29 Nov 2026 22:49:00 -0500</pubDate>
-<description>&lt;p&gt;Axiom Math公司利用AI证明了扩展黎曼猜想（ERH）在全实数域和CM域上的成立，这是继Claude证明原版黎曼猜想后的又一数学突破。AI通过建立数学构造并对行列式进行双向估计，成功克服了在处理更广数域算术结构时的工具失效问题。这一成果展示了AI在数学推演领域的飞轮效应，正在深刻改变人类数学知识的生成模式。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Anthropic：利用AI修复18年前的服务器固件漏洞</title>
-<link>https://www.anthropic.com/research/server-firmware-vulnerability</link>
-<guid isPermaLink="false">eddfebd56ea9</guid>
-<pubDate>Sun, 29 Nov 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;这是一个关于利用 AI 模型发现长达 18 年之久的服务器固件（EDK II）安全漏洞的案例。该 AI 通过深入分析代码逻辑和执行路径，在无需预先标记或人类指导的情况下识别出了被传统 fuzzing 工具忽略的编码错误。此案例表明，AI 能显著提升发现深层安全隐患的速度，但同时也意味着攻击者利用同类技术进行破坏的风险也在同步增长。&lt;/p&gt;&lt;p&gt;★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AISI技术综述：AI如何实现自我进化</title>
-<link>https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai</link>
-<guid isPermaLink="false">8e2fe3173dc2</guid>
-<pubDate>Sun, 29 Nov 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;该文章介绍了 AI 公司如何利用 AI 智能体来加速自身的研究开发（AI R&amp;amp;D 自动化），从而形成潜在的“递归自我改进”反馈循环。随着 AI 接管越来越多的实验和编码工作，研发效率得以显著提升，但也带来了如何监督 AI 生成成果及保持人类控制权的挑战。目前，这种自动化的程度及其对未来技术进步的影响仍存在较大的不确定性。&lt;/p&gt;&lt;p&gt;★★★★ · AISI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>OpenAI发布AI安全准则倡议</title>
-<link>https://openai.com/index/people-must-remain-in-control-of-the-future</link>
-<guid isPermaLink="false">42e75c4eeacc</guid>
-<pubDate>Sun, 29 Nov 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;OpenAI 核心领导层强调在开发超级智能时，必须确保人类始终掌握决策控制权并保持核心价值。他们建议行业建立共同的安全标准，以阈值衡量能力进步，并重点关注 AI 系统在跨越门槛时的可监控性。这种观点主张通过竞争与行业协作平衡商业利益与社会安全，旨在防止因技术失控而丧失人类的未来主导权。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>关于Anthropic在密码分析领域研究的争议</title>
-<link>https://twitter.com/AndrewCurran_/status/2127127873802911864</link>
-<guid isPermaLink="false">f85e2047fdfb</guid>
-<pubDate>Sun, 29 Nov 2026 14:54:00 -0500</pubDate>
-<description>&lt;p&gt;Anthropic在Lattice Frontier Workshop上展示了理论密码分析领域的重大进展，引发了密码学界对现有安全假设稳定性的广泛担忧。该发现涉及格密码或相关算法的理论改进，虽然目前尚未形成对现有系统的直接攻击，但预示了传统加密体系正面临AI带来的严峻安全威胁。这警示业界需尽早开发基于下一代AI模型的新型加密系统，以应对未来潜在的计算风险。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-11-30.html"&gt;2026-11-30 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
