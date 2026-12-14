@@ -28,9 +28,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-12",
-   "value": 47710.83,
-   "previous": 47606.49,
+   "date": "2026-12-13",
+   "value": 47723.92,
+   "previous": 47568.4,
    "source": "https://fred.stlouisfed.org/series/CBBTCUSD"
   },
   {
@@ -61,9 +61,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-11",
-   "value": 3743.7,
-   "previous": 3745.8,
+   "date": "2026-12-13",
+   "value": 3721.7,
+   "previous": 3743.7,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
   },
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-11",
-   "value": 3629.1,
-   "previous": 3652.71,
+   "date": "2026-12-14",
+   "value": 3630.1,
+   "previous": 3629.1,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -94,13 +94,20 @@
  ],
  "news": [
   {
+   "section": "AI",
+   "number": "303",
+   "label": "被分析密钥数据的显示器数量",
+   "title": "AI 代理成功破解 HDMI 加密技术",
+   "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+  },
+  {
    "section": "美股",
-   "number": "97%",
-   "label": "博通第四季度营收同比增幅",
-   "title": "博通第四季度营收大增97% 定制AI芯片业务强劲",
-   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-11.html#news-3"
+   "number": "4.00%-4.25%",
+   "label": "美联储调整后的基准利率区间",
+   "title": "美联储全票加息25基点 鹰派立场超出市场预期",
+   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-12.html#news-1"
   }
  ],
- "newsKey": "ai-184f8807af67,ai-5355003ce5c8,ai-5756eef17ec6,ai-736ec04c4140,ai-b4ac807f8d77,ai-b9e4a669246d,market-2026-12-11-1,market-2026-12-11-2,market-2026-12-11-3,market-2026-12-11-4,market-2026-12-11-5,science-1a4df1b3f026,science-615ebd96dfc0,science-7323f8f46344,science-afbcaa12d17e,science-fa5412b61f1e",
- "updated": "2026-12-13T05:19:40+00:00"
+ "newsKey": "ai-10f494f37ac0,ai-1bd890979664,ai-75f4c14e1a54,ai-d80592ee5eb6,ai-ed455fa4563c,ai-edc8c6642e9c,market-2026-12-12-1,market-2026-12-12-2,market-2026-12-12-3,market-2026-12-12-4,market-2026-12-12-5,science-41b5248342af,science-d789217b3b10,science-d9435b160c23,science-da5c79b9d928,science-efac8071c68d",
+ "updated": "2026-12-14T04:30:30+00:00"
 }
