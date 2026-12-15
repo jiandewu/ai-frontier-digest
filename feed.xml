@@ -5,55 +5,125 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 14 Dec 2026 16:34:00 -0500</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 14:49:00 -0500</lastBuildDate>
 <item>
-<title>开源模型进展概览：DeepSeek 新版本及多模态模型动态</title>
-<link>https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek</link>
-<guid isPermaLink="false">ed86357ab265</guid>
-<pubDate>Mon, 14 Dec 2026 08:46:00 -0500</pubDate>
-<description>&lt;p&gt;介绍了 DeepSeek 及 Kimi K3.1 Pro 等多个前沿开源或闭源模型的最新发布，展示了当前 AI 模型快速迭代与监管环境交织的行业趋势。&lt;/p&gt;&lt;p&gt;★★★★★ · Interconnects · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>OpenAI推出Skydive技术，实时计算机操作速度提升10至26倍</title>
+<link>https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/</link>
+<guid isPermaLink="false">27223cb455dd</guid>
+<pubDate>Tue, 15 Dec 2026 02:03:00 -0500</pubDate>
+<description>&lt;p&gt;介绍了一项能让AI模型与人类在同一台Mac上并行高效工作的技术，极大地提升了实时计算机操作体验。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI普及加速，企业间能力鸿沟进一步扩大</title>
+<link>https://openai.com/index/enterprise-ai-in-2027</link>
+<guid isPermaLink="false">6276ecf02783</guid>
+<pubDate>Tue, 15 Dec 2026 01:00:00 -0500</pubDate>
+<description>&lt;p&gt;报告指出2026年企业AI使用量翻倍，并提醒企业应为2027年的“智能体企业”转型做好准备。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Anthropic 经济指标报告：AI 对劳动力市场的影响</title>
+<link>https://www.anthropic.com/research/economic-index-december-2026-report</link>
+<guid isPermaLink="false">a7c55c698282</guid>
+<pubDate>Mon, 14 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;研究显示在 AI 普及率较高的行业，生产力增长更快；目前 AI 尚未显著改变失业率或薪资水平，但正在重塑职场任务与职业规划。&lt;/p&gt;&lt;p&gt;★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Anthropic 阻止恶意招聘欺诈行为</title>
+<link>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</link>
+<guid isPermaLink="false">12a1b36de72c</guid>
+<pubDate>Mon, 14 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;Anthropic 报告了其 Claude 模型被滥用于针对俄乌战争的欺诈性招聘活动，并阐述了公司如何进行识别与防御以遏制此类滥用。&lt;/p&gt;&lt;p&gt;★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>OpenAI公布确保超智能研究受人类管控的计划</title>
+<link>https://openai.com/index/preserving-human-understanding</link>
+<guid isPermaLink="false">763f7b94f118</guid>
+<pubDate>Mon, 14 Dec 2026 07:00:00 -0500</pubDate>
+<description>&lt;p&gt;OpenAI阐述了其如何保持AI研发处于人类监管之下，并明确表示不会进行递归自我改进研究。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Google DeepMind发布Lyria 4，实现从自动生成到人机协作的演进</title>
+<link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</link>
+<guid isPermaLink="false">ae32fbd774cb</guid>
+<pubDate>Tue, 15 Dec 2026 13:01:00 -0500</pubDate>
+<description>&lt;p&gt;Google DeepMind推出的音乐生成模型Lyria 4，旨在将单纯的AI生成转化为人机协同创作过程。&lt;/p&gt;&lt;p&gt;★★★ · Google DeepMind · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>NVIDIA 推出表格数据预测模型</title>
+<link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
+<guid isPermaLink="false">0eed3d618a97</guid>
+<pubDate>Tue, 15 Dec 2026 13:00:00 -0500</pubDate>
+<description>&lt;p&gt;Kumo-Labs 开发的模型使大语言模型具备了处理表格数据的上下文学习能力，提升了 AI 在结构化数据分析中的效率。&lt;/p&gt;&lt;p&gt;★★★ · Hugging Face · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Gemini 4 在科学研究中的应用</title>
+<link>https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</link>
+<guid isPermaLink="false">175c6ba53705</guid>
+<pubDate>Tue, 15 Dec 2026 12:53:00 -0500</pubDate>
+<description>&lt;p&gt;Google DeepMind 展示了 Gemini 4 如何辅助科学家加速科研进程，凸显了 AI 在处理复杂科学问题中的前沿潜力。&lt;/p&gt;&lt;p&gt;★★★ · Google DeepMind · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Ash 系统实现机器人臂的仿真与部署</title>
+<link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
+<guid isPermaLink="false">ba2aeecae33d</guid>
+<pubDate>Tue, 15 Dec 2026 10:47:00 -0500</pubDate>
+<description>&lt;p&gt;研究团队展示了一种利用仿真训练学习技能，并在 8GB 显存的 Jetson 硬件上驱动真实机器人臂的技术，推动了具身智能在边缘侧的落地。&lt;/p&gt;&lt;p&gt;★★★ · Hugging Face · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>群核利用机器狗与3D高斯技术优化机器人训练数据流水线</title>
+<link>https://www.qbitai.com/2026/12/517395.html</link>
+<guid isPermaLink="false">4a688ecfa686</guid>
+<pubDate>Tue, 15 Dec 2026 06:05:00 -0500</pubDate>
+<description>&lt;p&gt;群核通过结合机器狗硬件与3D高斯泼溅技术，批量生产机器人训练数据，为物理世界AI提供高效支持。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Skydive：ChatGPT 可实时控制 Mac 电脑</title>
 <link>https://openai.com/index/meet-skydive</link>
 <guid isPermaLink="false">250fe17bbcbb</guid>
 <pubDate>Mon, 14 Dec 2026 13:00:00 -0500</pubDate>
-<description>&lt;p&gt;OpenAI 推出的 Skydive 功能使 ChatGPT 能够实时观察并操作 Mac 桌面，实现了 AI 对计算机环境的主动交互。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Skydive 是 ChatGPT 桌面版的一项新交互功能，能通过实时理解屏幕画面和语音指令直接操作电脑应用。它通过优化推理链路，将实时视频流和音频直接传给 GPT-6 模型以实现超快响应。其优势在于大幅提升了人机协作的执行效率，但受限于网页加载速度和应用程序的自身性能限制。&lt;/p&gt;&lt;p&gt;★★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>开源模型进展概览：DeepSeek 新版本及多模态模型动态</title>
+<link>https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek</link>
+<guid isPermaLink="false">ed86357ab265</guid>
+<pubDate>Mon, 14 Dec 2026 08:46:00 -0500</pubDate>
+<description>&lt;p&gt;该文盘点了当前开源 AI 领域的模型发布进展与监管挑战，特别提及了美国立法对开源模型的潜在限制。近期模型如 DeepSeek-V4.1-Flash 和 Thinking Machines 的 Inkling 系列备受关注，显示出 MoE（混合专家模型）和“循环 Transformer”架构正成为提升性能的主流技术手段。尽管监管环境趋严，开源社区仍保持活跃并持续推进模型小型化与高效化。&lt;/p&gt;&lt;p&gt;★★★★★ · Interconnects · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>DeepSeek-v4.1-Flash 版本发布</title>
 <link>https://api-docs.deepseek.com/zh-cn/updates/</link>
 <guid isPermaLink="false">cf9e7f8b7e08</guid>
 <pubDate>Mon, 14 Dec 2026 07:40:00 -0500</pubDate>
-<description>&lt;p&gt;DeepSeek 发布了最新的 Flash 版本，进一步推进了高效能推理模型的进展。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;DeepSeek-V4.1-Flash-1214 是基于英伟达和昇腾芯片训练的最新多模态模型，重点强化了自动电脑操作能力（CUA）。它通过并行化工具调用和高效的推理链路，显著缩短了复杂任务的执行时间。该模型不仅能处理编程和搜索任务，还提供了更灵活的思考强度控制，旨在平衡模型性能与计算成本。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>医疗专用模型 LingSante-3.1-flash 发布</title>
 <link>https://huggingface.co/papers/2612.16318</link>
 <guid isPermaLink="false">ecfc2e1d2206</guid>
 <pubDate>Sun, 13 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;LingSante-3.1-flash 是一款专为医疗推理设计的专家混合模型（MoE），旨在提升临床证据解读与医疗决策支持的准确性。&lt;/p&gt;&lt;p&gt;★★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;LingSante-3.1-flash 是一款专为医疗推理与临床判断设计的开源混合专家模型。它通过多阶段预训练及多教师策略蒸馏（MOPD）技术，在保留通用能力的同时，强化了证据驱动的决策执行。该模型旨在解决医疗流程中模型需持续解读证据并执行复杂临床交互的挑战。&lt;/p&gt;&lt;p&gt;★★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Gemini Agent 动态速览</title>
 <link>https://gemini.google/overview/agent/</link>
 <guid isPermaLink="false">7887a50cfe26</guid>
 <pubDate>Mon, 14 Dec 2026 12:12:00 -0500</pubDate>
-<description>&lt;p&gt;简要介绍了 Gemini 智能体相关的最新讨论与技术动向，反映了当前行业对 Agent 能力的高度关注。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Gemini Agent 是 Google 推出的能够执行跨应用任务的个性化 AI 助手，支持持续的语音或文字交互。它通过与 Gmail、Calendar 等应用深度集成，可在后台自主处理日程安排、邮件回复及价格比对等任务。虽然它能提供主动化的生活辅助，但所有涉及敏感操作的行为均需用户明确确认。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>蚂蚁集团顾进杰：医疗大模型的落地核心在于“智效比”</title>
 <link>https://www.qbitai.com/2026/12/517194.html</link>
 <guid isPermaLink="false">69ddf4feaed9</guid>
 <pubDate>Mon, 14 Dec 2026 02:28:00 -0500</pubDate>
-<description>&lt;p&gt;专家指出医疗 AI 的真正价值不在于排行榜分数，而在于能否在实际医疗场景中实现智能与效率的平衡。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;蚂蚁百灵发布的 LingSante 医疗大模型旨在通过“医学人机对齐”解决真实世界的医疗痛点，不仅关注榜单评分，更强调根据患者所处环境提供可落地的建议。该模型利用实时音视频感知实现多模态“望闻问切”，并通过高“智效比”实现边缘端高效部署。其意义在于降低医疗 AI 的应用门槛，辅助医生更高效地处理临床信息。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>百曜科技融资启动“登月计划”攻克虚拟细胞</title>
 <link>https://www.qbitai.com/2026/12/517193.html</link>
 <guid isPermaLink="false">52a6a55f3e7f</guid>
 <pubDate>Mon, 14 Dec 2026 02:27:00 -0500</pubDate>
-<description>&lt;p&gt;生物科技公司百曜科技通过融资推动“虚拟细胞”研究，展示了 AI 在生命科学领域模拟复杂生物系统的深度应用。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;百曜科技是一家 AI 虚拟细胞平台公司，致力于构建下一代生命科学研发基础设施。他们开发了微观世界模型 CellOS，并正通过“登月计划”攻克零样本泛化、细胞功能预测及人体环境迁移等技术难关。该公司通过结合 AI 建模与智能化实验平台，试图重塑药物研发的科研范式。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>OpenAI 模型证明数学难题：π 与 e 代数独立</title>
@@ -740,76 +810,6 @@
 <guid isPermaLink="false">feefa8d8203e</guid>
 <pubDate>Tue, 01 Dec 2026 19:00:00 -0500</pubDate>
 <description>&lt;p&gt;Keyrings 是一种新型 LLM 水印技术，通过特定的采样策略在保持文本多样性的同时嵌入不可察觉的统计特征，且不干扰生成模型的原始输出分布。配套的检测器 TextOrca 提供了高精度的水印判定能力。该系统在兼容 speculative decoding（推测解码）的同时，能有效检测 AI 生成内容，且具备数学证明支撑。&lt;/p&gt;&lt;p&gt;★★★ · Mistral AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-02.html"&gt;2026-12-02 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>密码学界的重大突破：Claude内部模型通过Lean形式化验证</title>
-<link>https://www.qbitai.com/2026/12/514115.html</link>
-<guid isPermaLink="false">4fca3bdd09dd</guid>
-<pubDate>Mon, 30 Nov 2026 23:01:00 -0500</pubDate>
-<description>&lt;p&gt;这是Anthropic内部研究版Claude模型发布的研究，旨在探讨后量子密码学的潜在脆弱性及防御策略。模型通过自动执行严苛的Lean 4数学形式化证明，发现特定结构化格密码算法存在被量子攻击攻破的理论捷径。这一发现提醒业界需警惕量子计算对现有密码标准的威胁，并呼吁向非结构化格等更安全的数学底座迁移。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-01.html"&gt;2026-12-01 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>GPT-6 Astra在高级别网络安全测试中取得突破</title>
-<link>https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date</link>
-<guid isPermaLink="false">5958704ca605</guid>
-<pubDate>Mon, 30 Nov 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;这是OpenAI发布的关于GPT-6系列模型在AI英国安全研究所（AISI）“Zero Energy”网络安全基准测试中的表现报告。测试模拟了具有复杂安全防护的虚拟企业网络，模型通过自主规划、构建工具并识别未预设的攻击路径，成功实现了自动化渗透。研究结果表明 frontier AI 模型在自主网络攻防能力上取得了显著进展。&lt;/p&gt;&lt;p&gt;★★★★★ · AISI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-01.html"&gt;2026-12-01 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>深度解析Gemini 4：Google DeepMind如何攻克工程化难题</title>
-<link>https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/</link>
-<guid isPermaLink="false">8b8a419f005f</guid>
-<pubDate>Tue, 01 Dec 2026 15:18:00 -0500</pubDate>
-<description>&lt;p&gt;Google DeepMind工程师揭秘Gemini 4在处理实际工程任务上的学习逻辑。此内容有助于理解大模型如何从“对话”转向“执行复杂工程”。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-01.html"&gt;2026-12-01 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>CellGemma模型：利用AI加速癌症研究</title>
-<link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</link>
-<guid isPermaLink="false">32f300015a90</guid>
-<pubDate>Tue, 01 Dec 2026 12:01:00 -0500</pubDate>
-<description>&lt;p&gt;这是Google DeepMind推出的CellGemma开源模型，专门用于预测人类细胞对不同药物或基因干预的生物学响应。该模型基于Gemma 4架构，将基因视为独立单元并结合生物学上下文信息进行处理，从而能够高效地在普通显卡上进行大规模虚拟药物筛选。研究证明该工具能帮助研究人员发现增强免疫疗法效果的候选药物，加速癌症研究进程。&lt;/p&gt;&lt;p&gt;★★★★ · Google DeepMind · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-01.html"&gt;2026-12-01 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>澄清关于AI破解加密算法的谣言</title>
-<link>https://www.argmin.net/p/cryptopocalypse</link>
-<guid isPermaLink="false">e7c9060d79bd</guid>
-<pubDate>Tue, 01 Dec 2026 10:29:00 -0500</pubDate>
-<description>&lt;p&gt;这是一篇针对近期AI界关于量子计算破解加密技术传闻的评论文章，作者批评了部分公司利用此类“炸弹级”研究制造恐慌的行为。文章指出，所谓的理论突破多为“银河级”算法，其在现实规模的计算中并无实际威胁，且当前实用的量子计算机尚未问世。作者强调这种夸大风险的沟通方式是不负责任的，提醒读者警惕AI实验室的炒作。&lt;/p&gt;&lt;p&gt;★★★★ · arg min · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-01.html"&gt;2026-12-01 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>阶跃星辰发布旗舰模型Step 5，兼顾高智力与低成本</title>
-<link>https://www.qbitai.com/2026/12/514193.html</link>
-<guid isPermaLink="false">492bc18c8a32</guid>
-<pubDate>Tue, 01 Dec 2026 04:39:00 -0500</pubDate>
-<description>&lt;p&gt;这是阶跃星辰发布的全新旗舰模型Step 5，主打Coding与Agentic任务场景，在保持高智能水平的同时极大提升了能效比。该模型通过优化后训练阶段，显著降低了Token消耗与任务延迟，实现了更低的单任务运行成本。这展示了国产模型在真实工作流中，通过提升推理效率来满足复杂智能体任务需求的发展方向。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-01.html"&gt;2026-12-01 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>编码能力已解决，软件工程未来向何处去？</title>
-<link>https://simonwillison.net/2026/Nov/29/lennys-podcast/</link>
-<guid isPermaLink="false">bac68c4c09ff</guid>
-<pubDate>Sun, 29 Nov 2026 18:58:00 -0500</pubDate>
-<description>&lt;p&gt;软件工程师Simon Willison探讨了随着AI编码代理的普及，编程作为一项技能的本质变化。对于关注AI对就业市场及开发流程影响的读者来说，这篇对话提供了关于“经验丰富工程师”核心价值的深度思考。&lt;/p&gt;&lt;p&gt;★★★★ · Simon Willison · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-01.html"&gt;2026-12-01 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Google Antigravity：实现科学文献的数据集化与验证</title>
-<link>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</link>
-<guid isPermaLink="false">6c1f442dff00</guid>
-<pubDate>Tue, 01 Dec 2026 11:58:00 -0500</pubDate>
-<description>&lt;p&gt;这是Google Antigravity平台推出的科学文献处理插件，旨在辅助科研人员高效完成数据提取与引用验证。该工具通过并行代理系统从复杂的科学PDF、图表及补充材料中精准抓取数据，并提供可追溯的溯源验证功能以防止幻觉。此系统将原本耗时数周的手动标注工作缩短至数小时，显著提升了科研数据的处理与准确性。&lt;/p&gt;&lt;p&gt;★★★ · Google DeepMind · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-01.html"&gt;2026-12-01 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>OpenAI与AWS扩大合作伙伴关系，加速企业AI落地</title>
-<link>https://openai.com/index/openai-aws-reinvent-2026</link>
-<guid isPermaLink="false">574d73863e27</guid>
-<pubDate>Tue, 01 Dec 2026 11:30:00 -0500</pubDate>
-<description>&lt;p&gt;这是OpenAI与AWS扩展合作伙伴关系的公告，重点在于为企业提供集成在Amazon Bedrock上的网络安全模型。通过引入AWS Continuum等漏洞发现工具与OpenAI的Codex代码辅助功能，企业能够自动化进行红队测试及漏洞修复。这一举措旨在将前沿AI能力与客户现有的安全生态结合，帮助企业在保证数据安全的前提下实现AI应用落地。&lt;/p&gt;&lt;p&gt;★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-01.html"&gt;2026-12-01 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Claude与GPT prompt缓存机制对比：停顿成本分析</title>
-<link>https://www.requesty.ai/blog/claude-5-minute-prompt-cache</link>
-<guid isPermaLink="false">a20805e4e2a8</guid>
-<pubDate>Tue, 01 Dec 2026 11:27:00 -0500</pubDate>
-<description>&lt;p&gt;这是关于Claude与GPT系列模型在代码任务中“提示词缓存”（Prompt Caching）机制的成本分析报告。报告指出，由于Claude的默认缓存过期时间（TTL）仅为5分钟，远短于GPT的30分钟，导致开发者在处理代码任务时会产生频繁的缓存失效及昂贵的重复构建成本。这显示了在长链路开发任务中，合理的缓存时间设置对控制AI调用账单具有关键影响。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-01.html"&gt;2026-12-01 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
