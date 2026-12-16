@@ -6,9 +6,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-11",
-   "value": 7066.17,
-   "previous": 7046.57,
+   "date": "2026-12-15",
+   "value": 6893.46,
+   "previous": 6984.58,
    "source": "https://fred.stlouisfed.org/series/SP500"
   },
   {
@@ -17,9 +17,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-14",
-   "value": 23308.75,
-   "previous": 23587.96,
+   "date": "2026-12-15",
+   "value": 23106.43,
+   "previous": 23308.75,
    "source": "https://fred.stlouisfed.org/series/NASDAQCOM"
   },
   {
@@ -28,9 +28,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-14",
-   "value": 45515.04,
-   "previous": 45702.56,
+   "date": "2026-12-15",
+   "value": 44470.97,
+   "previous": 44237.8,
    "source": "https://fred.stlouisfed.org/series/CBBTCUSD"
   },
   {
@@ -50,9 +50,9 @@
    "unit": "$",
    "decimals": 2,
    "change": "abs",
-   "date": "2026-12-07",
-   "value": 3.464,
-   "previous": 3.505,
+   "date": "2026-12-14",
+   "value": 3.393,
+   "previous": 3.464,
    "source": "https://fred.stlouisfed.org/series/GASREGW"
   },
   {
@@ -61,9 +61,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-15",
-   "value": 3724.2,
-   "previous": 3689.6,
+   "date": "2026-12-16",
+   "value": 3697.6,
+   "previous": 3738.1,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
   },
@@ -73,8 +73,8 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-15",
-   "value": 3627.56,
+   "date": "2026-12-16",
+   "value": 3630.16,
    "previous": 3632.58,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
@@ -85,22 +85,36 @@
    "unit": "",
    "decimals": 0,
    "change": "abs",
-   "date": "2026-12-15",
-   "value": 986,
-   "previous": 455,
-   "detail": "cs.AI 206 · cs.CL 134 · cs.CV 357 · cs.LG 289",
+   "date": "2026-12-16",
+   "value": 498,
+   "previous": 986,
+   "detail": "cs.AI 128 · cs.CL 54 · cs.CV 197 · cs.LG 119",
    "source": "https://arxiv.org/list/cs.AI/new"
   }
  ],
  "news": [
   {
+   "section": "AI",
+   "number": "8GB",
+   "label": "驱动机器人臂的显存大小",
+   "title": "Ash 系统实现机器人臂的仿真与部署",
+   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+  },
+  {
    "section": "科学",
-   "number": "50%",
-   "label": "青少年芬太尼相关死亡率的下降幅度",
-   "title": "美国青少年药物过量致死率显著下降",
-   "link": "https://www.sciencenews.org/article/adolescents-fentanyl-overdose-deaths"
+   "number": "99.9999%",
+   "label": "Roman望远镜成功遮蔽的星光比例",
+   "title": "Roman Space Telescope 实现星光遮蔽技术突破",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm"
+  },
+  {
+   "section": "美股",
+   "number": "80%",
+   "label": "Oracle云业务营收的增长幅度",
+   "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-14.html#news-4"
   }
  ],
- "newsKey": "ai-250fe17bbcbb,ai-52a6a55f3e7f,ai-69ddf4feaed9,ai-7887a50cfe26,ai-cf9e7f8b7e08,ai-ecfc2e1d2206,ai-ed86357ab265,market-2026-12-13-1,market-2026-12-13-2,market-2026-12-13-3,market-2026-12-13-4,market-2026-12-13-5,science-16e96128aae9,science-31462bf01d5e,science-4cd2acf01a12,science-746d1804a60a,science-989aa9c0e7c7,science-9fc369725c30,science-a0f064d8b6cc,science-cde66229fb56",
- "updated": "2026-12-15T10:56:38+00:00"
+ "newsKey": "ai-0eed3d618a97,ai-12a1b36de72c,ai-175c6ba53705,ai-27223cb455dd,ai-4a688ecfa686,ai-6276ecf02783,ai-763f7b94f118,ai-a7c55c698282,ai-ae32fbd774cb,ai-ba2aeecae33d,market-2026-12-14-1,market-2026-12-14-2,market-2026-12-14-3,market-2026-12-14-4,market-2026-12-14-5,science-325698e9bc7a,science-563b36035702,science-5ce6b624df29,science-9fc369725c30,science-a69c8aa560c2,science-a9e6ace85ad8,science-d5e370baf8ec,science-d5e68f8360a5",
+ "updated": "2026-12-16T06:43:46+00:00"
 }
