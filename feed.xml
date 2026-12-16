@@ -5,62 +5,90 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 16 Dec 2026 04:19:00 -0500</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 16:22:00 -0500</lastBuildDate>
+<item>
+<title>OpenAI 自研 AI 推理芯片性能超越英伟达</title>
+<link>https://www.qbitai.com/2026/12/517511.html</link>
+<guid isPermaLink="false">5f77e90727d0</guid>
+<pubDate>Tue, 15 Dec 2026 20:18:00 -0500</pubDate>
+<description>&lt;p&gt;OpenAI 凭借 GPT 大模型协助研发的自研推理芯片，在每瓦功耗下的算力吞吐量上取得了显著优势，引起广泛关注。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-16.html"&gt;2026-12-16 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Google DeepMind 升级 Gemini Live 与 Duplex 交互体验</title>
+<link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</link>
+<guid isPermaLink="false">057414f2b5dc</guid>
+<pubDate>Wed, 16 Dec 2026 15:03:00 -0500</pubDate>
+<description>&lt;p&gt;Gemini Live 1 和 Gemini Live Duplex 1 通过优化，进一步提升了 AI 处理自然语音对话的连贯性与边界能力。&lt;/p&gt;&lt;p&gt;★★★★ · Google DeepMind · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-16.html"&gt;2026-12-16 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Google 与 FTC 和解：赔偿 10 亿美元并允许学校禁用 AI 模式</title>
+<link>https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/</link>
+<guid isPermaLink="false">15a807b9264a</guid>
+<pubDate>Wed, 16 Dec 2026 10:54:00 -0500</pubDate>
+<description>&lt;p&gt;因相关合规问题，Google 与美国联邦贸易委员会达成和解，明确了在教育领域应赋予学校关闭 AI 功能的权利。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-16.html"&gt;2026-12-16 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>OpenAI Skydive 发布即被开源社区逆向</title>
+<link>https://www.qbitai.com/2026/12/517519.html</link>
+<guid isPermaLink="false">0d594a80eba8</guid>
+<pubDate>Tue, 15 Dec 2026 20:45:00 -0500</pubDate>
+<description>&lt;p&gt;OpenAI 的 Skydive 工具在 GitHub 上迅速引发关注并被逆向工程，展现了社区对底层技术透明度的极高热情。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-16.html"&gt;2026-12-16 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Anthropic 联手 Arm 建立 AI 模型硬件标准</title>
+<link>https://www.anthropic.com/news/model-hardware-standard-arm</link>
+<guid isPermaLink="false">03613f4deef3</guid>
+<pubDate>Tue, 15 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;Anthropic 携手 Arm 共同推动“模型硬件标准”，旨在让 AI Agent（智能体）能够更广泛地操控各种实体硬件设备。&lt;/p&gt;&lt;p&gt;★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-16.html"&gt;2026-12-16 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Google DeepMind 发布 Gemini Decision 2 模型</title>
 <link>https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/</link>
 <guid isPermaLink="false">547eb3e54a83</guid>
 <pubDate>Tue, 15 Dec 2026 04:55:00 -0500</pubDate>
-<description>&lt;p&gt;Google 推出专注于决策任务的尖端模型 Gemini Decision 2，旨在处理更复杂、更具逻辑性的决策推理场景。&lt;/p&gt;&lt;p&gt;★★★★ · Google DeepMind · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-16.html"&gt;2026-12-16 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Gemini Decision 2 是一款专为决策任务设计的模型，它不再像传统生成式 AI 那样逐字输出内容，而是直接输出对输入（如文本、音视频、PDF）中各类选项的概率得分。它通过大幅降低 API 延迟和支持长达 256K 的上下文，实现了在毫秒级时间内高效处理分类、评分及多步骤逻辑推理任务。该模型主要面向需要大规模、高频次自动化判断的业务场景，因无需输出 Token 而具备成本优势。&lt;/p&gt;&lt;p&gt;★★★★ · Google DeepMind · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-16.html"&gt;2026-12-16 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>OpenPhysics-Bench：衡量 AI 在物理学前沿的自主科研能力</title>
 <link>https://huggingface.co/papers/2612.18501</link>
 <guid isPermaLink="false">f33ffe932448</guid>
 <pubDate>Mon, 14 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;这是一个用于评估 AI 智能体在物理学开放性难题中自主科研表现的基准测试，包含 50 个复杂研究任务，旨在衡量 AI 对科学发现的贡献。&lt;/p&gt;&lt;p&gt;★★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-16.html"&gt;2026-12-16 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenPhysics-Bench 是一个专门衡量 AI 智能体在物理学前沿领域进行自主科研能力的基准测试。它涵盖 50 个科研任务，其中多数为未解决的难题，利用程序化验证器来评估 AI 的推理和计算成果。实验结果表明，目前的 AI 智能体在严谨证明和计算方面表现出色，已成功识别出数十项新的科学结论。&lt;/p&gt;&lt;p&gt;★★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-16.html"&gt;2026-12-16 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Anthropic 提出前沿 AI 企业第三方评估机制</title>
 <link>https://www.anthropic.com/news/policy-principles-embedded-evaluators</link>
 <guid isPermaLink="false">497001d711c5</guid>
 <pubDate>Mon, 14 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;Anthropic 发布了关于将第三方评估机构嵌入前沿 AI 企业内部的七项政策原则，旨在通过透明度与政府监督来确保模型安全。&lt;/p&gt;&lt;p&gt;★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-16.html"&gt;2026-12-16 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一项关于为前沿 AI 公司建立外部独立评估机制（IVOs）的政策建议。该建议主张由外部专家以“嵌入式”方式进驻开发公司，对模型进行持续的安全性监测与评估，旨在应对失控、生物武器及网络安全等灾难性风险。该政策强调了政府在评估证据确凿时进行干预的权力，同时指出在保护商业机密与提升评估透明度之间仍需平衡。&lt;/p&gt;&lt;p&gt;★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-16.html"&gt;2026-12-16 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI 对传统高效问题解决研究的影响与挑战</title>
+<link>https://www.fast.ai/posts/2026-12-09-problem-finding/</link>
+<guid isPermaLink="false">d46bf1f101ad</guid>
+<pubDate>Wed, 16 Dec 2026 11:23:00 -0500</pubDate>
+<description>&lt;p&gt;文章指出 AI 的普及可能削弱了过去数十年在高效问题解决领域积累的研究成果。这值得关注，因为它引发了关于在 AI 辅助决策时代，人类应如何保持批判性思维与解决问题能力的讨论。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-16.html"&gt;2026-12-16 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>GPT-6.3 在文档重构上的能力突破</title>
 <link>https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/</link>
 <guid isPermaLink="false">532c9cd43711</guid>
 <pubDate>Wed, 16 Dec 2026 00:10:00 -0500</pubDate>
-<description>&lt;p&gt;GPT-6.3 展示了在极短时间内对碎片化文档进行还原与重组的惊人能力，这不仅是简单的模式识别，更代表了 AI 在处理复杂非结构化数据上的逻辑进化。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-16.html"&gt;2026-12-16 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;该报道回顾了计算机视觉领域在拼图还原及文档重构上的技术演进。核心案例为 GPT-6.3 Astra 展现了极强的图像识别与推理能力，仅用 20 分钟即完成了对多份碎纸文档的高精度重构。这一成果反映了当前多模态大模型在处理复杂视觉任务时的水平已显著超越了早期的算法方案。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-16.html"&gt;2026-12-16 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>360°-JEPA：通过潜在空间预测实现全景视觉理解</title>
-<link>https://huggingface.co/papers/2612.22573</link>
-<guid isPermaLink="false">8fe77cc20e5d</guid>
-<pubDate>Tue, 15 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;提出一种高效的潜在预测学习目标，使预训练视觉模型能够处理 360° 全景图，在不增加推理成本的前提下提升了几何与语义理解能力。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-16.html"&gt;2026-12-16 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>仿真训练系统开源，效果逼近遥控操作</title>
+<link>https://www.qbitai.com/2026/12/517350.html</link>
+<guid isPermaLink="false">43b4ec8eb046</guid>
+<pubDate>Tue, 15 Dec 2026 03:49:00 -0500</pubDate>
+<description>&lt;p&gt;INSPATIO-R2S2R 是一套全链路开源的 Real2Sim2Real 系统，旨在解决机器人训练中从虚拟环境到真实物理环境的迁移难题。它通过自动化的场景构建、高保真物理校验及域随机化技术，实现了仅依靠纯仿真数据即可让双臂机器人完成复杂抓取任务，无需昂贵的真机遥操。这为具身智能领域提供了一种利用算力换取数据、大幅降低研发成本的工程范式。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>关于 AI 使用成本与依赖性的思考</title>
-<link>https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/</link>
-<guid isPermaLink="false">2a27334f1cea</guid>
-<pubDate>Tue, 15 Dec 2026 16:57:00 -0500</pubDate>
-<description>&lt;p&gt;探讨了 AI 工具从早期的廉价辅助发展到如今成为生产力必需品后，企业与个人在成本控制和依赖度上面临的困境。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-16.html"&gt;2026-12-16 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Harbor：打造 AI 智能体评估的标准</title>
-<link>https://latent.space/p/harbor/</link>
-<guid isPermaLink="false">54640eda3720</guid>
-<pubDate>Tue, 15 Dec 2026 16:51:00 -0500</pubDate>
-<description>&lt;p&gt;介绍了 Harbor 如何从 Terminal-Bench 演进为 AI 智能体（Agent）性能评估的行业基准，这对衡量 AI 自动化任务完成度至关重要。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-16.html"&gt;2026-12-16 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Google Research 2026：探索前沿科学与算法</title>
-<link>https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/</link>
-<guid isPermaLink="false">5bdd54ba6886</guid>
-<pubDate>Tue, 15 Dec 2026 15:59:00 -0500</pubDate>
-<description>&lt;p&gt;Google Research 总结了其在算法与理论领域的最新研究方向，旨在通过大胆的科学假设加速 AI 领域的技术突破。&lt;/p&gt;&lt;p&gt;★★★ · Google Research · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-16.html"&gt;2026-12-16 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>OpenAI推出Skydive技术，实时计算机操作速度提升10至26倍</title>
+<link>https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/</link>
+<guid isPermaLink="false">27223cb455dd</guid>
+<pubDate>Tue, 15 Dec 2026 02:03:00 -0500</pubDate>
+<description>&lt;p&gt;OpenAI 推出的 Skydive 是 ChatGPT 的一种全新交互模式，允许 AI 通过实时视频流观察屏幕并直接响应用户操作。相比以往反复截图的慢速 Agent，它实现了端到端的感知，将任务响应速度提升了 10 到 26 倍，使得 AI 能以接近人类的反应速度操控电脑。目前该功能已在 macOS 上启用，主要用于办公自动化和提升无障碍访问能力。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI普及加速，企业间能力鸿沟进一步扩大</title>
@@ -112,25 +140,11 @@
 <description>&lt;p&gt;Google的Gemini 4模型正助力科研领域实现自动化突破，特别是在量子物理、蛋白质结构预测及酶设计方面。研究人员利用AI代理工作流辅助数学证明验证、处理大规模模拟数据，显著缩短了研发周期。尽管提升了效率，但该方法依然强调须结合实验数据的严谨校验，以确保AI辅助下的科学发现具备可信度。&lt;/p&gt;&lt;p&gt;★★★ · Google DeepMind · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>Ash 系统实现机器人臂的仿真与部署</title>
-<link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
-<guid isPermaLink="false">ba2aeecae33d</guid>
-<pubDate>Tue, 15 Dec 2026 10:47:00 -0500</pubDate>
-<description>&lt;p&gt;Ash-Droid是一款高效的物理AI模型，成功在低内存的边缘设备Jetson Orin Nano上驱动机器人完成复杂抓取任务。该模型通过在MuJoCo物理引擎中学习，利用摄影级重渲染技术生成真实场景数据，摆脱了对云端连接和昂贵算力的依赖。这种技术方案降低了将能力赋予各类自主硬件的门槛，是边缘具身智能的重要进步。&lt;/p&gt;&lt;p&gt;★★★ · Hugging Face · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
 <title>群核利用机器狗与3D高斯技术优化机器人训练数据流水线</title>
 <link>https://www.qbitai.com/2026/12/517395.html</link>
 <guid isPermaLink="false">4a688ecfa686</guid>
 <pubDate>Tue, 15 Dec 2026 06:05:00 -0500</pubDate>
 <description>&lt;p&gt;群核科技发布的SpatialVerse方案通过3D高斯泼溅等技术将真实环境数字化，解决物理AI训练中极度缺乏高质量数据的问题。该流程实现了自动化场景生成、物理属性配置与Sim-to-Real训练闭环，旨在为机器人提供大规模、可交互的“数字教材”。此方案展示了空间智能如何作为大模型与物理世界之间的桥梁，通过产业级应用沉淀数据以驱动技术飞轮。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>阿里发布HappyOyster 1.5世界模型</title>
-<link>https://www.qbitai.com/2026/12/517377.html</link>
-<guid isPermaLink="false">50f353ef4be5</guid>
-<pubDate>Tue, 15 Dec 2026 04:41:00 -0500</pubDate>
-<description>&lt;p&gt;阿里发布的HappyOyster 1.5是一款具备实时交互能力的世界模型，支持用户通过文本指令实时改变视频内容及场景。模型通过引入“3D增强型时空记忆”，在维持长时段视频画质稳定性的同时，显著提升了空间结构的一致性与低延迟响应能力。这一技术突破为实时沉浸式交互及视频生成应用提供了更强大的底层模型支撑。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>开源模型进展概览：DeepSeek 新版本及多模态模型动态</title>

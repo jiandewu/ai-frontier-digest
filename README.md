@@ -8,16 +8,16 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
+| ★★★★★ | [OpenAI 自研 AI 推理芯片性能超越英伟达](https://www.qbitai.com/2026/12/517511.html) | OpenAI 凭借 GPT 大模型协助研发的自研推理芯片，在每瓦功耗下的算力吞吐量上取得了显著优势，引起广泛关注。 | 量子位 |
+| ★★★★ | [Google DeepMind 升级 Gemini Live 与 Duplex 交互体验](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) | Gemini Live 1 和 Gemini Live Duplex 1 通过优化，进一步提升了 AI 处理自然语音对话的连贯性与边界能力。 | Google DeepMind |
+| ★★★★ | [Google 与 FTC 和解：赔偿 10 亿美元并允许学校禁用 AI 模式](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/) | 因相关合规问题，Google 与美国联邦贸易委员会达成和解，明确了在教育领域应赋予学校关闭 AI 功能的权利。 | Hacker News |
+| ★★★★ | [Anthropic 联手 Arm 建立 AI 模型硬件标准](https://www.anthropic.com/news/model-hardware-standard-arm) | Anthropic 携手 Arm 共同推动“模型硬件标准”，旨在让 AI Agent（智能体）能够更广泛地操控各种实体硬件设备。 | Anthropic |
 | ★★★★ | [Google DeepMind 发布 Gemini Decision 2 模型](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/) | Google 推出专注于决策任务的尖端模型 Gemini Decision 2，旨在处理更复杂、更具逻辑性的决策推理场景。 | Google DeepMind |
+| ★★★★ | [仿真训练系统开源，效果逼近遥控操作](https://www.qbitai.com/2026/12/517350.html) | 一套开源的仿真训练系统实现了高水平的机器人训练效果，无需繁琐的远程人工操作。 | 量子位 |
+| ★★★★ | [OpenAI推出Skydive技术，实时计算机操作速度提升10至26倍](https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/) | 介绍了一项能让AI模型与人类在同一台Mac上并行高效工作的技术，极大地提升了实时计算机操作体验。 | Latent Space |
 | ★★★★ | [AI普及加速，企业间能力鸿沟进一步扩大](https://openai.com/index/enterprise-ai-in-2027) | 报告指出2026年企业AI使用量翻倍，并提醒企业应为2027年的“智能体企业”转型做好准备。 | OpenAI |
 | ★★★★ | [OpenPhysics-Bench：衡量 AI 在物理学前沿的自主科研能力](https://huggingface.co/papers/2612.18501) | 这是一个用于评估 AI 智能体在物理学开放性难题中自主科研表现的基准测试，包含 50 个复杂研究任务，旨在衡量 AI 对科学发现的贡献。 | HF Daily Papers |
 | ★★★★ | [Anthropic 提出前沿 AI 企业第三方评估机制](https://www.anthropic.com/news/policy-principles-embedded-evaluators) | Anthropic 发布了关于将第三方评估机构嵌入前沿 AI 企业内部的七项政策原则，旨在通过透明度与政府监督来确保模型安全。 | Anthropic |
-| ★★★★ | [Anthropic 经济指标报告：AI 对劳动力市场的影响](https://www.anthropic.com/research/economic-index-december-2026-report) | 研究显示在 AI 普及率较高的行业，生产力增长更快；目前 AI 尚未显著改变失业率或薪资水平，但正在重塑职场任务与职业规划。 | Anthropic |
-| ★★★★ | [OpenAI公布确保超智能研究受人类管控的计划](https://openai.com/index/preserving-human-understanding) | OpenAI阐述了其如何保持AI研发处于人类监管之下，并明确表示不会进行递归自我改进研究。 | OpenAI |
-| ★★★ | [GPT-6.3 在文档重构上的能力突破](https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/) | GPT-6.3 展示了在极短时间内对碎片化文档进行还原与重组的惊人能力，这不仅是简单的模式识别，更代表了 AI 在处理复杂非结构化数据上的逻辑进化。 | Latent Space |
-| ★★★ | [360°-JEPA：通过潜在空间预测实现全景视觉理解](https://huggingface.co/papers/2612.22573) | 提出一种高效的潜在预测学习目标，使预训练视觉模型能够处理 360° 全景图，在不增加推理成本的前提下提升了几何与语义理解能力。 | HF Daily Papers |
-| ★★★ | [关于 AI 使用成本与依赖性的思考](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/) | 探讨了 AI 工具从早期的廉价辅助发展到如今成为生产力必需品后，企业与个人在成本控制和依赖度上面临的困境。 | Hacker News |
-| ★★★ | [Harbor：打造 AI 智能体评估的标准](https://latent.space/p/harbor/) | 介绍了 Harbor 如何从 Terminal-Bench 演进为 AI 智能体（Agent）性能评估的行业基准，这对衡量 AI 自动化任务完成度至关重要。 | Latent Space |
 
 <!-- latest:end -->
 
@@ -25,7 +25,7 @@
 
 <!-- archive:start -->
 
-- [2026-12-16](digest/2026/2026-12-16.md)：8 条精选
+- [2026-12-16](digest/2026/2026-12-16.md)：10 条精选
 - [2026-12-15](digest/2026/2026-12-15.md)：10 条精选
 - [2026-12-14](digest/2026/2026-12-14.md)：7 条精选
 - [2026-12-13](digest/2026/2026-12-13.md)：6 条精选
