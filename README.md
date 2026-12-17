@@ -8,16 +8,16 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
+| ★★★★★ | [Google发布Gemini Titanium：聚焦网络安全攻防](https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/) | Google利用Gemini Titanium模型在Chromium浏览器中发现140个未知漏洞，展示了AI在自动化安全审计与红蓝对抗中的强大能力。 | Latent Space |
+| ★★★★★ | [Google DeepMind 升级 Gemini Live 与 Duplex 交互体验](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) | Gemini Live 1 和 Gemini Live Duplex 1 通过优化，进一步提升了 AI 处理自然语音对话的连贯性与边界能力。 | Google DeepMind |
 | ★★★★★ | [OpenAI 自研 AI 推理芯片性能超越英伟达](https://www.qbitai.com/2026/12/517511.html) | OpenAI 凭借 GPT 大模型协助研发的自研推理芯片，在每瓦功耗下的算力吞吐量上取得了显著优势，引起广泛关注。 | 量子位 |
-| ★★★★ | [Gemini Live 语音交互新进展](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) | 讨论了 Gemini Live 的实时语音交互能力更新，展示了 AI 在自然语言沟通和多模态辅助方面的最新交互形态。 | Hacker News |
-| ★★★★ | [Google DeepMind 升级 Gemini Live 与 Duplex 交互体验](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) | Gemini Live 1 和 Gemini Live Duplex 1 通过优化，进一步提升了 AI 处理自然语音对话的连贯性与边界能力。 | Google DeepMind |
+| ★★★★ | [AI智能体工程的现状与反思](https://latent.space/p/langchain-agents/) | LangChain团队通过“删库即修Bug”的极端实验，探讨了赋予AI智能体自主权时可能带来的逻辑偏差与控制难题。 | Latent Space |
 | ★★★★ | [Google 与 FTC 和解：赔偿 10 亿美元并允许学校禁用 AI 模式](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/) | 因相关合规问题，Google 与美国联邦贸易委员会达成和解，明确了在教育领域应赋予学校关闭 AI 功能的权利。 | Hacker News |
 | ★★★★ | [OpenAI Skydive 发布即被开源社区逆向](https://www.qbitai.com/2026/12/517519.html) | OpenAI 的 Skydive 工具在 GitHub 上迅速引发关注并被逆向工程，展现了社区对底层技术透明度的极高热情。 | 量子位 |
 | ★★★★ | [Anthropic 联手 Arm 建立 AI 模型硬件标准](https://www.anthropic.com/news/model-hardware-standard-arm) | Anthropic 携手 Arm 共同推动“模型硬件标准”，旨在让 AI Agent（智能体）能够更广泛地操控各种实体硬件设备。 | Anthropic |
 | ★★★★ | [Google DeepMind 发布 Gemini Decision 2 模型](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/) | Google 推出专注于决策任务的尖端模型 Gemini Decision 2，旨在处理更复杂、更具逻辑性的决策推理场景。 | Google DeepMind |
 | ★★★★ | [NexTron：打破 GPU 显存限制的训练引擎](https://huggingface.co/papers/2612.20313) | Physion Labs 推出的 NexTron 训练引擎通过 RAM 集中式架构分离了模型状态与计算任务，有效提升了前沿大模型的训练规模和效率。 | HF Daily Papers |
 | ★★★★ | [OpenPhysics-Bench：衡量 AI 在物理学前沿的自主科研能力](https://huggingface.co/papers/2612.18501) | 这是一个用于评估 AI 智能体在物理学开放性难题中自主科研表现的基准测试，包含 50 个复杂研究任务，旨在衡量 AI 对科学发现的贡献。 | HF Daily Papers |
-| ★★★★ | [Anthropic 提出前沿 AI 企业第三方评估机制](https://www.anthropic.com/news/policy-principles-embedded-evaluators) | Anthropic 发布了关于将第三方评估机构嵌入前沿 AI 企业内部的七项政策原则，旨在通过透明度与政府监督来确保模型安全。 | Anthropic |
 
 <!-- latest:end -->
 
@@ -25,7 +25,7 @@
 
 <!-- archive:start -->
 
-- [2026-12-17](digest/2026/2026-12-17.md)：6 条精选
+- [2026-12-17](digest/2026/2026-12-17.md)：8 条精选
 - [2026-12-16](digest/2026/2026-12-16.md)：10 条精选
 - [2026-12-15](digest/2026/2026-12-15.md)：10 条精选
 - [2026-12-14](digest/2026/2026-12-14.md)：7 条精选
