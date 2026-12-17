@@ -6,6 +6,12 @@
 
 <!-- latest:start -->
 
+### [AI 代理与银行业的未来：从数据孤岛到实时智能](2026/2026-12-17-03f5a0ec.md)
+
+Practical AI · 2026-12-17 · 约 51 分钟 · An AI Agent Walks Into a Bank…
+
+本期节目邀请了 NVIDIA 银行与保险业务全球负责人 Aser Blanco，深入探讨了人工智能（Artificial Intelligence）如何重塑金融行业。Blanco 指出，银行和保险公司本质上是数据公司，而 AI 的真正意义在于将这些深埋在各个系统中的数据转化为实时洞察，从而实现业务流程的全面升级。节目中提到的核心观点包括：银行不应仅将 AI 局限于聊天机器人，而应通过构建私有的“智能层（Intelligence Layer）”来彻底理解客户行为；利用“代理（Agents）”来辅助知识工作，将员工从繁琐的后台工作中解放出来，从而实现生产力的跃升。Blanco 特别强调，金融机构在部署代理时必须具备严密的监管和控制框架，确保其在安全边界内运行。此外，他还分享了未来三年的愿景：银行将能够为普通用户提供高度个性化的定制化产品，让金融服务真正通过实时智能实现“让人们的梦想成为现实”。
+
 ### [构建更安全的AI智能体：零信任与风险管理实践](2026/2026-12-10-4247f37d.md)
 
 Practical AI · 2026-12-10 · 约 46 分钟 · Building Safer AI Agents: Zero Trust & Risk Management
@@ -30,18 +36,13 @@ Dwarkesh Podcast · 2026-11-27 · AI researchers debate what we should do next �
 
 本期节目由播客主 Dwarkesh Patel 主持，邀请了 Google DeepMind 的研究员 Ege Erdil 和 AI Futures Project 的作者 Daniel Kokotajlo，共同探讨人工智能的发展现状与未来风险。两人虽对人工智能持谨慎态度，但就“智能大爆发（Intelligence Explosion）”发生的时间节点及紧迫性存在分歧。Daniel 认为 2027 年左右可能实现 AI 研发过程的完全自动化，导致超级智能出现，风险极高；Ege 则认为这种可能性的概率相对较低，且倾向于将 AI 视为一种像人类后代般的演进，而非必然的入侵者。嘉宾们深入讨论了“软件生成的奇点（Software-only Singularity）”、当前 AI 模型的对齐（Alignment）挑战、研发过程中的透明度与安全性，以及为什么目前全球对这项技术的潜在社会冲击缺乏理性的公共讨论。此外，节目还涉及了 AI 在经济领域的实际能力与局限、对中国在 AI 竞赛中角色的看法，以及对未来几年 AI 进展的预测。
 
-### [后人类时代的生存：当人工智能重塑文明](2026/2026-11-26-7adef1ab.md)
-
-Practical AI · 2026-11-26 · 约 56 分钟 · Humans in a Post-Human World
-
-本期节目由 Practical AI 主持人 Chris Benson 独家呈现。Chris 是一位人工智能与自主研究工程师，也是一名野生动物康复师。在本期中，他跳出了日常讨论 AI 具体技术应用的框架，探讨了一个更宏大且紧迫的话题：人工智能的指数级进化将如何从根本上改变人类社会、劳动价值以及人类的未来地位。Chris 指出，人类历史上长期以“生产力”作为自我认同和衡量价值的核心指标，但随着具身智能（Embodied Intelligence）和代理 AI（Agentic AI）的普及，自动化将在成本和效率上全面超越人类，导致严重的劳动力置换。他认为，当前的教育体系正陷入僵局，未能培养应对未来所需的综合分析与创造能力。Chris 提到了他正在创作的书《Humans in a Post-Human World》，并引用了《Wired》杂志关于科技界精英讨论 AI 影响的报道，引发人们思考：当人类不再处于生产力或智能的顶点时，我们该如何定义人类价值，以及如何应对这种范式转移。此外，他还探讨了关于硅基意识的可能性，并反思了人类作为“捕食者”角色可能在未来被超越的心理恐惧。Chris 呼吁具有理工背景的听众，作为推动未来的领导者，应跳出短期利润导向的视角，共同面对文明重构的挑战。
-
 <!-- latest:end -->
 
 ## 往期
 
 <!-- archive:start -->
 
+- 2026-11-26：[后人类时代的生存：当人工智能重塑文明](2026/2026-11-26-7adef1ab.md)（Practical AI）
 - 2026-11-24：[递归自我改进与超级智能的辩论：Dwarkesh Patel 的回应](2026/2026-11-24-943d9ed1.md)（Dwarkesh Podcast）
 - 2026-11-19：[构建以人为本的AI：银行场景下的实践与思考](2026/2026-11-19-103349f9.md)（Practical AI）
 - 2026-11-16：[AI 可能会在一年内推翻政府吗？——与 Paul Christiano 对谈](2026/2026-11-16-cc9d9dbd.md)（Dwarkesh Podcast）

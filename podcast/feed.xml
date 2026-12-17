@@ -5,7 +5,14 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/podcast/</link>
 <description>英文播客的中文导读：嘉宾是谁、聊了什么、值不值得听。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 11 Dec 2026 01:11:00 -0500</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 13:04:00 -0500</lastBuildDate>
+<item>
+<title>AI 代理与银行业的未来：从数据孤岛到实时智能</title>
+<link>https://jiande.is-a.si/ai-frontier-digest/podcast/2026/2026-12-17-03f5a0ec.html</link>
+<guid isPermaLink="false">podcast-03f5a0ecba34</guid>
+<pubDate>Thu, 17 Dec 2026 13:04:00 -0500</pubDate>
+<description>&lt;p&gt;本期节目邀请了 NVIDIA 银行与保险业务全球负责人 Aser Blanco，深入探讨了人工智能（Artificial Intelligence）如何重塑金融行业。Blanco 指出，银行和保险公司本质上是数据公司，而 AI 的真正意义在于将这些深埋在各个系统中的数据转化为实时洞察，从而实现业务流程的全面升级。节目中提到的核心观点包括：银行不应仅将 AI 局限于聊天机器人，而应通过构建私有的“智能层（Intelligence Layer）”来彻底理解客户行为；利用“代理（Agents）”来辅助知识工作，将员工从繁琐的后台工作中解放出来，从而实现生产力的跃升。Blanco 特别强调，金融机构在部署代理时必须具备严密的监管和控制框架，确保其在安全边界内运行。此外，他还分享了未来三年的愿景：银行将能够为普通用户提供高度个性化的定制化产品，让金融服务真正通过实时智能实现“让人们的梦想成为现实”。&lt;/p&gt;&lt;p&gt;Practical AI · 2026-12-17 · 约 51 分钟 · &lt;a href="https://share.transistor.fm/s/687949d4"&gt;收听原节目&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>构建更安全的AI智能体：零信任与风险管理实践</title>
 <link>https://jiande.is-a.si/ai-frontier-digest/podcast/2026/2026-12-10-4247f37d.html</link>
