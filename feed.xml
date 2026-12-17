@@ -5,7 +5,7 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 17 Dec 2026 10:21:00 -0500</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 15:46:00 -0500</lastBuildDate>
 <item>
 <title>Google发布Gemini Titanium：聚焦网络安全攻防</title>
 <link>https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/</link>
@@ -28,6 +28,27 @@
 <description>&lt;p&gt;LangChain团队通过“删库即修Bug”的极端实验，探讨了赋予AI智能体自主权时可能带来的逻辑偏差与控制难题。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-17.html"&gt;2026-12-17 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
+<title>全开源 AI 自主科研系统</title>
+<link>https://www.qbitai.com/2026/12/517821.html</link>
+<guid isPermaLink="false">757e7b3e0a7d</guid>
+<pubDate>Thu, 17 Dec 2026 06:48:00 -0500</pubDate>
+<description>&lt;p&gt;介绍了一套能够 24 小时进行自主量子物理研究的 AI 系统，展示了 AI 在科学发现领域的潜力。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-17.html"&gt;2026-12-17 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>警惕 AI 基准测试的误导性</title>
+<link>https://hamel.dev/blog/posts/benchmarks/</link>
+<guid isPermaLink="false">1ac17e5a29e6</guid>
+<pubDate>Thu, 17 Dec 2026 03:00:00 -0500</pubDate>
+<description>&lt;p&gt;文章揭露了公共 AI 基准测试（用于评估模型能力的标准化测试）往往存在偏差，提醒读者不要过分依赖这些数据来评估模型表现。&lt;/p&gt;&lt;p&gt;★★★★ · Hamel Husain · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-17.html"&gt;2026-12-17 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Mistral AI 发布 Nano 和 Flash 模型</title>
+<link>https://mistral.ai/news/mistral-5/</link>
+<guid isPermaLink="false">329aa057841b</guid>
+<pubDate>Wed, 16 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;Mistral AI 扩展其产品线，推出了针对轻量化和高性能场景设计的 Nano 与 Flash 系列模型。&lt;/p&gt;&lt;p&gt;★★★★ · Mistral AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-17.html"&gt;2026-12-17 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>NexTron：打破 GPU 显存限制的训练引擎</title>
 <link>https://huggingface.co/papers/2612.20313</link>
 <guid isPermaLink="false">0eca7a59cd0b</guid>
@@ -35,32 +56,25 @@
 <description>&lt;p&gt;NexTron 是一种由 Physion Labs 开发的 GPU 通用型模型训练引擎，旨在通过 RAM 优先架构打破训练效率对 GPU 显存的依赖。它将模型状态存储在系统内存（RAM）中，仅利用 GPU 的高带宽内存（HBM）处理计算任务，从而显著提升了大模型在长上下文训练中的性能表现。该技术能在有限的硬件预算下，实现比传统方案（如 Megatron Core）更高的数据吞吐量和更强的模型扩展能力。&lt;/p&gt;&lt;p&gt;★★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-17.html"&gt;2026-12-17 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>PerfectTed如何利用AI实现品牌全球化扩张</title>
-<link>https://openai.com/business/customer-stories/perfectted</link>
-<guid isPermaLink="false">3bf7f4bcfffb</guid>
+<title>OpenAI 发布选举信息保障报告</title>
+<link>https://openai.com/index/global-post-election-report</link>
+<guid isPermaLink="false">7379159793ef</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 -0500</pubDate>
+<description>&lt;p&gt;报告回顾了 ChatGPT 在 2026 年选举期间如何帮助选民获取可靠信息及防范 AI 滥用。&lt;/p&gt;&lt;p&gt;★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-17.html"&gt;2026-12-17 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>国产 36B 具身智能模型发布</title>
+<link>https://www.qbitai.com/2026/12/517829.html</link>
+<guid isPermaLink="false">117e77df9afb</guid>
+<pubDate>Thu, 17 Dec 2026 06:50:00 -0500</pubDate>
+<description>&lt;p&gt;一款具有零样本泛化能力的国产 36B 参数模型发布，支持跨任务与跨本体的操作，并已开放免费 API。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-17.html"&gt;2026-12-17 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>SmolSwarm：通过自蒸馏学习协作</title>
+<link>https://huggingface.co/blog/smolswarm</link>
+<guid isPermaLink="false">824bc9422260</guid>
 <pubDate>Wed, 16 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;抹茶品牌PerfectTed通过集成ChatGPT与OpenAI API，成功实现创作辅助与工作流自动化，是AI赋能传统商业的典型案例。&lt;/p&gt;&lt;p&gt;★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-17.html"&gt;2026-12-17 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Embodied-SafeWorld：具身智能的人机安全评估基准</title>
-<link>https://huggingface.co/papers/2612.21936</link>
-<guid isPermaLink="false">09d1b085e5ec</guid>
-<pubDate>Wed, 16 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;针对具身智能（即拥有实体、能与物理世界交互的AI），研究者提出了以人为中心的安全评估框架，弥补了现有仅关注机器物理约束的不足。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-17.html"&gt;2026-12-17 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>用户对 AI 生成内容的抵触心理与反思</title>
-<link>https://news.ycombinator.com/item?id=50927814</link>
-<guid isPermaLink="false">ae943c8f3d36</guid>
-<pubDate>Wed, 16 Dec 2026 18:28:00 -0500</pubDate>
-<description>&lt;p&gt;这是一篇来自 Hacker News 的讨论贴，反映了职场中因滥用 AI 生成内容而导致沟通效率下降的现象。用户指出，同事在协作中盲目使用 Claude 生成大段文字却不理解其含义，这种做法不仅显得傲慢，还严重侵蚀了组织内部的真实交流与文化。该争议突显了在职场中过度依赖 AI 输出而非专业思考，可能带来的负面社交影响和工作流干扰。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-17.html"&gt;2026-12-17 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>利用 AI 构建全球疾病爆发防御体系</title>
-<link>https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/</link>
-<guid isPermaLink="false">fa3cb8f4cc19</guid>
-<pubDate>Wed, 16 Dec 2026 16:50:00 -0500</pubDate>
-<description>&lt;p&gt;Google 推出的 Outbreak Resilience 计划利用 Google Earth AI 将卫星遥感、气象模型与地理空间推理相结合，以增强全球对疾病爆发的预测和应对能力。它通过 Population Dynamics Foundation Model 等工具，将宏观环境数据与局部健康数据融合，使公共卫生部门能在数分钟内完成复杂的预测建模。该方案的价值在于将传统需耗时数周的流行病学分析缩减至即时操作，从而实现更精准的早期预警与资源调配。&lt;/p&gt;&lt;p&gt;★★★ · Google Research · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-17.html"&gt;2026-12-17 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;展示了通过“自蒸馏”（一种让学生模型通过教师模型学习的技术）来训练模型群体进行协作的方法。&lt;/p&gt;&lt;p&gt;★★★ · Hugging Face · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-17.html"&gt;2026-12-17 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Google DeepMind 升级 Gemini Live 与 Duplex 交互体验</title>

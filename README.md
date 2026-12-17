@@ -12,12 +12,12 @@
 | ★★★★★ | [Google DeepMind 升级 Gemini Live 与 Duplex 交互体验](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) | Gemini Live 1 和 Gemini Live Duplex 1 通过优化，进一步提升了 AI 处理自然语音对话的连贯性与边界能力。 | Google DeepMind |
 | ★★★★★ | [OpenAI 自研 AI 推理芯片性能超越英伟达](https://www.qbitai.com/2026/12/517511.html) | OpenAI 凭借 GPT 大模型协助研发的自研推理芯片，在每瓦功耗下的算力吞吐量上取得了显著优势，引起广泛关注。 | 量子位 |
 | ★★★★ | [AI智能体工程的现状与反思](https://latent.space/p/langchain-agents/) | LangChain团队通过“删库即修Bug”的极端实验，探讨了赋予AI智能体自主权时可能带来的逻辑偏差与控制难题。 | Latent Space |
+| ★★★★ | [全开源 AI 自主科研系统](https://www.qbitai.com/2026/12/517821.html) | 介绍了一套能够 24 小时进行自主量子物理研究的 AI 系统，展示了 AI 在科学发现领域的潜力。 | 量子位 |
+| ★★★★ | [警惕 AI 基准测试的误导性](https://hamel.dev/blog/posts/benchmarks/) | 文章揭露了公共 AI 基准测试（用于评估模型能力的标准化测试）往往存在偏差，提醒读者不要过分依赖这些数据来评估模型表现。 | Hamel Husain |
+| ★★★★ | [Mistral AI 发布 Nano 和 Flash 模型](https://mistral.ai/news/mistral-5/) | Mistral AI 扩展其产品线，推出了针对轻量化和高性能场景设计的 Nano 与 Flash 系列模型。 | Mistral AI |
 | ★★★★ | [Google 与 FTC 和解：赔偿 10 亿美元并允许学校禁用 AI 模式](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/) | 因相关合规问题，Google 与美国联邦贸易委员会达成和解，明确了在教育领域应赋予学校关闭 AI 功能的权利。 | Hacker News |
-| ★★★★ | [OpenAI Skydive 发布即被开源社区逆向](https://www.qbitai.com/2026/12/517519.html) | OpenAI 的 Skydive 工具在 GitHub 上迅速引发关注并被逆向工程，展现了社区对底层技术透明度的极高热情。 | 量子位 |
 | ★★★★ | [Anthropic 联手 Arm 建立 AI 模型硬件标准](https://www.anthropic.com/news/model-hardware-standard-arm) | Anthropic 携手 Arm 共同推动“模型硬件标准”，旨在让 AI Agent（智能体）能够更广泛地操控各种实体硬件设备。 | Anthropic |
 | ★★★★ | [Google DeepMind 发布 Gemini Decision 2 模型](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/) | Google 推出专注于决策任务的尖端模型 Gemini Decision 2，旨在处理更复杂、更具逻辑性的决策推理场景。 | Google DeepMind |
-| ★★★★ | [NexTron：打破 GPU 显存限制的训练引擎](https://huggingface.co/papers/2612.20313) | Physion Labs 推出的 NexTron 训练引擎通过 RAM 集中式架构分离了模型状态与计算任务，有效提升了前沿大模型的训练规模和效率。 | HF Daily Papers |
-| ★★★★ | [OpenPhysics-Bench：衡量 AI 在物理学前沿的自主科研能力](https://huggingface.co/papers/2612.18501) | 这是一个用于评估 AI 智能体在物理学开放性难题中自主科研表现的基准测试，包含 50 个复杂研究任务，旨在衡量 AI 对科学发现的贡献。 | HF Daily Papers |
 
 <!-- latest:end -->
 
@@ -25,7 +25,7 @@
 
 <!-- archive:start -->
 
-- [2026-12-17](digest/2026/2026-12-17.md)：8 条精选
+- [2026-12-17](digest/2026/2026-12-17.md)：10 条精选
 - [2026-12-16](digest/2026/2026-12-16.md)：10 条精选
 - [2026-12-15](digest/2026/2026-12-15.md)：10 条精选
 - [2026-12-14](digest/2026/2026-12-14.md)：7 条精选
