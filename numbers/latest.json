@@ -62,7 +62,7 @@
    "decimals": 0,
    "change": "pct",
    "date": "2026-12-17",
-   "value": 3702.4,
+   "value": 3734.7,
    "previous": 3638.8,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-17",
-   "value": 3616.04,
-   "previous": 3622.14,
+   "date": "2026-12-16",
+   "value": 3622.14,
+   "previous": 3627.56,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -94,20 +94,27 @@
  ],
  "news": [
   {
+   "section": "AI",
+   "number": "140个",
+   "label": "Gemini Titanium发现的未知漏洞数量",
+   "title": "Google发布Gemini Titanium：聚焦网络安全攻防",
+   "link": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/"
+  },
+  {
    "section": "科学",
-   "number": "14.6万年前",
-   "label": "发现精密石器的年代",
-   "title": "14.6万年前石器发现揭示远古人类高超智力",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm"
+   "number": "18个",
+   "label": "罗曼空间望远镜调试的探测器数量",
+   "title": "罗曼空间望远镜首批图像即将发布",
+   "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/"
   },
   {
    "section": "美股",
    "number": "85亿美元",
-   "label": "苹果与美光签署的存储芯片供货协议金额",
+   "label": "苹果与美光科技签署的存储芯片协议金额",
    "title": "苹果与美光科技签署85亿美元高端存储芯片合作协议",
    "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-16.html#news-1"
   }
  ],
- "newsKey": "ai-0eca7a59cd0b,ai-3f4189803277,ai-46a107ca0988,ai-ae943c8f3d36,ai-eb17e396c005,ai-fa3cb8f4cc19,market-2026-12-16-1,market-2026-12-16-2,market-2026-12-16-3,market-2026-12-16-4,market-2026-12-16-5,science-286c710c99cc,science-416c45f61a52,science-5176e4676c99,science-97f20650d94a,science-c06be567955a,science-da331151e662,science-f0fa4a629a0d,science-f70a72f93d76",
- "updated": "2026-12-17T07:31:28+00:00"
+ "newsKey": "ai-09d1b085e5ec,ai-0eca7a59cd0b,ai-3bf7f4bcfffb,ai-46a107ca0988,ai-ae943c8f3d36,ai-dc5b507735c8,ai-e5a779891157,ai-fa3cb8f4cc19,market-2026-12-16-1,market-2026-12-16-2,market-2026-12-16-3,market-2026-12-16-4,market-2026-12-16-5,science-0dedde7014af,science-152851dd811c,science-256b76e9a4fd,science-4349a8f51f50,science-afcb31c659e0,science-c7d1a1f13fee,science-e886a60ff25a,science-f010ec2fa76f",
+ "updated": "2026-12-17T18:33:45+00:00"
 }
