@@ -8,14 +8,14 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
-| ★★★★ | [2024年野火引发大气二氧化碳激增](https://phys.org/news/2026-12-wildfires-drove-atmospheric-carbon-dioxide.html) | 尽管化石燃料排放量持平，但2024年肆虐的野火导致大气中的二氧化碳浓度创下记录新高，凸显了极端气候事件对气候变化的反馈影响。 | Phys.org |
+| ★★★★ | [野火对公共供水系统造成的威胁](https://phys.org/news/2026-12-wildfires-destructive.html) | 研究人员正致力于应对野火导致的公共供水系统污染问题，帮助受灾地区识别污染物并制定修复方案，以保障居民用水安全。 | Phys.org |
+| ★★★★ | [优化脂质纳米颗粒以提升RNA药物质量](https://phys.org/news/2026-12-lipid-nanoparticles-rna-based-medicines.html) | 通过改进混合工艺控制脂质纳米颗粒（LNPs）的内部结构与RNA载量，有望提高RNA疫苗等药物的一致性与治疗效果。 | Phys.org |
+| ★★★★ | [罗曼空间望远镜首批图像即将发布](https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/) | NASA的南希·格蕾丝·罗曼空间望远镜（Roman Space Telescope）即将发布其首批科学级全景图像，旨在探测暗能量及系外行星等宇宙奥秘。 | NASA |
 | ★★★★ | [土壤样本中发现潜在抗结核新药](https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb) | 科学家从土壤样本中提取出一种新型抗生素，有望缩短结核病治疗周期并对抗耐药性，但目前需解决其毒性问题。 | Science News |
 | ★★★★ | [观测地球的闪光以搜寻地外海洋](https://www.sciencenews.org/article/alien-ocean-glint-exoplanet-habitable) | NASA的OSIRIS-APEX探测器通过观测地球表面反射的阳光，探索利用“海洋闪光”作为搜寻系外行星生命宜居性的遥感指标。 | Science News |
 | ★★★★ | [14.6万年前石器发现揭示远古人类高超智力](https://www.sciencedaily.com/releases/2026/12/261216061748.htm) | 在中国中部发现的14.6万年前的精密石器表明，远古人类在严酷冰期具备远超预期的技术创新能力。这一发现挑战了人类技术演进的传统假说，显示极端环境可能激发了史前的创造力爆发。 | ScienceDaily |
 | ★★★★ | [AI与X射线技术助力解读庞贝古城埋藏的古罗马卷轴](https://www.sciencedaily.com/releases/2026/12/261214013834.htm) | 利用X射线扫描、人工智能和卷轴墨水中发现的铅（lead）成分，科学家有望读取被维苏威火山（Mount Vesuvius）喷发碳化的赫库兰尼姆（Herculaneum）卷轴。这项技术突破使我们无需物理拆解即可获取珍贵的历史信息。 | ScienceDaily |
-| ★★★★ | [工业规模的无PFAS纺织涂层技术获验证](https://phys.org/news/2026-12-pfas-free-textile-coating-industrial.html) | 针对具有环境持久性和潜在致癌风险的全氟和多氟烷基物质（PFAS），工业界已验证了无毒替代涂层在纺织领域的规模化应用可行性。 | Phys.org |
-| ★★★★ | [北极太平洋盆地出现大面积海洋酸化](https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/) | 2026年监测数据显示，北极地区植被生长记录刷新，同时该区域海洋酸化情况加剧，成为首个出现大面积腐蚀性环境的洋盆。 | Ars Technica |
-| ★★★★ | [NASA探测到太阳系边缘的新结构](https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/) | 星际测绘与加速探测器（IMAP）在任务初期揭示了日球层（heliosphere）的新细节。日球层是太阳产生的巨大气泡，保护太阳系免受致命宇宙射线损害。 | NASA |
+| ★★★ | [Terra卫星服役近27年后谢幕](https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/) | NASA的Terra卫星在完成对地球环境长达27年的观测任务后，最后一次拍摄了密西西比河三角洲影像并圆满退役。 | NASA |
 
 <!-- latest:end -->
 
@@ -23,13 +23,13 @@
 
 <!-- archive:start -->
 
+- [2026-12-17](digest/2026/2026-12-17.md)：4 条精选
 - [2026-12-16](digest/2026/2026-12-16.md)：8 条精选
 - [2026-12-15](digest/2026/2026-12-15.md)：8 条精选
 - [2026-12-14](digest/2026/2026-12-14.md)：3 条精选
 - [2026-12-13](digest/2026/2026-12-13.md)：5 条精选
 - [2026-12-12](digest/2026/2026-12-12.md)：5 条精选
 - [2026-12-11](digest/2026/2026-12-11.md)：8 条精选
-- [2026-12-10](digest/2026/2026-12-10.md)：8 条精选
 - [2026-W50（12-07 至 12-13）](digest/2026/2026-W50.md)：8 条精选
 - [2026-W49（11-30 至 12-06）](digest/2026/2026-W49.md)：8 条精选
 - [2026-W48（11-23 至 11-29）](digest/2026/2026-W48.md)：8 条精选
