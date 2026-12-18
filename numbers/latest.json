@@ -6,9 +6,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-16",
-   "value": 6974.08,
-   "previous": 6893.46,
+   "date": "2026-12-17",
+   "value": 7196.6,
+   "previous": 6974.08,
    "source": "https://fred.stlouisfed.org/series/SP500"
   },
   {
@@ -62,7 +62,7 @@
    "decimals": 0,
    "change": "pct",
    "date": "2026-12-18",
-   "value": 3692.5,
+   "value": 3679.5,
    "previous": 3734.6,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-18",
-   "value": 3606.02,
-   "previous": 3616.04,
+   "date": "2026-12-17",
+   "value": 3616.04,
+   "previous": 3622.14,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -94,20 +94,27 @@
  ],
  "news": [
   {
+   "section": "AI",
+   "number": "1 亿美元",
+   "label": "科研项目资助总额",
+   "title": "Anthropic Claude Conjectures 项目：斥资一亿美元探索 AI 生成的科学假设",
+   "link": "https://latent.space/p/ainews-claude-conjectures/"
+  },
+  {
    "section": "科学",
-   "number": "18个",
-   "label": "罗曼空间望远镜调试探测器数量",
-   "title": "罗曼空间望远镜首批图像即将发布",
-   "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/"
+   "number": "3000人",
+   "label": "参与语音分析的研究样本量",
+   "title": "声纹里的衰老密码：AI“语音时钟”揭示大脑健康与寿命",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm"
   },
   {
    "section": "美股",
    "number": "1057点",
-   "label": "道琼斯工业平均指数单日增长值",
+   "label": "道琼斯工业平均指数单日涨幅",
    "title": "道指狂飙1057点，科技股全面反弹推动美股强劲回升",
    "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-17.html#news-1"
   }
  ],
- "newsKey": "ai-1222a7e2b195,market-2026-12-17-1,market-2026-12-17-2,market-2026-12-17-3,market-2026-12-17-4,market-2026-12-17-5,science-0dedde7014af,science-256b76e9a4fd,science-4349a8f51f50,science-6739262a413e,science-a5cb54ea2ea3,science-afcb31c659e0,science-c7d1a1f13fee,science-f010ec2fa76f",
- "updated": "2026-12-18T06:54:48+00:00"
+ "newsKey": "ai-1222a7e2b195,ai-2bce7c1a0227,ai-72262e66d48b,ai-8fff96b7d482,ai-97588228d67a,market-2026-12-17-1,market-2026-12-17-2,market-2026-12-17-3,market-2026-12-17-4,market-2026-12-17-5,science-6a9f88883f3a,science-6c0f5ffbbce0,science-7181c67e3e1a,science-a29e16f099b6,science-addd19793f55,science-ce806934bbe6,science-ec6f62fed5d4,science-f2bbc58da60f",
+ "updated": "2026-12-18T18:15:38+00:00"
 }
