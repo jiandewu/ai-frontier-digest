@@ -5,20 +5,41 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 18 Dec 2026 00:53:00 -0500</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 10:18:00 -0500</lastBuildDate>
 <item>
 <title>Anthropic Claude Conjectures 项目：斥资一亿美元探索 AI 生成的科学假设</title>
 <link>https://latent.space/p/ainews-claude-conjectures/</link>
 <guid isPermaLink="false">1222a7e2b195</guid>
 <pubDate>Thu, 17 Dec 2026 22:39:00 -0500</pubDate>
-<description>&lt;p&gt;Anthropic 启动了一项大规模科学实验计划，利用 AI 模型生成数百万条研究线索并进行验证，旨在探索 AI 在科学发现中的潜力，并透露了未发布的 Model 7 模型信息。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Claude Conjectures 是 Anthropic 发布的生物学科研假设库，旨在通过 AI 从海量基因组数据中挖掘科学发现。该项目利用 AI 智能体（Agents）从 230 万条研究线索中筛选出 270 个具有潜力的假设，并为此提供最高 1 亿美元的资助鼓励科研人员进行实验验证。此举旨在通过“众包”验证方式加速生物医学研究，但其局限在于目前的实验成功率尚不明确，且依赖人工复核的科研模式仍面临挑战。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>警惕 AI 基准测试的误导性</title>
-<link>https://hamel.dev/blog/posts/benchmarks/</link>
-<guid isPermaLink="false">1ac17e5a29e6</guid>
-<pubDate>Thu, 17 Dec 2026 03:00:00 -0500</pubDate>
-<description>&lt;p&gt;这是一篇关于当前主流AI模型基准测试（Benchmark）存在严重质量问题的综述。文章指出许多公开测试集存在评分错误、任务设置不合理或过度拟合等缺陷，导致评估结果无法真实反映模型能力。作者强调，用户在分配预算和选择模型时，应通过查阅代理运行的轨迹（Traces）进行独立验证，而非盲目迷信分数。&lt;/p&gt;&lt;p&gt;★★★★★ · Hamel Husain · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-17.html"&gt;2026-12-17 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>AASIST4：更强大的语音深度伪造检测技术</title>
+<link>https://huggingface.co/papers/2612.23279</link>
+<guid isPermaLink="false">97588228d67a</guid>
+<pubDate>Thu, 17 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;针对现有检测器在面对未知生成器或多语言音频时失效的问题，研究人员开发了 AASIST4，通过大规模训练提升了对语音 Deepfake（深度伪造）的泛化检测能力。&lt;/p&gt;&lt;p&gt;★★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Atlassian CEO：AI 不是为了让你彻底“隐身”</title>
+<link>https://latent.space/p/atlassian/</link>
+<guid isPermaLink="false">8fff96b7d482</guid>
+<pubDate>Fri, 18 Dec 2026 10:00:00 -0500</pubDate>
+<description>&lt;p&gt;Atlassian 的 CEO 区分了 AI 辅助（pairing）与 AI 代理（delegation）的区别，指出完全由 AI 执行任务的“黑暗工厂”模式在协作场景中往往行不通，AI 应是人的协作伙伴。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Qwen4 高效智能体编码适配器</title>
+<link>https://huggingface.co/blog/qwen4-harness-adapters</link>
+<guid isPermaLink="false">2bce7c1a0227</guid>
+<pubDate>Thu, 17 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;介绍了一套针对 Qwen4 模型设计的 LoRA（一种高效的微调技术）适配器，旨在让模型在不同推理难度下都能高效执行代理化编程任务。&lt;/p&gt;&lt;p&gt;★★★ · Hugging Face · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>解决人机对话中的“注意力错位”问题</title>
+<link>https://huggingface.co/papers/2612.11568</link>
+<guid isPermaLink="false">72262e66d48b</guid>
+<pubDate>Wed, 16 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;研究探讨了大型语言模型在多轮对话中如何捕捉用户关注点。通过预判用户焦点并将其提前，可以有效减少对话轮次，提高任务完成效率。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI智能体工程的现状与反思</title>
@@ -40,6 +61,13 @@
 <guid isPermaLink="false">dc5b507735c8</guid>
 <pubDate>Thu, 17 Dec 2026 03:45:00 -0500</pubDate>
 <description>&lt;p&gt;Google推出了名为Gemini Titanium的网络安全专项模型，该模型通过与Wiz合作训练，专门用于漏洞挖掘、渗透测试及安全补丁生成。它展示了在Chromium漏洞分析和自动化安全运营中的卓越性能，目前仅向受信任的机构开放。该发布反映了AI在网络安全领域从被动防御向主动攻防转换的重要趋势。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-17.html"&gt;2026-12-17 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>警惕 AI 基准测试的误导性</title>
+<link>https://hamel.dev/blog/posts/benchmarks/</link>
+<guid isPermaLink="false">1ac17e5a29e6</guid>
+<pubDate>Thu, 17 Dec 2026 03:00:00 -0500</pubDate>
+<description>&lt;p&gt;这是一篇关于当前主流AI模型基准测试（Benchmark）存在严重质量问题的综述。文章指出许多公开测试集存在评分错误、任务设置不合理或过度拟合等缺陷，导致评估结果无法真实反映模型能力。作者强调，用户在分配预算和选择模型时，应通过查阅代理运行的轨迹（Traces）进行独立验证，而非盲目迷信分数。&lt;/p&gt;&lt;p&gt;★★★★ · Hamel Husain · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-17.html"&gt;2026-12-17 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Mistral AI 发布 Nano 和 Flash 模型</title>
