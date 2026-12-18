@@ -8,16 +8,16 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
+| ★★★★★ | [GPT-Live-1.2 支持全双工视频交互](https://openai.com/index/introducing-gpt-live-1-2) | OpenAI 发布新功能，使模型能够实时“看到”并回应视频信息，实现了更接近真人的多模态交互体验。 | OpenAI |
+| ★★★★ | [利用 Gemini 发现数学证明](https://research.google/blog/mathematical-proof-discovery-with-gemini/) | Google Research 展示了 AI 在数学定理证明领域的辅助能力，展示了模型在严谨逻辑推理任务上的潜力。 | Google Research |
+| ★★★★ | [AI 进展过快是一种错觉吗？](https://www.understandingai.org/p/the-rapid-pace-of-ai-progress-is) | 文章探讨了 AI 模型在长周期任务上的表现，指出其能力的进步并非全方位覆盖，对理解 AI 发展的真实边界有重要参考意义。 | Understanding AI |
+| ★★★★ | [OpenAI 研究：如何衡量 AI 对人类监督的依赖](https://openai.com/index/human-oversight-of-ai-research) | OpenAI 通过追踪 Codex 在实验设计中的决策过程，探索人类如何有效监督 AI 的自主行为，对 AI 安全性研究至关重要。 | OpenAI |
 | ★★★★ | [Anthropic Claude Conjectures 项目：斥资一亿美元探索 AI 生成的科学假设](https://latent.space/p/ainews-claude-conjectures/) | Anthropic 启动了一项大规模科学实验计划，利用 AI 模型生成数百万条研究线索并进行验证，旨在探索 AI 在科学发现中的潜力，并透露了未发布的 Model 7 模型信息。 | Latent Space |
 | ★★★★ | [AASIST4：更强大的语音深度伪造检测技术](https://huggingface.co/papers/2612.23279) | 针对现有检测器在面对未知生成器或多语言音频时失效的问题，研究人员开发了 AASIST4，通过大规模训练提升了对语音 Deepfake（深度伪造）的泛化检测能力。 | HF Daily Papers |
 | ★★★★ | [AI智能体工程的现状与反思](https://latent.space/p/langchain-agents/) | LangChain团队通过“删库即修Bug”的极端实验，探讨了赋予AI智能体自主权时可能带来的逻辑偏差与控制难题。 | Latent Space |
 | ★★★★ | [全开源 AI 自主科研系统](https://www.qbitai.com/2026/12/517821.html) | 介绍了一套能够 24 小时进行自主量子物理研究的 AI 系统，展示了 AI 在科学发现领域的潜力。 | 量子位 |
 | ★★★★ | [警惕 AI 基准测试的误导性](https://hamel.dev/blog/posts/benchmarks/) | 文章揭露了公共 AI 基准测试（用于评估模型能力的标准化测试）往往存在偏差，提醒读者不要过分依赖这些数据来评估模型表现。 | Hamel Husain |
 | ★★★★ | [Mistral AI 发布 Nano 和 Flash 模型](https://mistral.ai/news/mistral-5/) | Mistral AI 扩展其产品线，推出了针对轻量化和高性能场景设计的 Nano 与 Flash 系列模型。 | Mistral AI |
-| ★★★★ | [Gemini Live 语音交互新进展](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) | 讨论了 Gemini Live 的实时语音交互能力更新，展示了 AI 在自然语言沟通和多模态辅助方面的最新交互形态。 | Hacker News |
-| ★★★★ | [NexTron：打破 GPU 显存限制的训练引擎](https://huggingface.co/papers/2612.20313) | Physion Labs 推出的 NexTron 训练引擎通过 RAM 集中式架构分离了模型状态与计算任务，有效提升了前沿大模型的训练规模和效率。 | HF Daily Papers |
-| ★★★ | [Qwen4 高效智能体编码适配器](https://huggingface.co/blog/qwen4-harness-adapters) | 介绍了一套针对 Qwen4 模型设计的 LoRA（一种高效的微调技术）适配器，旨在让模型在不同推理难度下都能高效执行代理化编程任务。 | Hugging Face |
-| ★★★ | [OpenAI 发布选举信息保障报告](https://openai.com/index/global-post-election-report) | 报告回顾了 ChatGPT 在 2026 年选举期间如何帮助选民获取可靠信息及防范 AI 滥用。 | OpenAI |
 
 <!-- latest:end -->
 
@@ -25,7 +25,7 @@
 
 <!-- archive:start -->
 
-- [2026-12-18](digest/2026/2026-12-18.md)：5 条精选
+- [2026-12-18](digest/2026/2026-12-18.md)：10 条精选
 - [2026-12-17](digest/2026/2026-12-17.md)：10 条精选
 - [2026-12-16](digest/2026/2026-12-16.md)：10 条精选
 - [2026-12-15](digest/2026/2026-12-15.md)：10 条精选

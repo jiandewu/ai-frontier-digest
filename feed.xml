@@ -5,7 +5,35 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 18 Dec 2026 10:18:00 -0500</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 15:47:00 -0500</lastBuildDate>
+<item>
+<title>GPT-Live-1.2 支持全双工视频交互</title>
+<link>https://openai.com/index/introducing-gpt-live-1-2</link>
+<guid isPermaLink="false">3aeade938fba</guid>
+<pubDate>Fri, 18 Dec 2026 03:00:00 -0500</pubDate>
+<description>&lt;p&gt;OpenAI 发布新功能，使模型能够实时“看到”并回应视频信息，实现了更接近真人的多模态交互体验。&lt;/p&gt;&lt;p&gt;★★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>利用 Gemini 发现数学证明</title>
+<link>https://research.google/blog/mathematical-proof-discovery-with-gemini/</link>
+<guid isPermaLink="false">31f53144efef</guid>
+<pubDate>Fri, 18 Dec 2026 14:40:00 -0500</pubDate>
+<description>&lt;p&gt;Google Research 展示了 AI 在数学定理证明领域的辅助能力，展示了模型在严谨逻辑推理任务上的潜力。&lt;/p&gt;&lt;p&gt;★★★★ · Google Research · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI 进展过快是一种错觉吗？</title>
+<link>https://www.understandingai.org/p/the-rapid-pace-of-ai-progress-is</link>
+<guid isPermaLink="false">116d2b183b35</guid>
+<pubDate>Fri, 18 Dec 2026 11:57:00 -0500</pubDate>
+<description>&lt;p&gt;文章探讨了 AI 模型在长周期任务上的表现，指出其能力的进步并非全方位覆盖，对理解 AI 发展的真实边界有重要参考意义。&lt;/p&gt;&lt;p&gt;★★★★ · Understanding AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>OpenAI 研究：如何衡量 AI 对人类监督的依赖</title>
+<link>https://openai.com/index/human-oversight-of-ai-research</link>
+<guid isPermaLink="false">7937d54a3be5</guid>
+<pubDate>Fri, 18 Dec 2026 06:30:00 -0500</pubDate>
+<description>&lt;p&gt;OpenAI 通过追踪 Codex 在实验设计中的决策过程，探索人类如何有效监督 AI 的自主行为，对 AI 安全性研究至关重要。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Anthropic Claude Conjectures 项目：斥资一亿美元探索 AI 生成的科学假设</title>
 <link>https://latent.space/p/ainews-claude-conjectures/</link>
@@ -21,25 +49,32 @@
 <description>&lt;p&gt;针对现有检测器在面对未知生成器或多语言音频时失效的问题，研究人员开发了 AASIST4，通过大规模训练提升了对语音 Deepfake（深度伪造）的泛化检测能力。&lt;/p&gt;&lt;p&gt;★★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>Atlassian CEO：AI 不是为了让你彻底“隐身”</title>
-<link>https://latent.space/p/atlassian/</link>
-<guid isPermaLink="false">8fff96b7d482</guid>
-<pubDate>Fri, 18 Dec 2026 10:00:00 -0500</pubDate>
-<description>&lt;p&gt;Atlassian 的 CEO 区分了 AI 辅助（pairing）与 AI 代理（delegation）的区别，指出完全由 AI 执行任务的“黑暗工厂”模式在协作场景中往往行不通，AI 应是人的协作伙伴。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>Databricks 开源 Unity Ontology，争夺 AI 上下文层</title>
+<link>https://latent.space/p/databricks-unity-ontology/</link>
+<guid isPermaLink="false">b060433a3bc0</guid>
+<pubDate>Fri, 18 Dec 2026 12:59:00 -0500</pubDate>
+<description>&lt;p&gt;Databricks 通过开源用于企业 Agent（智能体）的上下文层 Unity Ontology，旨在整合数据与 AI 生态，对于企业级 AI 架构有重要意义。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>Qwen4 高效智能体编码适配器</title>
-<link>https://huggingface.co/blog/qwen4-harness-adapters</link>
-<guid isPermaLink="false">2bce7c1a0227</guid>
-<pubDate>Thu, 17 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;介绍了一套针对 Qwen4 模型设计的 LoRA（一种高效的微调技术）适配器，旨在让模型在不同推理难度下都能高效执行代理化编程任务。&lt;/p&gt;&lt;p&gt;★★★ · Hugging Face · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>利用 Model Specializer 快速进行 AI 原型开发</title>
+<link>https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/</link>
+<guid isPermaLink="false">8f6c1dc47e7f</guid>
+<pubDate>Fri, 18 Dec 2026 11:53:00 -0500</pubDate>
+<description>&lt;p&gt;介绍 Google 提出的模型专用化技术，旨在突破原型开发瓶颈，提升在生物医药等垂直领域的研发效率。&lt;/p&gt;&lt;p&gt;★★★ · Google Research · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>解决人机对话中的“注意力错位”问题</title>
-<link>https://huggingface.co/papers/2612.11568</link>
-<guid isPermaLink="false">72262e66d48b</guid>
-<pubDate>Wed, 16 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;研究探讨了大型语言模型在多轮对话中如何捕捉用户关注点。通过预判用户焦点并将其提前，可以有效减少对话轮次，提高任务完成效率。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>Anthropic 的 Rattle 编程语言简介</title>
+<link>https://github.com/anthropics/rattle</link>
+<guid isPermaLink="false">5a77f8cdd42c</guid>
+<pubDate>Fri, 18 Dec 2026 11:15:00 -0500</pubDate>
+<description>&lt;p&gt;介绍 Anthropic 开发的新型编程语言 Rattle，引发了开发者对 AI 辅助编码新工具的广泛讨论。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>MiniMax 发布金融领域 AI 测试标准</title>
+<link>https://www.qbitai.com/2026/12/517972.html</link>
+<guid isPermaLink="false">cb926cb8e6fe</guid>
+<pubDate>Fri, 18 Dec 2026 08:33:00 -0500</pubDate>
+<description>&lt;p&gt;MiniMax 携手多位行业专家发布金融 AI“终极考卷”，通过标准化测评体系推动 AI 在垂直金融场景的应用落地。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI智能体工程的现状与反思</title>
