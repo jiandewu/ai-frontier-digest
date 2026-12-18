@@ -17,9 +17,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-16",
-   "value": 23448.5,
-   "previous": 23106.43,
+   "date": "2026-12-17",
+   "value": 24420.18,
+   "previous": 23448.5,
    "source": "https://fred.stlouisfed.org/series/NASDAQCOM"
   },
   {
@@ -28,9 +28,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-16",
-   "value": 44591.69,
-   "previous": 43982.33,
+   "date": "2026-12-17",
+   "value": 45209.81,
+   "previous": 44770.85,
    "source": "https://fred.stlouisfed.org/series/CBBTCUSD"
   },
   {
@@ -61,9 +61,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-17",
-   "value": 3734.7,
-   "previous": 3638.8,
+   "date": "2026-12-18",
+   "value": 3692.5,
+   "previous": 3734.6,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
   },
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-16",
-   "value": 3622.14,
-   "previous": 3627.56,
+   "date": "2026-12-18",
+   "value": 3606.02,
+   "previous": 3616.04,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -85,36 +85,29 @@
    "unit": "",
    "decimals": 0,
    "change": "abs",
-   "date": "2026-12-17",
-   "value": 413,
-   "previous": 498,
-   "detail": "cs.AI 74 · cs.CL 54 · cs.CV 161 · cs.LG 124",
+   "date": "2026-12-18",
+   "value": 553,
+   "previous": 413,
+   "detail": "cs.AI 129 · cs.CL 89 · cs.CV 178 · cs.LG 157",
    "source": "https://arxiv.org/list/cs.AI/new"
   }
  ],
  "news": [
   {
-   "section": "AI",
-   "number": "140个",
-   "label": "Gemini Titanium发现的未知漏洞数量",
-   "title": "Google发布Gemini Titanium：聚焦网络安全攻防",
-   "link": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/"
-  },
-  {
    "section": "科学",
    "number": "18个",
-   "label": "罗曼空间望远镜调试的探测器数量",
+   "label": "罗曼空间望远镜调试探测器数量",
    "title": "罗曼空间望远镜首批图像即将发布",
    "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/"
   },
   {
    "section": "美股",
-   "number": "85亿美元",
-   "label": "苹果与美光科技签署的存储芯片协议金额",
-   "title": "苹果与美光科技签署85亿美元高端存储芯片合作协议",
-   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-16.html#news-1"
+   "number": "1057点",
+   "label": "道琼斯工业平均指数单日增长值",
+   "title": "道指狂飙1057点，科技股全面反弹推动美股强劲回升",
+   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-17.html#news-1"
   }
  ],
- "newsKey": "ai-09d1b085e5ec,ai-0eca7a59cd0b,ai-3bf7f4bcfffb,ai-46a107ca0988,ai-ae943c8f3d36,ai-dc5b507735c8,ai-e5a779891157,ai-fa3cb8f4cc19,market-2026-12-16-1,market-2026-12-16-2,market-2026-12-16-3,market-2026-12-16-4,market-2026-12-16-5,science-0dedde7014af,science-152851dd811c,science-256b76e9a4fd,science-4349a8f51f50,science-afcb31c659e0,science-c7d1a1f13fee,science-e886a60ff25a,science-f010ec2fa76f",
- "updated": "2026-12-17T18:33:45+00:00"
+ "newsKey": "ai-1222a7e2b195,market-2026-12-17-1,market-2026-12-17-2,market-2026-12-17-3,market-2026-12-17-4,market-2026-12-17-5,science-0dedde7014af,science-256b76e9a4fd,science-4349a8f51f50,science-6739262a413e,science-a5cb54ea2ea3,science-afcb31c659e0,science-c7d1a1f13fee,science-f010ec2fa76f",
+ "updated": "2026-12-18T06:54:48+00:00"
 }
