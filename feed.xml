@@ -11,14 +11,14 @@
 <link>https://www.interconnects.ai/p/anthropics-guardrails-against-open</link>
 <guid isPermaLink="false">33e277dfbecc</guid>
 <pubDate>Sat, 19 Dec 2026 09:24:00 -0500</pubDate>
-<description>&lt;p&gt;文章批评了Anthropic设置护栏以限制开放科学研究的做法，指出AI安全性问题无法仅靠一家公司闭门造车解决，限制公开研究反而可能增加系统性风险。&lt;/p&gt;&lt;p&gt;★★★★★ · Interconnects · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是Anthropic宣布对其AI预训练等前沿研究实施限制措施，旨在通过控制知识扩散来降低安全风险。该举措通过在其模型中设置监控与拦截机制，阻断用户进行模型架构、优化器等底层AI研发工作。批评者认为这种做法损害了学术开放性，通过人为垄断知识来实现安全的逻辑不仅效果有限，还可能因过度防范而阻碍行业进步。&lt;/p&gt;&lt;p&gt;★★★★★ · Interconnects · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>循环Transformer架构与开源权重模型现状</title>
 <link>https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4</link>
 <guid isPermaLink="false">2c0895affed9</guid>
 <pubDate>Sat, 19 Dec 2026 07:51:00 -0500</pubDate>
-<description>&lt;p&gt;探讨了循环Transformer（Looped Transformers）架构的新进展，以及Qwen4模型在DGX Spark算力平台上的表现，分析了当前高性能开源模型与闭源模型间的差距。&lt;/p&gt;&lt;p&gt;★★★★★ · Ahead of AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一份总结2026年第四季度AI架构趋势的概览，重点介绍了多种新型大语言模型及架构演进。当前模型设计正从传统的全注意力机制（Full Attention）向混合注意力机制（Hybrid Attention）转型，以降低长文本处理的计算与显存成本。这种架构上的精简对于支持大规模长文档处理及Agent应用具有重要意义，反映了提升模型效率的行业趋势。&lt;/p&gt;&lt;p&gt;★★★★★ · Ahead of AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Anthropic 宣布减缓模型研发进度以强化安全</title>
@@ -32,7 +32,7 @@
 <link>https://latent.space/p/ainews-gpt-live-1-2/</link>
 <guid isPermaLink="false">6ec7d4fe5998</guid>
 <pubDate>Sat, 19 Dec 2026 01:17:00 -0500</pubDate>
-<description>&lt;p&gt;OpenAI、Google和Thinking Machines在三天内接连推出实时语音交互模型（Duplex AI），展现了AI在低延迟、高响应交互领域的最新成果。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;本文综述了近期AI领域的关键发布，包括支持实时视听交互的GPT-Live-1.2、谷歌的Gemini Helium以及Meta的Muse Glimmer 1.5。这些模型通过原生多模态实时交互（Full-duplex）和更高效的上下文管理，显著提升了AI在语音和视觉任务中的响应速度与代理能力。这些技术进步使得AI更深入地嵌入到日常办公及协作场景，同时也带来了关于计算成本与模型性能权衡的新讨论。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI驱动生物工程：从结构预测迈向功能设计</title>
