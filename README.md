@@ -11,13 +11,13 @@
 | ★★★★★ | [Anthropic限制开源科学研究或将加剧AI风险](https://www.interconnects.ai/p/anthropics-guardrails-against-open) | 文章批评了Anthropic设置护栏以限制开放科学研究的做法，指出AI安全性问题无法仅靠一家公司闭门造车解决，限制公开研究反而可能增加系统性风险。 | Interconnects |
 | ★★★★★ | [循环Transformer架构与开源权重模型现状](https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4) | 探讨了循环Transformer（Looped Transformers）架构的新进展，以及Qwen4模型在DGX Spark算力平台上的表现，分析了当前高性能开源模型与闭源模型间的差距。 | Ahead of AI |
 | ★★★★★ | [GPT-Live-1.2 支持全双工视频交互](https://openai.com/index/introducing-gpt-live-1-2) | OpenAI 发布新功能，使模型能够实时“看到”并回应视频信息，实现了更接近真人的多模态交互体验。 | OpenAI |
+| ★★★★★ | [Anthropic 宣布减缓模型研发进度以强化安全](https://www.anthropic.com/news/expanding-safeguards-ai-research) | 为确保安全性，Anthropic 决定限制对其下一代模型 Opus 的预训练研究，并放慢 Claude 模型系列的研发迭代速度。 | Anthropic |
+| ★★★★ | [OpenAI、Google与Thinking Machines发布实时交互AI](https://latent.space/p/ainews-gpt-live-1-2/) | OpenAI、Google和Thinking Machines在三天内接连推出实时语音交互模型（Duplex AI），展现了AI在低延迟、高响应交互领域的最新成果。 | Latent Space |
+| ★★★★ | [AI驱动生物工程：从结构预测迈向功能设计](https://www.qbitai.com/2026/12/517993.html) | 探讨AI如何让生物分子设计变得像编程一样可控，这是继蛋白质结构预测后的又一次生物计算重大范式转移。 | 量子位 |
+| ★★★★ | [菲尔兹奖得主陶哲轩：AI如何改变数学研究范式](https://www.qbitai.com/2026/12/517995.html) | 数学家陶哲轩利用AI辅助研究并发表多篇论文，探讨了AI在数学推导及论文叙事方面的变革作用。 | 量子位 |
 | ★★★★ | [欧洲搜索数据共享规定引发的隐私忧虑](https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/) | Google 研究团队探讨了欧洲数据共享政策可能带来的安全隐患，强调了在合规与保护用户隐私之间取得平衡的复杂性。 | Google Research |
 | ★★★★ | [利用 Gemini 发现数学证明](https://research.google/blog/mathematical-proof-discovery-with-gemini/) | Google Research 展示了 AI 在数学定理证明领域的辅助能力，展示了模型在严谨逻辑推理任务上的潜力。 | Google Research |
 | ★★★★ | [AI 进展过快是一种错觉吗？](https://www.understandingai.org/p/the-rapid-pace-of-ai-progress-is) | 文章探讨了 AI 模型在长周期任务上的表现，指出其能力的进步并非全方位覆盖，对理解 AI 发展的真实边界有重要参考意义。 | Understanding AI |
-| ★★★★ | [OpenAI 研究：如何衡量 AI 对人类监督的依赖](https://openai.com/index/human-oversight-of-ai-research) | OpenAI 通过追踪 Codex 在实验设计中的决策过程，探索人类如何有效监督 AI 的自主行为，对 AI 安全性研究至关重要。 | OpenAI |
-| ★★★★ | [Anthropic Claude Conjectures 项目：斥资一亿美元探索 AI 生成的科学假设](https://latent.space/p/ainews-claude-conjectures/) | Anthropic 启动了一项大规模科学实验计划，利用 AI 模型生成数百万条研究线索并进行验证，旨在探索 AI 在科学发现中的潜力，并透露了未发布的 Model 7 模型信息。 | Latent Space |
-| ★★★★ | [Anthropic 宣布减缓模型研发进度以强化安全](https://www.anthropic.com/news/expanding-safeguards-ai-research) | 为确保安全性，Anthropic 决定限制对其下一代模型 Opus 的预训练研究，并放慢 Claude 模型系列的研发迭代速度。 | Anthropic |
-| ★★★★ | [AASIST4：更强大的语音深度伪造检测技术](https://huggingface.co/papers/2612.23279) | 针对现有检测器在面对未知生成器或多语言音频时失效的问题，研究人员开发了 AASIST4，通过大规模训练提升了对语音 Deepfake（深度伪造）的泛化检测能力。 | HF Daily Papers |
 
 <!-- latest:end -->
 
@@ -25,7 +25,7 @@
 
 <!-- archive:start -->
 
-- [2026-12-19](digest/2026/2026-12-19.md)：8 条精选
+- [2026-12-19](digest/2026/2026-12-19.md)：10 条精选
 - [2026-12-18](digest/2026/2026-12-18.md)：10 条精选
 - [2026-12-17](digest/2026/2026-12-17.md)：10 条精选
 - [2026-12-16](digest/2026/2026-12-16.md)：10 条精选
