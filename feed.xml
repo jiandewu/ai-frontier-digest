@@ -5,41 +5,62 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 19 Dec 2026 00:43:00 -0500</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 09:36:00 -0500</lastBuildDate>
+<item>
+<title>Anthropic限制开源科学研究或将加剧AI风险</title>
+<link>https://www.interconnects.ai/p/anthropics-guardrails-against-open</link>
+<guid isPermaLink="false">33e277dfbecc</guid>
+<pubDate>Sat, 19 Dec 2026 09:24:00 -0500</pubDate>
+<description>&lt;p&gt;文章批评了Anthropic设置护栏以限制开放科学研究的做法，指出AI安全性问题无法仅靠一家公司闭门造车解决，限制公开研究反而可能增加系统性风险。&lt;/p&gt;&lt;p&gt;★★★★★ · Interconnects · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>循环Transformer架构与开源权重模型现状</title>
+<link>https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4</link>
+<guid isPermaLink="false">2c0895affed9</guid>
+<pubDate>Sat, 19 Dec 2026 07:51:00 -0500</pubDate>
+<description>&lt;p&gt;探讨了循环Transformer（Looped Transformers）架构的新进展，以及Qwen4模型在DGX Spark算力平台上的表现，分析了当前高性能开源模型与闭源模型间的差距。&lt;/p&gt;&lt;p&gt;★★★★★ · Ahead of AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>OpenAI、Google与Thinking Machines发布实时交互AI</title>
+<link>https://latent.space/p/ainews-gpt-live-1-2/</link>
+<guid isPermaLink="false">6ec7d4fe5998</guid>
+<pubDate>Sat, 19 Dec 2026 01:17:00 -0500</pubDate>
+<description>&lt;p&gt;OpenAI、Google和Thinking Machines在三天内接连推出实时语音交互模型（Duplex AI），展现了AI在低延迟、高响应交互领域的最新成果。&lt;/p&gt;&lt;p&gt;★★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>欧洲搜索数据共享规定引发的隐私忧虑</title>
 <link>https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</link>
 <guid isPermaLink="false">d78bbcf7d262</guid>
 <pubDate>Fri, 18 Dec 2026 17:05:00 -0500</pubDate>
-<description>&lt;p&gt;Google 研究团队探讨了欧洲数据共享政策可能带来的安全隐患，强调了在合规与保护用户隐私之间取得平衡的复杂性。&lt;/p&gt;&lt;p&gt;★★★★ · Google Research · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是 Google 研究人员针对欧盟《数字市场法案》（DMA）强制要求搜索引擎共享搜索数据的评估报告。他们通过分析指出，欧盟现行的匿名化措施存在重大缺陷，通过关联搜索文本、元数据及外部数据集，攻击者极易通过 AI 工具识别出个人隐私。该研究警示现有的匿名化方案不足以保护欧洲数亿用户的隐私安全。&lt;/p&gt;&lt;p&gt;★★★★ · Google Research · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Anthropic 宣布减缓模型研发进度以强化安全</title>
 <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
 <guid isPermaLink="false">1e81f7a864f1</guid>
 <pubDate>Thu, 17 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;为确保安全性，Anthropic 决定限制对其下一代模型 Opus 的预训练研究，并放慢 Claude 模型系列的研发迭代速度。&lt;/p&gt;&lt;p&gt;★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic 宣布对其 AI 模型 Claude 的使用实施新限制，以防止科研人员利用 AI 自动发现能加速大模型开发的算法（Compute Multipliers）。他们通过在模型中设置“障碍”并调整训练方式，降低了 AI 在模型架构、优化器等方面的研究能力，旨在减缓技术突飞猛进带来的不可控风险及国家间竞争。这种做法在保护安全的同时，也限制了用户进行某些高级 AI 研发任务。&lt;/p&gt;&lt;p&gt;★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>单卡 RTX 3090 运行大模型的推理优化实践</title>
 <link>https://github.com/V3sr/chonk.cpp</link>
 <guid isPermaLink="false">4dd9438ca941</guid>
 <pubDate>Fri, 18 Dec 2026 14:57:00 -0500</pubDate>
-<description>&lt;p&gt;开发者通过技术手段实现 Mistral 5 Nano (95B) 模型在消费级显卡上达到 107.9 tok/s 的推理速度，展示了高效部署的可能性。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一个名为 chonk.cpp 的项目，旨在通过 CUDA 扩展优化稀疏专家混合（MoE）模型在有限显存下的运行效率。它利用专家缓存预取、计算重叠及推测解码等技术，让 RTX 3090 等消费级显卡也能以极高速度运行超大规模模型。该工具特别适合需要在大显存模型与有限 VRAM 之间平衡的高性能需求场景。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>基于 Etched 芯片的高效推理优化</title>
 <link>https://openai.com/index/faster-inference-with-etched</link>
 <guid isPermaLink="false">d89c0cd582d7</guid>
 <pubDate>Thu, 17 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;通过针对 Etched 硬件深度优化 Kimi-K3 内核，OpenAI 成功提升了模型推理速度，实现了接近理论性能峰值的运行效率。&lt;/p&gt;&lt;p&gt;★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是 OpenAI 与 Etched 合作展示的一项技术成果，利用 AI 模型自动开发并优化针对特定硬件架构的推理内核（kernel）。通过给定文档，AI 模型能在数小时内实现接近硬件极限的性能优化，效率远超人类工程师。该能力体现了 AI 在异构计算平台下跨平台移植与性能调优的巨大潜力。&lt;/p&gt;&lt;p&gt;★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>代码审查模型的性能升级</title>
 <link>https://openai.com/business/customer-stories/qodo</link>
 <guid isPermaLink="false">d0c14dbf5a76</guid>
 <pubDate>Thu, 17 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;Qodo 报告称 GPT-5.6 显著提升了代码审查速度并降低了 Token（AI 处理的文本单位）消耗，而 GPT-6 则有效提高了用户对漏洞修复建议的采纳率。&lt;/p&gt;&lt;p&gt;★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Qodo 是一家利用 OpenAI 最新 GPT-6 系列模型构建 AI 代码审查平台的公司，旨在解决开发速度过快导致的人工审核瓶颈。通过结合多代理架构和上下文引擎，GPT-6 不仅提升了 Bug 识别的精准度，还显著降低了 token 消耗并加快了审查速度。该方案展示了企业级 AI 如何在软件开发流程中实现更高效的治理与质量控制。&lt;/p&gt;&lt;p&gt;★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>GPT-Live-1.2 支持全双工视频交互</title>
@@ -84,6 +105,13 @@
 <description>&lt;p&gt;AASIST4 是一款针对语音深度伪造的通用型检测模型，采用了深度图神经网络与 W2V-BERT 2.0 架构。它在涵盖 40 多种语言的庞大数据集上进行训练，在多项公开测试中展现了卓越的泛化能力，能够有效识别来自不同生成器和通道的音频。该研究表明，高质量的训练数据对于提升检测器的抗噪性和跨领域表现至关重要。&lt;/p&gt;&lt;p&gt;★★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
+<title>Qwen4 高效智能体编码适配器</title>
+<link>https://huggingface.co/blog/qwen4-harness-adapters</link>
+<guid isPermaLink="false">2bce7c1a0227</guid>
+<pubDate>Thu, 17 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;该项目介绍了针对 Qwen4 模型开发的一种新型 harness adapter，利用 LoRA 技术实现了在多种“推理努力程度”（reasoning level）下的高效编码表现。通过在代理 harness 中引入强化学习训练，该适配器能够让模型在不同任务需求下智能调整资源消耗。其核心价值在于实现了一套权重适配器即可应对从低到高不同等级的复杂编程任务。&lt;/p&gt;&lt;p&gt;★★★★ · Hugging Face · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Databricks 开源 Unity Ontology，争夺 AI 上下文层</title>
 <link>https://latent.space/p/databricks-unity-ontology/</link>
 <guid isPermaLink="false">b060433a3bc0</guid>
@@ -103,13 +131,6 @@
 <guid isPermaLink="false">5a77f8cdd42c</guid>
 <pubDate>Fri, 18 Dec 2026 11:15:00 -0500</pubDate>
 <description>&lt;p&gt;Rattle 是一种类似于 Rust 的依赖类型编程语言，专为高性能通用程序的端到端形式化验证而设计。它通过在编译器中集成 AnTT 证明助手，确保软件从代码到机器码的逻辑正确性，并以此来处理 LLM 自动生成代码可能带来的安全性问题。该技术尚处于研究预览阶段，其复杂性与对环境假设的严格要求是当前应用的主要门槛。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>MiniMax 发布金融领域 AI 测试标准</title>
-<link>https://www.qbitai.com/2026/12/517972.html</link>
-<guid isPermaLink="false">cb926cb8e6fe</guid>
-<pubDate>Fri, 18 Dec 2026 08:33:00 -0500</pubDate>
-<description>&lt;p&gt;MiniMax 发布了名为 Finance Last Exam (FLE) 的金融领域 AI 基准测试，由数十位顶级金融从业者参与设计以确保考题的实战价值。测试引入了“一票否决”机制，发现即使是顶尖的前沿模型在面对真实工作流任务时表现也并不理想，暴露了 AI 在机械执行与专业逻辑判断之间的巨大鸿沟。该举措旨在通过建立高标准的行业“度量衡”，推动 AI 模型在垂直深水区任务上的性能进化。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI智能体工程的现状与反思</title>
