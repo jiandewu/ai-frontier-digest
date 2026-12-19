@@ -94,20 +94,13 @@
  ],
  "news": [
   {
-   "section": "AI",
-   "number": "107.9 tok/s",
-   "label": "大模型在消费级显卡上的推理速度",
-   "title": "单卡 RTX 3090 运行大模型的推理优化实践",
-   "link": "https://github.com/V3sr/chonk.cpp"
-  },
-  {
    "section": "科学",
-   "number": "1亿美元",
-   "label": "生物学研究计划提供的最高奖金",
-   "title": "Anthropic资助生物学研究",
-   "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+   "number": "1200万",
+   "label": "引发加利福尼亚湾形成的构造运动时间跨度",
+   "title": "遥远构造运动如何撕裂下加利福尼亚半岛",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm"
   }
  ],
- "newsKey": "ai-1e81f7a864f1,ai-4dd9438ca941,ai-d0c14dbf5a76,ai-d78bbcf7d262,ai-d89c0cd582d7,market-2026-12-18-1,market-2026-12-18-2,market-2026-12-18-3,market-2026-12-18-4,market-2026-12-18-5,science-276b7b6ecdc2,science-3ff366ee068b,science-58f9c8b54071,science-6c0f5ffbbce0,science-a29e16f099b6,science-b92221d49b5d,science-ce806934bbe6,science-ec6f62fed5d4",
- "updated": "2026-12-19T06:40:56+00:00"
+ "newsKey": "ai-1e81f7a864f1,ai-2c0895affed9,ai-33e277dfbecc,ai-4dd9438ca941,ai-6ec7d4fe5998,ai-d0c14dbf5a76,ai-d78bbcf7d262,ai-d89c0cd582d7,market-2026-12-18-1,market-2026-12-18-2,market-2026-12-18-3,market-2026-12-18-4,market-2026-12-18-5,science-000332820716,science-168e50cd3e41,science-a04ae13b838e,science-c33ac09efb91,science-eb6d89669ef7,science-f6aa6395ef27",
+ "updated": "2026-12-19T17:45:55+00:00"
 }
