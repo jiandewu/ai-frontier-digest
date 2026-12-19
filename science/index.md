@@ -8,14 +8,14 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
-| ★★★★★ | [天文学家发现化学成分最原始的星系](https://www.sciencedaily.com/releases/2026/12/261217005624.htm) | 科学家意外发现一个几乎只含氢和氦的原始星系，这为了解早期恒星形成和宇宙初期状态提供了宝贵证据。 | ScienceDaily |
-| ★★★★★ | [罗曼空间望远镜首批图像即将发布](https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/) | NASA的南希·格蕾丝·罗曼空间望远镜（Roman Space Telescope）即将发布其首批科学级全景图像，旨在探测暗能量及系外行星等宇宙奥秘。 | NASA |
-| ★★★★ | [新型疫苗对抗耐药细菌感染](https://phys.org/news/2026-12-experimental-vaccine-approach-drug-resistant.html) | 针对抗药性极强的肺炎克雷伯菌（Klebsiella pneumoniae），研究人员开发出一种实验性疫苗，旨在为应对耐药细菌感染提供新路径。 | Phys.org |
-| ★★★★ | [磁存储翻转基础物理规则被揭示](https://phys.org/news/2026-12-physicists-uncover-fundamental-magnetic-memory.html) | 科研团队提出了磁翻转的统一理论，为开发更高速、更节能的下一代AI磁性存储技术提供了理论支撑。 | Phys.org |
+| ★★★★★ | [詹姆斯·韦伯望远镜观测到宇宙“原始”星系](https://phys.org/news/2026-12-ancient-galaxy-clues-universe-stars.html) | 天文学家利用詹姆斯·韦伯望远镜（JWST）在早期宇宙中发现了一个含有恒星的“原始”星系，这些恒星几乎不含氢、氦以外的重元素。 | Phys.org |
+| ★★★★ | [蜜蜂精液中发现抵御寄生虫的新机制](https://www.sciencedaily.com/releases/2026/12/261217005639.htm) | 研究发现雄性蜜蜂精液中含有的酸性物质能有效抵抗导致蜜蜂大面积死亡的微孢子虫（Nosema），这一发现有助于保护授粉昆虫种群。 | ScienceDaily |
+| ★★★★ | [气候变化加剧东亚极端天气联动](https://phys.org/news/2026-12-east-asia-heavy-rainfall.html) | 研究发现全球变暖正在增加“热浪加暴雨”复合型气候灾害的频率，预测未来东亚部分地区此类极端气候事件的发生几率可能大幅提升。 | Phys.org |
+| ★★★★ | [将二氧化碳转化为可回收塑料的新化学工艺](https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/) | 化学家开发出一种新技术，能够捕获大气中的二氧化碳并将其矿化，进而制造出可循环利用的塑料产品，为减排与资源化利用提供了新思路。 | Ars Technica |
 | ★★★★ | [NASA实现机载量子通信](https://www.nasa.gov/aeronautics/quantum-communications-first/) | NASA研究人员首次成功在飞行器与地面站之间传输光粒子，这是构建未来安全、高效量子通信网络的重要一步。 | NASA |
+| ★★★★ | [“蜻蜓号”探测器备战土卫六](https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/) | NASA的“蜻蜓号”（Dragonfly）旋翼飞行器已集成伽马射线与中子光谱仪，计划前往土星最大的卫星泰坦（Titan）进行科学探测。 | NASA |
 | ★★★★ | [能量饮料或增加儿童血压风险](https://www.sciencenews.org/article/energy-drinks-kids-sales-ban-caffeine) | 研究指出，青少年过量饮用能量饮料可能导致咖啡因摄入量超过健康标准，进而影响血压，引发公共卫生关注。 | Science News |
 | ★★★★ | [生命力极限：缓步动物在火星环境下可生存超千年](https://www.sciencedaily.com/releases/2026/12/261215010450.htm) | 研究发现，被称为“水熊虫”的缓步动物（tardigrades）在免受紫外线照射的休眠状态下，能在火星环境存活逾千年，为人类探索外星生命潜力提供了重要参考。 | ScienceDaily |
-| ★★★★ | [Science Corp研发“活体”脑植入设备](https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/) | Science Corp正在开发一种结合活体脑细胞与电子元件的植入式设备，旨在治疗帕金森病（Parkinson's disease）。 | Ars Technica |
 
 <!-- latest:end -->
 
@@ -23,13 +23,13 @@
 
 <!-- archive:start -->
 
+- [2026-12-19](digest/2026/2026-12-19.md)：6 条精选
 - [2026-12-18](digest/2026/2026-12-18.md)：8 条精选
 - [2026-12-17](digest/2026/2026-12-17.md)：8 条精选
 - [2026-12-16](digest/2026/2026-12-16.md)：7 条精选
 - [2026-12-15](digest/2026/2026-12-15.md)：8 条精选
 - [2026-12-14](digest/2026/2026-12-14.md)：3 条精选
 - [2026-12-13](digest/2026/2026-12-13.md)：5 条精选
-- [2026-12-12](digest/2026/2026-12-12.md)：5 条精选
 - [2026-W50（12-07 至 12-13）](digest/2026/2026-W50.md)：8 条精选
 - [2026-W49（11-30 至 12-06）](digest/2026/2026-W49.md)：8 条精选
 - [2026-W48（11-23 至 11-29）](digest/2026/2026-W48.md)：8 条精选
