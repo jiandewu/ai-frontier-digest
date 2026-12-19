@@ -8,9 +8,9 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
+| ★★★★★ | [人工智能进军数学界：攻克顶级难题的意义与争议](https://phys.org/news/2026-12-ai-famous-millennium-math-problems.html) | 人工智能模型近期宣称解决了黎曼猜想（Riemann hypothesis）和纳维-斯托克斯问题（Navier-Stokes problem）等数学难题。这些进展展示了AI在复杂逻辑推演中的潜力，但数学界对其解决方案的原创性和有效性仍存争论。 | Phys.org |
 | ★★★★★ | [詹姆斯·韦伯望远镜观测到宇宙“原始”星系](https://phys.org/news/2026-12-ancient-galaxy-clues-universe-stars.html) | 天文学家利用詹姆斯·韦伯望远镜（JWST）在早期宇宙中发现了一个含有恒星的“原始”星系，这些恒星几乎不含氢、氦以外的重元素。 | Phys.org |
 | ★★★★ | [蜜蜂精液中发现抵御寄生虫的新机制](https://www.sciencedaily.com/releases/2026/12/261217005639.htm) | 研究发现雄性蜜蜂精液中含有的酸性物质能有效抵抗导致蜜蜂大面积死亡的微孢子虫（Nosema），这一发现有助于保护授粉昆虫种群。 | ScienceDaily |
-| ★★★★ | [气候变化加剧东亚极端天气联动](https://phys.org/news/2026-12-east-asia-heavy-rainfall.html) | 研究发现全球变暖正在增加“热浪加暴雨”复合型气候灾害的频率，预测未来东亚部分地区此类极端气候事件的发生几率可能大幅提升。 | Phys.org |
 | ★★★★ | [将二氧化碳转化为可回收塑料的新化学工艺](https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/) | 化学家开发出一种新技术，能够捕获大气中的二氧化碳并将其矿化，进而制造出可循环利用的塑料产品，为减排与资源化利用提供了新思路。 | Ars Technica |
 | ★★★★ | [NASA实现机载量子通信](https://www.nasa.gov/aeronautics/quantum-communications-first/) | NASA研究人员首次成功在飞行器与地面站之间传输光粒子，这是构建未来安全、高效量子通信网络的重要一步。 | NASA |
 | ★★★★ | [“蜻蜓号”探测器备战土卫六](https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/) | NASA的“蜻蜓号”（Dragonfly）旋翼飞行器已集成伽马射线与中子光谱仪，计划前往土星最大的卫星泰坦（Titan）进行科学探测。 | NASA |
