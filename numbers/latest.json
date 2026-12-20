@@ -95,12 +95,19 @@
  "news": [
   {
    "section": "科学",
-   "number": "1200万",
-   "label": "引发加利福尼亚湾形成的构造运动时间跨度",
-   "title": "遥远构造运动如何撕裂下加利福尼亚半岛",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm"
+   "number": "73%",
+   "label": "喂食特定酸性物质后蜜蜂感染率的降低幅度",
+   "title": "蜜蜂精液中发现抵御寄生虫的新机制",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
+  },
+  {
+   "section": "美股",
+   "number": "2%",
+   "label": "高盛下调后的2027年美国经济增长预期",
+   "title": "高盛因AI投资不确定性及高利率下调2027年美国经济增长预期至2%",
+   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-19.html#news-2"
   }
  ],
- "newsKey": "ai-1e81f7a864f1,ai-2c0895affed9,ai-33e277dfbecc,ai-4dd9438ca941,ai-6ec7d4fe5998,ai-d0c14dbf5a76,ai-d78bbcf7d262,ai-d89c0cd582d7,market-2026-12-18-1,market-2026-12-18-2,market-2026-12-18-3,market-2026-12-18-4,market-2026-12-18-5,science-000332820716,science-168e50cd3e41,science-a04ae13b838e,science-c33ac09efb91,science-eb6d89669ef7,science-f6aa6395ef27",
- "updated": "2026-12-19T17:45:55+00:00"
+ "newsKey": "ai-7bbd39d1de25,market-2026-12-19-1,market-2026-12-19-2,market-2026-12-19-3,market-2026-12-19-4,market-2026-12-19-5,science-168e50cd3e41,science-a04ae13b838e,science-b8ebb2bfc2c6,science-c33ac09efb91,science-eb6d89669ef7,science-f6aa6395ef27",
+ "updated": "2026-12-20T06:48:08+00:00"
 }
