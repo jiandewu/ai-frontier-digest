@@ -95,10 +95,10 @@
  "news": [
   {
    "section": "科学",
-   "number": "73%",
-   "label": "喂食特定酸性物质后蜜蜂感染率的降低幅度",
-   "title": "蜜蜂精液中发现抵御寄生虫的新机制",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
+   "number": "2摄氏度",
+   "label": "全球月平均气温突破的工业化前水平临界点",
+   "title": "2026年全球极端高温与风暴成因解析",
+   "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
   },
   {
    "section": "美股",
@@ -108,6 +108,6 @@
    "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-19.html#news-2"
   }
  ],
- "newsKey": "ai-7bbd39d1de25,market-2026-12-19-1,market-2026-12-19-2,market-2026-12-19-3,market-2026-12-19-4,market-2026-12-19-5,science-168e50cd3e41,science-a04ae13b838e,science-b8ebb2bfc2c6,science-c33ac09efb91,science-eb6d89669ef7,science-f6aa6395ef27",
- "updated": "2026-12-20T06:48:08+00:00"
+ "newsKey": "ai-293a93e68933,ai-7bbd39d1de25,market-2026-12-19-1,market-2026-12-19-2,market-2026-12-19-3,market-2026-12-19-4,market-2026-12-19-5,science-7865f26d00f8,science-7bd352c1bdcf,science-ec175094bdd6",
+ "updated": "2026-12-20T17:53:14+00:00"
 }
