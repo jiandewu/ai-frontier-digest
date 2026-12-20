@@ -9,7 +9,8 @@
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
 | ★★★★★ | [人工智能进军数学界：攻克顶级难题的意义与争议](https://phys.org/news/2026-12-ai-famous-millennium-math-problems.html) | 人工智能模型近期宣称解决了黎曼猜想（Riemann hypothesis）和纳维-斯托克斯问题（Navier-Stokes problem）等数学难题。这些进展展示了AI在复杂逻辑推演中的潜力，但数学界对其解决方案的原创性和有效性仍存争论。 | Phys.org |
-| ★★★★ | [引力波发现揭示黑洞演化奥秘](https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html) | 科学家通过确认100个新的引力波（gravitational wave）信号，为理解黑洞的形成、成长及合并过程提供了重要观测证据。 | Phys.org |
+| ★★★★ | [揭示“永久化学物质”降解的隐蔽路径](https://phys.org/news/2026-12-uncovers-hidden-chemicals.html) | 科学家解析了全氟和多氟烷基物质（PFAS，即常说的“永久化学物质”）在高温下分解的复杂化学反应过程，为彻底清除这些难以降解的污染物提供了理论基础。 | Phys.org |
+| ★★★★ | [2026年全球极端高温与风暴成因解析](https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/) | 研究显示，2026年全球月平均气温突破了比工业化前水平高出2摄氏度的临界点，厄尔尼诺现象（El Niño）仅是导致此次极端天气的部分原因，揭示了全球气候系统变化的复杂性。 | Ars Technica |
 | ★★★★ | [蜜蜂精液中发现抵御寄生虫的新机制](https://www.sciencedaily.com/releases/2026/12/261217005639.htm) | 研究发现雄性蜜蜂精液中含有的酸性物质能有效抵抗导致蜜蜂大面积死亡的微孢子虫（Nosema），这一发现有助于保护授粉昆虫种群。 | ScienceDaily |
 | ★★★★ | [将二氧化碳转化为可回收塑料的新化学工艺](https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/) | 化学家开发出一种新技术，能够捕获大气中的二氧化碳并将其矿化，进而制造出可循环利用的塑料产品，为减排与资源化利用提供了新思路。 | Ars Technica |
 | ★★★ | [倾转机翼飞机性能测试平台](https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/) | NASA针对新型垂直起降（VTOL）飞机开展了倾转机翼测试，旨在填补现有设计工具在多旋翼复杂飞行配置分析中的验证空白。 | NASA |
@@ -21,7 +22,7 @@
 
 <!-- archive:start -->
 
-- [2026-12-20](digest/2026/2026-12-20.md)：2 条精选
+- [2026-12-20](digest/2026/2026-12-20.md)：3 条精选
 - [2026-12-19](digest/2026/2026-12-19.md)：6 条精选
 - [2026-12-18](digest/2026/2026-12-18.md)：8 条精选
 - [2026-12-17](digest/2026/2026-12-17.md)：8 条精选
