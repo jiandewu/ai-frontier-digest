@@ -5,13 +5,20 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 20 Dec 2026 15:17:00 -0500</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 18:49:00 -0500</lastBuildDate>
 <item>
 <title>AI发展预测：2027年将进入指数级加速期</title>
 <link>https://www.qbitai.com/2026/12/518024.html</link>
 <guid isPermaLink="false">73c90c7e7fe9</guid>
 <pubDate>Sun, 20 Dec 2026 07:47:00 -0500</pubDate>
 <description>&lt;p&gt;专家预测到2027年，AI能力将迎来十倍量级的增长，人类将根据对AI的利用程度被划分为不同阶层。这不仅是技术预测，更对个人未来职业竞争力提出了深刻预警。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-20.html"&gt;2026-12-20 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Gemini 用户聊天标题泄露风险</title>
+<link>https://paul.koeck.dev/writeups/gemini-chat-titles</link>
+<guid isPermaLink="false">a0e914825c36</guid>
+<pubDate>Sun, 20 Dec 2026 14:52:00 -0500</pubDate>
+<description>&lt;p&gt;研究人员发现一个漏洞，导致 Google Gemini 用户的历史聊天记录标题被意外公开展示，引发了对隐私保护机制的关注。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-20.html"&gt;2026-12-20 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>华为盘古大模型底层算子开源与优化</title>
@@ -21,25 +28,11 @@
 <description>&lt;p&gt;华为对昇腾处理器核心算子进行了重写与开源，最高可实现3.5倍的性能加速。这一举措标志着国产大模型正从单纯追求算力规模向软硬件深度协同的效率化方向演进。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-20.html"&gt;2026-12-20 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>如何屏蔽 Anthropic 爬虫抓取你的网站数据</title>
-<link>https://github.com/LEXUGE/robotic</link>
-<guid isPermaLink="false">293a93e68933</guid>
-<pubDate>Sun, 20 Dec 2026 07:37:00 -0500</pubDate>
-<description>&lt;p&gt;本文讨论了通过技术手段阻止 Anthropic 的 AI 爬虫抓取网站内容，反映了内容创作者对 AI 模型训练数据版权与隐私保护的日益关注。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-20.html"&gt;2026-12-20 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
 <title>为什么你不该直接支付 Claude API 费用</title>
 <link>https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</link>
 <guid isPermaLink="false">7bbd39d1de25</guid>
 <pubDate>Sat, 19 Dec 2026 17:47:00 -0500</pubDate>
 <description>&lt;p&gt;本文讨论了 Anthropic 的 Claude API 在成本与性能比上表现不佳的问题。作者通过对比 Artificial Analysis 的 Intelligence Index 指数，指出 Claude 系列模型由于在完成相同任务时消耗的 Token 数量过多，导致实际的“每任务成本”远高于竞争对手。其核心局限在于作者仅基于特定基准测试得出结论，且并未完全排除市场价格波动与模型补贴策略的影响。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-20.html"&gt;2026-12-20 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Anthropic限制开源科学研究或将加剧AI风险</title>
-<link>https://www.interconnects.ai/p/anthropics-guardrails-against-open</link>
-<guid isPermaLink="false">33e277dfbecc</guid>
-<pubDate>Sat, 19 Dec 2026 09:24:00 -0500</pubDate>
-<description>&lt;p&gt;这是Anthropic宣布对其AI预训练等前沿研究实施限制措施，旨在通过控制知识扩散来降低安全风险。该举措通过在其模型中设置监控与拦截机制，阻断用户进行模型架构、优化器等底层AI研发工作。批评者认为这种做法损害了学术开放性，通过人为垄断知识来实现安全的逻辑不仅效果有限，还可能因过度防范而阻碍行业进步。&lt;/p&gt;&lt;p&gt;★★★★★ · Interconnects · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Anthropic 宣布减缓模型研发进度以强化安全</title>
@@ -103,6 +96,13 @@
 <guid isPermaLink="false">d89c0cd582d7</guid>
 <pubDate>Thu, 17 Dec 2026 19:00:00 -0500</pubDate>
 <description>&lt;p&gt;这是 OpenAI 与 Etched 合作展示的一项技术成果，利用 AI 模型自动开发并优化针对特定硬件架构的推理内核（kernel）。通过给定文档，AI 模型能在数小时内实现接近硬件极限的性能优化，效率远超人类工程师。该能力体现了 AI 在异构计算平台下跨平台移植与性能调优的巨大潜力。&lt;/p&gt;&lt;p&gt;★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>代码审查模型的性能升级</title>
+<link>https://openai.com/business/customer-stories/qodo</link>
+<guid isPermaLink="false">d0c14dbf5a76</guid>
+<pubDate>Thu, 17 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;Qodo 是一家利用 OpenAI 最新 GPT-6 系列模型构建 AI 代码审查平台的公司，旨在解决开发速度过快导致的人工审核瓶颈。通过结合多代理架构和上下文引擎，GPT-6 不仅提升了 Bug 识别的精准度，还显著降低了 token 消耗并加快了审查速度。该方案展示了企业级 AI 如何在软件开发流程中实现更高效的治理与质量控制。&lt;/p&gt;&lt;p&gt;★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>GPT-Live-1.2 支持全双工视频交互</title>
