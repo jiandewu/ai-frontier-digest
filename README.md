@@ -14,8 +14,8 @@
 | ★★★★ | [AI驱动生物工程：从结构预测迈向功能设计](https://www.qbitai.com/2026/12/517993.html) | 探讨AI如何让生物分子设计变得像编程一样可控，这是继蛋白质结构预测后的又一次生物计算重大范式转移。 | 量子位 |
 | ★★★★ | [菲尔兹奖得主陶哲轩：AI如何改变数学研究范式](https://www.qbitai.com/2026/12/517995.html) | 数学家陶哲轩利用AI辅助研究并发表多篇论文，探讨了AI在数学推导及论文叙事方面的变革作用。 | 量子位 |
 | ★★★★ | [欧洲搜索数据共享规定引发的隐私忧虑](https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/) | Google 研究团队探讨了欧洲数据共享政策可能带来的安全隐患，强调了在合规与保护用户隐私之间取得平衡的复杂性。 | Google Research |
+| ★★★ | [如何屏蔽 Anthropic 爬虫抓取你的网站数据](https://github.com/LEXUGE/robotic) | 本文讨论了通过技术手段阻止 Anthropic 的 AI 爬虫抓取网站内容，反映了内容创作者对 AI 模型训练数据版权与隐私保护的日益关注。 | Hacker News |
 | ★★★ | [为什么你不该直接支付 Claude API 费用](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) | 本文讨论了使用 Claude API 时成本控制的策略与替代方案。对于开发者而言，了解如何优化调用成本或选择更具性价比的模型部署方式，是降低 AI 开发门槛的关键。 | Hacker News |
-| ★★★ | [MITNC-1.0协议：对模型许可与版权限制的讨论](https://github.com/the-shop/mitnc) | 探讨了关于AI模型的新型许可协议，旨在解决开源协议在处理AI版权及商业限制时的法律边界模糊问题。 | Hacker News |
 | ★★★ | [基于 Etched 芯片的高效推理优化](https://openai.com/index/faster-inference-with-etched) | 通过针对 Etched 硬件深度优化 Kimi-K3 内核，OpenAI 成功提升了模型推理速度，实现了接近理论性能峰值的运行效率。 | OpenAI |
 | ★★★ | [代码审查模型的性能升级](https://openai.com/business/customer-stories/qodo) | Qodo 报告称 GPT-5.6 显著提升了代码审查速度并降低了 Token（AI 处理的文本单位）消耗，而 GPT-6 则有效提高了用户对漏洞修复建议的采纳率。 | OpenAI |
 
@@ -25,7 +25,7 @@
 
 <!-- archive:start -->
 
-- [2026-12-20](digest/2026/2026-12-20.md)：1 条精选
+- [2026-12-20](digest/2026/2026-12-20.md)：2 条精选
 - [2026-12-19](digest/2026/2026-12-19.md)：10 条精选
 - [2026-12-18](digest/2026/2026-12-18.md)：10 条精选
 - [2026-12-17](digest/2026/2026-12-17.md)：10 条精选
