@@ -8,16 +8,16 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
-| ★★★★★ | [Anthropic限制开源科学研究或将加剧AI风险](https://www.interconnects.ai/p/anthropics-guardrails-against-open) | 文章批评了Anthropic设置护栏以限制开放科学研究的做法，指出AI安全性问题无法仅靠一家公司闭门造车解决，限制公开研究反而可能增加系统性风险。 | Interconnects |
-| ★★★★★ | [循环Transformer架构与开源权重模型现状](https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4) | 探讨了循环Transformer（Looped Transformers）架构的新进展，以及Qwen4模型在DGX Spark算力平台上的表现，分析了当前高性能开源模型与闭源模型间的差距。 | Ahead of AI |
-| ★★★★★ | [GPT-Live-1.2 支持全双工视频交互](https://openai.com/index/introducing-gpt-live-1-2) | OpenAI 发布新功能，使模型能够实时“看到”并回应视频信息，实现了更接近真人的多模态交互体验。 | OpenAI |
 | ★★★★★ | [Anthropic 宣布减缓模型研发进度以强化安全](https://www.anthropic.com/news/expanding-safeguards-ai-research) | 为确保安全性，Anthropic 决定限制对其下一代模型 Opus 的预训练研究，并放慢 Claude 模型系列的研发迭代速度。 | Anthropic |
+| ★★★★ | [循环Transformer架构与开源权重模型现状](https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4) | 探讨了循环Transformer（Looped Transformers）架构的新进展，以及Qwen4模型在DGX Spark算力平台上的表现，分析了当前高性能开源模型与闭源模型间的差距。 | Ahead of AI |
 | ★★★★ | [OpenAI、Google与Thinking Machines发布实时交互AI](https://latent.space/p/ainews-gpt-live-1-2/) | OpenAI、Google和Thinking Machines在三天内接连推出实时语音交互模型（Duplex AI），展现了AI在低延迟、高响应交互领域的最新成果。 | Latent Space |
 | ★★★★ | [AI驱动生物工程：从结构预测迈向功能设计](https://www.qbitai.com/2026/12/517993.html) | 探讨AI如何让生物分子设计变得像编程一样可控，这是继蛋白质结构预测后的又一次生物计算重大范式转移。 | 量子位 |
 | ★★★★ | [菲尔兹奖得主陶哲轩：AI如何改变数学研究范式](https://www.qbitai.com/2026/12/517995.html) | 数学家陶哲轩利用AI辅助研究并发表多篇论文，探讨了AI在数学推导及论文叙事方面的变革作用。 | 量子位 |
 | ★★★★ | [欧洲搜索数据共享规定引发的隐私忧虑](https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/) | Google 研究团队探讨了欧洲数据共享政策可能带来的安全隐患，强调了在合规与保护用户隐私之间取得平衡的复杂性。 | Google Research |
-| ★★★★ | [利用 Gemini 发现数学证明](https://research.google/blog/mathematical-proof-discovery-with-gemini/) | Google Research 展示了 AI 在数学定理证明领域的辅助能力，展示了模型在严谨逻辑推理任务上的潜力。 | Google Research |
-| ★★★★ | [AI 进展过快是一种错觉吗？](https://www.understandingai.org/p/the-rapid-pace-of-ai-progress-is) | 文章探讨了 AI 模型在长周期任务上的表现，指出其能力的进步并非全方位覆盖，对理解 AI 发展的真实边界有重要参考意义。 | Understanding AI |
+| ★★★ | [为什么你不该直接支付 Claude API 费用](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) | 本文讨论了使用 Claude API 时成本控制的策略与替代方案。对于开发者而言，了解如何优化调用成本或选择更具性价比的模型部署方式，是降低 AI 开发门槛的关键。 | Hacker News |
+| ★★★ | [MITNC-1.0协议：对模型许可与版权限制的讨论](https://github.com/the-shop/mitnc) | 探讨了关于AI模型的新型许可协议，旨在解决开源协议在处理AI版权及商业限制时的法律边界模糊问题。 | Hacker News |
+| ★★★ | [基于 Etched 芯片的高效推理优化](https://openai.com/index/faster-inference-with-etched) | 通过针对 Etched 硬件深度优化 Kimi-K3 内核，OpenAI 成功提升了模型推理速度，实现了接近理论性能峰值的运行效率。 | OpenAI |
+| ★★★ | [代码审查模型的性能升级](https://openai.com/business/customer-stories/qodo) | Qodo 报告称 GPT-5.6 显著提升了代码审查速度并降低了 Token（AI 处理的文本单位）消耗，而 GPT-6 则有效提高了用户对漏洞修复建议的采纳率。 | OpenAI |
 
 <!-- latest:end -->
 
@@ -25,18 +25,17 @@
 
 <!-- archive:start -->
 
+- [2026-12-20](digest/2026/2026-12-20.md)：1 条精选
 - [2026-12-19](digest/2026/2026-12-19.md)：10 条精选
 - [2026-12-18](digest/2026/2026-12-18.md)：10 条精选
 - [2026-12-17](digest/2026/2026-12-17.md)：10 条精选
 - [2026-12-16](digest/2026/2026-12-16.md)：10 条精选
 - [2026-12-15](digest/2026/2026-12-15.md)：10 条精选
 - [2026-12-14](digest/2026/2026-12-14.md)：7 条精选
-- [2026-12-13](digest/2026/2026-12-13.md)：6 条精选
 - [2026-W50（12-07 至 12-13）](digest/2026/2026-W50.md)：10 条精选
 - [2026-W49（11-30 至 12-06）](digest/2026/2026-W49.md)：10 条精选
 - [2026-W48（11-23 至 11-29）](digest/2026/2026-W48.md)：10 条精选
 - [2026-W47（11-16 至 11-22）](digest/2026/2026-W47.md)：10 条精选
-- [2026-W46（11-09 至 11-15）](digest/2026/2026-W46.md)：10 条精选
 - [2026-11](digest/2026/2026-11.md)
 - [2026-10](digest/2026/2026-10.md)
 

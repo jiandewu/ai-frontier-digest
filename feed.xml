@@ -5,20 +5,13 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 19 Dec 2026 14:57:00 -0500</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 00:37:00 -0500</lastBuildDate>
 <item>
-<title>Anthropic限制开源科学研究或将加剧AI风险</title>
-<link>https://www.interconnects.ai/p/anthropics-guardrails-against-open</link>
-<guid isPermaLink="false">33e277dfbecc</guid>
-<pubDate>Sat, 19 Dec 2026 09:24:00 -0500</pubDate>
-<description>&lt;p&gt;这是Anthropic宣布对其AI预训练等前沿研究实施限制措施，旨在通过控制知识扩散来降低安全风险。该举措通过在其模型中设置监控与拦截机制，阻断用户进行模型架构、优化器等底层AI研发工作。批评者认为这种做法损害了学术开放性，通过人为垄断知识来实现安全的逻辑不仅效果有限，还可能因过度防范而阻碍行业进步。&lt;/p&gt;&lt;p&gt;★★★★★ · Interconnects · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>循环Transformer架构与开源权重模型现状</title>
-<link>https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4</link>
-<guid isPermaLink="false">2c0895affed9</guid>
-<pubDate>Sat, 19 Dec 2026 07:51:00 -0500</pubDate>
-<description>&lt;p&gt;这是一份总结2026年第四季度AI架构趋势的概览，重点介绍了多种新型大语言模型及架构演进。当前模型设计正从传统的全注意力机制（Full Attention）向混合注意力机制（Hybrid Attention）转型，以降低长文本处理的计算与显存成本。这种架构上的精简对于支持大规模长文档处理及Agent应用具有重要意义，反映了提升模型效率的行业趋势。&lt;/p&gt;&lt;p&gt;★★★★★ · Ahead of AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>为什么你不该直接支付 Claude API 费用</title>
+<link>https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</link>
+<guid isPermaLink="false">7bbd39d1de25</guid>
+<pubDate>Sat, 19 Dec 2026 17:47:00 -0500</pubDate>
+<description>&lt;p&gt;本文讨论了使用 Claude API 时成本控制的策略与替代方案。对于开发者而言，了解如何优化调用成本或选择更具性价比的模型部署方式，是降低 AI 开发门槛的关键。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-20.html"&gt;2026-12-20 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Anthropic 宣布减缓模型研发进度以强化安全</title>
@@ -26,6 +19,13 @@
 <guid isPermaLink="false">1e81f7a864f1</guid>
 <pubDate>Thu, 17 Dec 2026 19:00:00 -0500</pubDate>
 <description>&lt;p&gt;Anthropic 宣布对其 AI 模型 Claude 的使用实施新限制，以防止科研人员利用 AI 自动发现能加速大模型开发的算法（Compute Multipliers）。他们通过在模型中设置“障碍”并调整训练方式，降低了 AI 在模型架构、优化器等方面的研究能力，旨在减缓技术突飞猛进带来的不可控风险及国家间竞争。这种做法在保护安全的同时，也限制了用户进行某些高级 AI 研发任务。&lt;/p&gt;&lt;p&gt;★★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>循环Transformer架构与开源权重模型现状</title>
+<link>https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4</link>
+<guid isPermaLink="false">2c0895affed9</guid>
+<pubDate>Sat, 19 Dec 2026 07:51:00 -0500</pubDate>
+<description>&lt;p&gt;这是一份总结2026年第四季度AI架构趋势的概览，重点介绍了多种新型大语言模型及架构演进。当前模型设计正从传统的全注意力机制（Full Attention）向混合注意力机制（Hybrid Attention）转型，以降低长文本处理的计算与显存成本。这种架构上的精简对于支持大规模长文档处理及Agent应用具有重要意义，反映了提升模型效率的行业趋势。&lt;/p&gt;&lt;p&gt;★★★★ · Ahead of AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>OpenAI、Google与Thinking Machines发布实时交互AI</title>
@@ -39,14 +39,14 @@
 <link>https://www.qbitai.com/2026/12/517993.html</link>
 <guid isPermaLink="false">d053a94b63fd</guid>
 <pubDate>Fri, 18 Dec 2026 19:48:00 -0500</pubDate>
-<description>&lt;p&gt;探讨AI如何让生物分子设计变得像编程一样可控，这是继蛋白质结构预测后的又一次生物计算重大范式转移。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是分子之心展示的AI在生物工程领域的应用进展，利用人工智能实现从蛋白质结构预测到分子从头设计的跨越。该技术通过结合多模态大模型、量子力学计算及高精度复合物结构预测工具，大幅缩减了药物研发中的实验筛选规模，显著提升了成功率。其局限在于部分复杂工业场景下仍需更专用的高精度模型支撑，且目前主要面向特定功能分子的定向设计。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>菲尔兹奖得主陶哲轩：AI如何改变数学研究范式</title>
 <link>https://www.qbitai.com/2026/12/517995.html</link>
 <guid isPermaLink="false">6266b9df85f2</guid>
 <pubDate>Fri, 18 Dec 2026 19:44:00 -0500</pubDate>
-<description>&lt;p&gt;数学家陶哲轩利用AI辅助研究并发表多篇论文，探讨了AI在数学推导及论文叙事方面的变革作用。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一则关于数学界利用AI辅助科研的新闻，菲尔兹奖得主Manjul Bhargava等学者通过Claude等工具完成了数论领域的复杂证明。AI通过处理繁琐的计数论证与公式推导大幅提升了效率，但证明过程往往缺乏直观的逻辑动机。这种趋势促使数学家开始投入大量精力进行“叙事性解释”，而arXiv等平台也面临AI海量成果带来的学术传播挑战。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>欧洲搜索数据共享规定引发的隐私忧虑</title>
@@ -60,7 +60,7 @@
 <link>https://github.com/the-shop/mitnc</link>
 <guid isPermaLink="false">d608a5b0482f</guid>
 <pubDate>Sat, 19 Dec 2026 11:14:00 -0500</pubDate>
-<description>&lt;p&gt;探讨了关于AI模型的新型许可协议，旨在解决开源协议在处理AI版权及商业限制时的法律边界模糊问题。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一种新型开源协议MITNC-1.0，它在类MIT协议的宽松授权基础上，明确排除了Anthropic公司及其相关产品对代码与数据的抓取和使用权。此协议的出现是为了抗议Anthropic限制公众进行LLM预训练研究的策略，反映了开发者在AI研发资源开放性上的立场博弈。由于该协议含有针对特定主体的歧视性条款，它不符合OSI定义的开源标准，属于“源可用”协议。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>单卡 RTX 3090 运行大模型的推理优化实践</title>
@@ -77,18 +77,18 @@
 <description>&lt;p&gt;这是 OpenAI 与 Etched 合作展示的一项技术成果，利用 AI 模型自动开发并优化针对特定硬件架构的推理内核（kernel）。通过给定文档，AI 模型能在数小时内实现接近硬件极限的性能优化，效率远超人类工程师。该能力体现了 AI 在异构计算平台下跨平台移植与性能调优的巨大潜力。&lt;/p&gt;&lt;p&gt;★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
+<title>代码审查模型的性能升级</title>
+<link>https://openai.com/business/customer-stories/qodo</link>
+<guid isPermaLink="false">d0c14dbf5a76</guid>
+<pubDate>Thu, 17 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;Qodo 是一家利用 OpenAI 最新 GPT-6 系列模型构建 AI 代码审查平台的公司，旨在解决开发速度过快导致的人工审核瓶颈。通过结合多代理架构和上下文引擎，GPT-6 不仅提升了 Bug 识别的精准度，还显著降低了 token 消耗并加快了审查速度。该方案展示了企业级 AI 如何在软件开发流程中实现更高效的治理与质量控制。&lt;/p&gt;&lt;p&gt;★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>GPT-Live-1.2 支持全双工视频交互</title>
 <link>https://openai.com/index/introducing-gpt-live-1-2</link>
 <guid isPermaLink="false">3aeade938fba</guid>
 <pubDate>Fri, 18 Dec 2026 03:00:00 -0500</pubDate>
 <description>&lt;p&gt;GPT-Live-1.2 是支持全双工实时音视频交互的语音模型，能够同时进行听、说、看。它通过在语音架构中引入实时视频处理能力，实现对摄像头画面或手机屏幕内容的即时分析与响应。该模型在处理复杂任务如硬件调试和实时翻译时更具自然感与互动性，但对多模态环境下的处理逻辑及推理性能提出了更高要求。&lt;/p&gt;&lt;p&gt;★★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Anthropic Claude Conjectures 项目：斥资一亿美元探索 AI 生成的科学假设</title>
-<link>https://latent.space/p/ainews-claude-conjectures/</link>
-<guid isPermaLink="false">1222a7e2b195</guid>
-<pubDate>Thu, 17 Dec 2026 22:39:00 -0500</pubDate>
-<description>&lt;p&gt;Claude Conjectures 是 Anthropic 发布的生物学科研假设库，旨在通过 AI 从海量基因组数据中挖掘科学发现。该项目利用 AI 智能体（Agents）从 230 万条研究线索中筛选出 270 个具有潜力的假设，并为此提供最高 1 亿美元的资助鼓励科研人员进行实验验证。此举旨在通过“众包”验证方式加速生物医学研究，但其局限在于目前的实验成功率尚不明确，且依赖人工复核的科研模式仍面临挑战。&lt;/p&gt;&lt;p&gt;★★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>利用 Gemini 发现数学证明</title>
@@ -112,18 +112,18 @@
 <description>&lt;p&gt;这份研究调查了 OpenAI 研究人员在日常工作中对 AI 智能体决策的监管情况。研究发现，随着智能体越来越多地介入实验设计等关键决策，研究人员虽然能保持监督，但在理解和追溯智能体行为细节方面存在挑战，且自我评估可能并不准确。该发现强调了在 AI 深度参与科学研究的过程中，保持人类对系统决策理解力的必要性。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
+<title>Anthropic Claude Conjectures 项目：斥资一亿美元探索 AI 生成的科学假设</title>
+<link>https://latent.space/p/ainews-claude-conjectures/</link>
+<guid isPermaLink="false">1222a7e2b195</guid>
+<pubDate>Thu, 17 Dec 2026 22:39:00 -0500</pubDate>
+<description>&lt;p&gt;Claude Conjectures 是 Anthropic 发布的生物学科研假设库，旨在通过 AI 从海量基因组数据中挖掘科学发现。该项目利用 AI 智能体（Agents）从 230 万条研究线索中筛选出 270 个具有潜力的假设，并为此提供最高 1 亿美元的资助鼓励科研人员进行实验验证。此举旨在通过“众包”验证方式加速生物医学研究，但其局限在于目前的实验成功率尚不明确，且依赖人工复核的科研模式仍面临挑战。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>AASIST4：更强大的语音深度伪造检测技术</title>
 <link>https://huggingface.co/papers/2612.23279</link>
 <guid isPermaLink="false">97588228d67a</guid>
 <pubDate>Thu, 17 Dec 2026 19:00:00 -0500</pubDate>
 <description>&lt;p&gt;AASIST4 是一款针对语音深度伪造的通用型检测模型，采用了深度图神经网络与 W2V-BERT 2.0 架构。它在涵盖 40 多种语言的庞大数据集上进行训练，在多项公开测试中展现了卓越的泛化能力，能够有效识别来自不同生成器和通道的音频。该研究表明，高质量的训练数据对于提升检测器的抗噪性和跨领域表现至关重要。&lt;/p&gt;&lt;p&gt;★★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Qwen4 高效智能体编码适配器</title>
-<link>https://huggingface.co/blog/qwen4-harness-adapters</link>
-<guid isPermaLink="false">2bce7c1a0227</guid>
-<pubDate>Thu, 17 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;该项目介绍了针对 Qwen4 模型开发的一种新型 harness adapter，利用 LoRA 技术实现了在多种“推理努力程度”（reasoning level）下的高效编码表现。通过在代理 harness 中引入强化学习训练，该适配器能够让模型在不同任务需求下智能调整资源消耗。其核心价值在于实现了一套权重适配器即可应对从低到高不同等级的复杂编程任务。&lt;/p&gt;&lt;p&gt;★★★★ · Hugging Face · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Databricks 开源 Unity Ontology，争夺 AI 上下文层</title>
@@ -145,6 +145,13 @@
 <guid isPermaLink="false">5a77f8cdd42c</guid>
 <pubDate>Fri, 18 Dec 2026 11:15:00 -0500</pubDate>
 <description>&lt;p&gt;Rattle 是一种类似于 Rust 的依赖类型编程语言，专为高性能通用程序的端到端形式化验证而设计。它通过在编译器中集成 AnTT 证明助手，确保软件从代码到机器码的逻辑正确性，并以此来处理 LLM 自动生成代码可能带来的安全性问题。该技术尚处于研究预览阶段，其复杂性与对环境假设的严格要求是当前应用的主要门槛。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>MiniMax 发布金融领域 AI 测试标准</title>
+<link>https://www.qbitai.com/2026/12/517972.html</link>
+<guid isPermaLink="false">cb926cb8e6fe</guid>
+<pubDate>Fri, 18 Dec 2026 08:33:00 -0500</pubDate>
+<description>&lt;p&gt;MiniMax 发布了名为 Finance Last Exam (FLE) 的金融领域 AI 基准测试，由数十位顶级金融从业者参与设计以确保考题的实战价值。测试引入了“一票否决”机制，发现即使是顶尖的前沿模型在面对真实工作流任务时表现也并不理想，暴露了 AI 在机械执行与专业逻辑判断之间的巨大鸿沟。该举措旨在通过建立高标准的行业“度量衡”，推动 AI 模型在垂直深水区任务上的性能进化。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI智能体工程的现状与反思</title>
@@ -796,48 +803,6 @@
 <guid isPermaLink="false">27d5b9900f1a</guid>
 <pubDate>Sun, 06 Dec 2026 19:00:00 -0500</pubDate>
 <description>&lt;p&gt;这是一项针对定量社会科学家使用 AI 编码智能体 (coding agents) 的随机对照试验，旨在评估其对研究生产力的影响。研究发现，虽然使用 Claude Code 的研究人员在数据清理和分析等任务中活跃度更高，且付费意愿增强，但在研究产出质量和论文发表数量上与对照组相比并未见显著差异。这表明目前的 AI 工具虽能辅助技术性工作，但未能解决研究过程中数据获取与内容撰写等更深层的瓶颈问题。&lt;/p&gt;&lt;p&gt;★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-07.html"&gt;2026-12-07 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>NeurIPS 2026 前瞻：alphaXiv 精选年度百篇顶会论文</title>
-<link>https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/</link>
-<guid isPermaLink="false">4889ad4e5a3e</guid>
-<pubDate>Sun, 06 Dec 2026 00:37:00 -0500</pubDate>
-<description>&lt;p&gt;这是alphaXiv团队评选出的2026年度AI领域前100篇论文清单。他们通过分析阅读量并结合科研人员反馈，覆盖了智能体推理、模型微调、推理优化及多模态等前沿进展。该清单旨在帮助研究者和开发者在海量论文中筛选出真正具有学术与工程价值的研究工作。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI 系统工程的必要性</title>
-<link>https://latent.space/p/aisys/</link>
-<guid isPermaLink="false">0065d752cf56</guid>
-<pubDate>Sun, 06 Dec 2026 16:52:00 -0500</pubDate>
-<description>&lt;p&gt;本文探讨了AI系统工程在当前落地应用中面临的挑战，认为简单的技术堆砌已不足以推动大规模生产力提升。作者提出了“四大约束”（智能、效率、上下文、吞吐量）的思维模型，借鉴经典系统工程中的约束理论来识别并解决瓶颈。这对于理解如何从实验性项目转向高可靠、可规模化的AI系统架构具有参考意义。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>大模型产品的界面设计“坏味道”与避坑指南</title>
-<link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
-<guid isPermaLink="false">ee15c5b8f713</guid>
-<pubDate>Sun, 06 Dec 2026 08:36:00 -0500</pubDate>
-<description>&lt;p&gt;这是一份关于识别和避免AI生成界面（UI）设计中“异味”的指南，旨在解决大模型倾向于生成华而不实、过度修饰界面的问题。这些“异味”源于大模型对训练数据中流行设计趋势的统计学模仿，以及RLHF（人类反馈强化学习）带来的过度讨好倾向。文章建议开发者应当以用户功能需求为核心，去除无意义的动效、装饰性元素和冗余的提示信息，以建立更简洁、高效的交互体验。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>微软亚洲研究院推出开源Agent框架</title>
-<link>https://www.qbitai.com/2026/12/515599.html</link>
-<guid isPermaLink="false">d2969712c869</guid>
-<pubDate>Sat, 05 Dec 2026 23:13:00 -0500</pubDate>
-<description>&lt;p&gt;Freehand是一款由MSRA等机构推出的开源Agent框架，主打极简设计以克服传统框架中繁琐的人工预设。它通过向大模型仅提供Shell终端、自主管理的记忆文件及简短说明，让模型具备更强的自主决策能力。实验表明，该方案在大模型任务中显著提升了效率并降低了推理成本，但在较弱模型上仍显现出对人工规则的依赖。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI 操控无人机的实战实验</title>
-<link>https://oleksgorpynich.com/blog/claude-drone</link>
-<guid isPermaLink="false">4067f4c7924d</guid>
-<pubDate>Sat, 05 Dec 2026 18:13:00 -0500</pubDate>
-<description>&lt;p&gt;这是一项利用Claude控制廉价无人机执行搜索任务的实验，旨在验证大模型作为无人机“空中智能”的可行性。通过将视觉流转化为深度图像及安全检查机制（Harness），系统能引导无人机定位特定目标。尽管目前面临较高的处理延迟，该实验展示了通用AI在复杂物理环境自主操控任务中的潜力。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>首尔城市模拟器2：智能化的城市仿真系统</title>
-<link>https://huggingface.co/papers/2612.05086</link>
-<guid isPermaLink="false">d553d0b8be39</guid>
-<pubDate>Thu, 03 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;Seoul World Model 2 (SWM2) 是一个具备智能体特征的城市模拟系统，能够根据自然语言查询自动规划最佳观测高度与相机路径。它通过处理地理空间数据并整合街景与航拍影像，实现了城市动态场景的高质量视频合成。相比前代版本，SWM2显著提升了模拟的精准度与场景动态的一致性。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-06.html"&gt;2026-12-06 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
