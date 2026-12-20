@@ -6,6 +6,13 @@
 <description>每天一篇值得读原文的英文长文，附中文导读。</description>
 <language>zh-CN</language>
 <item>
+<title>自动驾驶实验室：材料发现的革命性进化</title>
+<link>https://jiande.is-a.si/ai-frontier-digest/longread/2026/2026-12-20.html</link>
+<guid isPermaLink="false">longread-2026-12-20</guid>
+<pubDate>Sun, 20 Dec 2026 07:00:00 -0500</pubDate>
+<description>&lt;p&gt;传统材料学研究往往耗时漫长，例如锂离子电池从构思到商业化耗时超 20 年，这在气候变化应对中显得过于缓慢。本文介绍了“自动驾驶实验室（Self-Driving Labs）”的兴起——一种将机器人技术与人工智能（AI）深度结合的闭环研发系统。与仅承担繁琐重复劳动的传统自动化设备不同，自动驾驶实验室能根据预设目标自主提出假设、设计实验、执行分析并规划下一轮实验。文章通过 Atinary Technologies 优化氢甲酰化（hydroformylation）催化剂、Radical AI 研发抗氧化耐高温高熵合金（high-entropy alloys）以及 Dunia Innovations 改进电解槽催化墨水等案例，展示了其在研发周期和效率上的代际提升。虽然目前仍面临数据匮乏（尤其是缺乏“负面结果”数据）和多步合成复杂性等挑战，但这类实验室已能在短时间内完成人类科学家数年才能完成的工作量，甚至通过 AI 的主动学习发现人类未曾设想的材料方案。&lt;/p&gt;&lt;p&gt;Nautilus · &lt;a href="https://nautil.us/self-driving-labs-will-revolutionize-how-new-materials-are-discovered-1287766/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>犯罪现场的新型“隐形证人”：环境DNA能否成为刑侦利器？</title>
 <link>https://jiande.is-a.si/ai-frontier-digest/longread/2026/2026-12-19.html</link>
 <guid isPermaLink="false">longread-2026-12-19</guid>
@@ -207,13 +214,6 @@
 <guid isPermaLink="false">longread-2026-11-19</guid>
 <pubDate>Thu, 19 Nov 2026 07:00:00 -0500</pubDate>
 <description>&lt;p&gt;本文探讨了19世纪物理学家詹姆斯·克拉克·麦克斯韦（James Clerk Maxwell）提出的著名思想实验——麦克斯韦妖（Maxwell's Demon）。面对热力学第二定律（second law of thermodynamics）所暗示的宇宙“热寂（heat death）”，身为虔诚基督徒的麦克斯韦试图寻找物理定律中的漏洞来维护信仰与人类自由意志。他设想了一个能够追踪并分离高速与低速分子的微小智能实体，从而反转热量流动。尽管热力学第二定律并未被真正打破，但这一思想实验在几代科学家的推演下焕发出新的生机。例如，物理学家利奥·西拉德（Leo Szilard）将其重构为机器，罗尔夫·兰道尔（Rolf Landauer）从信息论（information theory）角度指出擦拭存储信息时会产生能量消耗与熵（entropy）增加。此外，东京大学Shoichi Toyabe团队在2010年通过实验成功利用关于微珠位置的信息将其转化为能量。量子力学中的纠缠态（entangled state）也为理解热力学提供了新的视角。麦克斯韦妖不仅没有被抛弃，反而深刻揭示了能量与信息之间的内在联系，并对现代计算、人工智能数据中心的能效以及生命如何对抗熵增产生了深远影响。&lt;/p&gt;&lt;p&gt;Nautilus · &lt;a href="https://nautil.us/the-everlasting-life-of-maxwells-demon-1286802/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>小麦：人类文明的驯化者与被驯化者</title>
-<link>https://jiande.is-a.si/ai-frontier-digest/longread/2026/2026-11-18.html</link>
-<guid isPermaLink="false">longread-2026-11-18</guid>
-<pubDate>Wed, 18 Nov 2026 07:00:00 -0500</pubDate>
-<description>&lt;p&gt;小麦的历史就是人类文明的历史。这篇文章探讨了小麦从新月沃地（Fertile Crescent）的野生草本植物，到成为全球五分之一热量来源的演化之路。作者指出，这一过程并非单纯的自然演化，而是人类在千万年间通过有意或无意的选择，对小麦性状进行重塑的产物。从最初通过人工筛选“非落粒性（nonshattering）”基因，到后来通过杂交引入新的基因组以增强抗逆性与面筋（gluten）含量，人类不断改变着小麦的生物学特性，使其彻底依赖农业活动生存。文章重点解析了Norman Borlaug在“绿色革命（Green Revolution）”中利用高通量杂交与矮秆品种提升产量的关键贡献，并探讨了现代基因组选择（genomic selection）技术如何将育种从经验科学推向精准预测，从而支撑起庞大的人口增长。&lt;/p&gt;&lt;p&gt;Asterisk · &lt;a href="https://asteriskmag.com/issues/16/marginal-grains"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
