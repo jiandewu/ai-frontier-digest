@@ -6,9 +6,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-17",
-   "value": 7196.6,
-   "previous": 6974.08,
+   "date": "2026-12-18",
+   "value": 7301.33,
+   "previous": 7196.6,
    "source": "https://fred.stlouisfed.org/series/SP500"
   },
   {
@@ -28,9 +28,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-17",
-   "value": 45209.81,
-   "previous": 44770.85,
+   "date": "2026-12-20",
+   "value": 45782.76,
+   "previous": 46402.85,
    "source": "https://fred.stlouisfed.org/series/CBBTCUSD"
   },
   {
@@ -39,9 +39,9 @@
    "unit": "",
    "decimals": 4,
    "change": "abs",
-   "date": "2026-12-11",
-   "value": 6.6808,
-   "previous": 6.6781,
+   "date": "2026-12-18",
+   "value": 6.703,
+   "previous": 6.7052,
    "source": "https://fred.stlouisfed.org/series/DEXCHUS"
   },
   {
@@ -62,7 +62,7 @@
    "decimals": 0,
    "change": "pct",
    "date": "2026-12-21",
-   "value": 3667.0,
+   "value": 3633.0,
    "previous": 3677.9,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-21",
-   "value": 3624.26,
-   "previous": 3619.74,
+   "date": "2026-12-18",
+   "value": 3619.74,
+   "previous": 3616.04,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -95,19 +95,19 @@
  "news": [
   {
    "section": "科学",
-   "number": "2摄氏度",
-   "label": "全球月平均气温突破的临界点",
-   "title": "2026年全球极端高温与风暴成因解析",
-   "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
+   "number": "8,025次",
+   "label": "通过机器学习识别出的微震次数",
+   "title": "机器学习识别出波多黎各附近的大量微震",
+   "link": "https://phys.org/news/2026-12-machine-thousands-previously-undetected-earthquakes.html"
   },
   {
    "section": "美股",
    "number": "190亿美元",
-   "label": "Anthropic纳入纳斯达克引发的买盘规模",
+   "label": "Anthropic入选纳指引发的被动买盘规模",
    "title": "Anthropic纳入纳斯达克100指数，引发190亿美元指数基金买盘",
    "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-20.html#news-3"
   }
  ],
- "newsKey": "ai-eac6358bcb59,ai-eeec5d9c8556,market-2026-12-20-1,market-2026-12-20-2,market-2026-12-20-3,market-2026-12-20-4,market-2026-12-20-5,science-15f7027ef01a,science-7bd352c1bdcf,science-ec175094bdd6",
- "updated": "2026-12-21T07:34:42+00:00"
+ "newsKey": "ai-161319e6b534,ai-6c6bf9729b70,ai-9705c15bfffb,ai-d7185ea5b9e1,ai-eac6358bcb59,ai-eeec5d9c8556,market-2026-12-20-1,market-2026-12-20-2,market-2026-12-20-3,market-2026-12-20-4,market-2026-12-20-5,science-1c40985d0542,science-2df3d688fc44,science-60a6087441d6,science-714ff81ab752,science-866465beedc6,science-8cc5b0eae482,science-cd26634db525,science-f4526aca14eb",
+ "updated": "2026-12-21T21:46:24+00:00"
 }
