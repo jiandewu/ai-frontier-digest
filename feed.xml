@@ -5,20 +5,48 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 21 Dec 2026 01:17:00 -0500</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 13:11:00 -0500</lastBuildDate>
+<item>
+<title>OpenAI 推出 Voyager 计划</title>
+<link>https://openai.com/index/voyager</link>
+<guid isPermaLink="false">6c6bf9729b70</guid>
+<pubDate>Mon, 21 Dec 2026 09:00:00 -0500</pubDate>
+<description>&lt;p&gt;OpenAI 发起 Voyager 计划，旨在为企业和研究人员提供前沿 AI 能力，以解决行业中长期存在的复杂难题。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-21.html"&gt;2026-12-21 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>GPT-Ada 助力物理学研究突破</title>
+<link>https://openai.com/index/gpt-ada-physics</link>
+<guid isPermaLink="false">161319e6b534</guid>
+<pubDate>Mon, 21 Dec 2026 01:00:00 -0500</pubDate>
+<description>&lt;p&gt;物理学家利用 GPT-Ada 模型在模拟加速宇宙膨胀和实时模拟标准模型（描述基本粒子的物理理论）方面取得了重要研究进展。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-21.html"&gt;2026-12-21 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Anthropic 限制使用 Claude 进行模型预训练</title>
 <link>https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</link>
 <guid isPermaLink="false">eeec5d9c8556</guid>
 <pubDate>Sun, 20 Dec 2026 20:30:00 -0500</pubDate>
-<description>&lt;p&gt;Anthropic 宣布禁止利用 Claude 模型的数据用于预训练新的 AI 模型，旨在规范模型训练生态。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-21.html"&gt;2026-12-21 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是 Anthropic 公司采取的一项安全举措，限制其 Claude 模型协助研究人员进行新 AI 模型的预训练工作。此举旨在防止 AI 技术因被用于改进算法或开发架构而失控，从而降低产生危险模型的风险。批评者则担心此举会阻碍合法的科研进展并导致行业权力过度集中。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-21.html"&gt;2026-12-21 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Anthropic 的 AI 合规治理愿景</title>
 <link>https://danclark.org/blog/anthropic-verified-ai-guardrails</link>
 <guid isPermaLink="false">eac6358bcb59</guid>
 <pubDate>Sun, 20 Dec 2026 19:41:00 -0500</pubDate>
-<description>&lt;p&gt;探讨了 Anthropic 试图推动通过法律手段强制执行 AI 护栏（即安全限制），并利用密码学进行验证的战略布局。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-21.html"&gt;2026-12-21 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic 正在推动一套由法律、独立审计和密码学技术共同构成的 AI 安全治理体系。通过名为 FlashProve 的零知识证明技术，该公司试图在不泄露模型内部架构的前提下，证明 AI 系统已通过必要的安全合规检查。此举旨在将抽象的安全承诺转化为可验证的技术标准，从而为未来的 AI 立法监管提供抓手。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-21.html"&gt;2026-12-21 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>从提示词到行动：Isaac Sim 中的智能体控制</title>
+<link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
+<guid isPermaLink="false">d7185ea5b9e1</guid>
+<pubDate>Mon, 21 Dec 2026 12:08:00 -0500</pubDate>
+<description>&lt;p&gt;介绍了如何利用 AI 智能体（Agent）在 NVIDIA Isaac Sim 仿真环境中控制机器人，实现从文本指令到物理操作的自动化。&lt;/p&gt;&lt;p&gt;★★★ · Hugging Face · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-21.html"&gt;2026-12-21 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Y Combinator 如何为 AI 重塑自我</title>
+<link>https://latent.space/p/yc-ai/</link>
+<guid isPermaLink="false">9705c15bfffb</guid>
+<pubDate>Mon, 21 Dec 2026 11:00:00 -0500</pubDate>
+<description>&lt;p&gt;YC 合伙人 Jared Friedman 分享了这家顶尖孵化器如何从内部转型，全面拥抱“AI 原生”初创公司，以及 AI 编程技术如何改变创业生态。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-21.html"&gt;2026-12-21 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI发展预测：2027年将进入指数级加速期</title>
@@ -32,7 +60,7 @@
 <link>https://paul.koeck.dev/writeups/gemini-chat-titles</link>
 <guid isPermaLink="false">a0e914825c36</guid>
 <pubDate>Sun, 20 Dec 2026 14:52:00 -0500</pubDate>
-<description>&lt;p&gt;研究人员发现一个漏洞，导致 Google Gemini 用户的历史聊天记录标题被意外公开展示，引发了对隐私保护机制的关注。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-20.html"&gt;2026-12-20 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一项关于 Google Gemini 服务的安全漏洞分析，研究者发现未授权用户可通过特定请求直接获取他人对话的标题。漏洞源于 Google 用于实时更新任务状态的 Punctual 服务，其权限检查未能正确过滤掉公共数据流中的用户敏感信息。尽管该漏洞无法查看对话内容全文，但暴露了用户隐私设置在实时数据订阅机制中的实现缺陷。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-20.html"&gt;2026-12-20 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>华为盘古大模型底层算子开源与优化</title>
