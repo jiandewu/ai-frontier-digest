@@ -61,9 +61,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-18",
-   "value": 3677.9,
-   "previous": 3734.6,
+   "date": "2026-12-21",
+   "value": 3667.0,
+   "previous": 3677.9,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
   },
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-18",
-   "value": 3619.74,
-   "previous": 3616.04,
+   "date": "2026-12-21",
+   "value": 3624.26,
+   "previous": 3619.74,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -85,10 +85,10 @@
    "unit": "",
    "decimals": 0,
    "change": "abs",
-   "date": "2026-12-18",
-   "value": 553,
-   "previous": 413,
-   "detail": "cs.AI 129 · cs.CL 89 · cs.CV 178 · cs.LG 157",
+   "date": "2026-12-21",
+   "value": 471,
+   "previous": 553,
+   "detail": "cs.AI 105 · cs.CL 67 · cs.CV 156 · cs.LG 143",
    "source": "https://arxiv.org/list/cs.AI/new"
   }
  ],
@@ -96,18 +96,18 @@
   {
    "section": "科学",
    "number": "2摄氏度",
-   "label": "全球月平均气温突破的工业化前水平临界点",
+   "label": "全球月平均气温突破的临界点",
    "title": "2026年全球极端高温与风暴成因解析",
    "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
   },
   {
    "section": "美股",
-   "number": "2%",
-   "label": "高盛下调后的2027年美国经济增长预期",
-   "title": "高盛因AI投资不确定性及高利率下调2027年美国经济增长预期至2%",
-   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-19.html#news-2"
+   "number": "190亿美元",
+   "label": "Anthropic纳入纳斯达克引发的买盘规模",
+   "title": "Anthropic纳入纳斯达克100指数，引发190亿美元指数基金买盘",
+   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-20.html#news-3"
   }
  ],
- "newsKey": "ai-293a93e68933,ai-7bbd39d1de25,market-2026-12-19-1,market-2026-12-19-2,market-2026-12-19-3,market-2026-12-19-4,market-2026-12-19-5,science-7865f26d00f8,science-7bd352c1bdcf,science-ec175094bdd6",
- "updated": "2026-12-20T17:53:14+00:00"
+ "newsKey": "ai-eac6358bcb59,ai-eeec5d9c8556,market-2026-12-20-1,market-2026-12-20-2,market-2026-12-20-3,market-2026-12-20-4,market-2026-12-20-5,science-15f7027ef01a,science-7bd352c1bdcf,science-ec175094bdd6",
+ "updated": "2026-12-21T07:34:42+00:00"
 }
