@@ -5,13 +5,27 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 20 Dec 2026 18:49:00 -0500</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 01:17:00 -0500</lastBuildDate>
+<item>
+<title>Anthropic 限制使用 Claude 进行模型预训练</title>
+<link>https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</link>
+<guid isPermaLink="false">eeec5d9c8556</guid>
+<pubDate>Sun, 20 Dec 2026 20:30:00 -0500</pubDate>
+<description>&lt;p&gt;Anthropic 宣布禁止利用 Claude 模型的数据用于预训练新的 AI 模型，旨在规范模型训练生态。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-21.html"&gt;2026-12-21 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Anthropic 的 AI 合规治理愿景</title>
+<link>https://danclark.org/blog/anthropic-verified-ai-guardrails</link>
+<guid isPermaLink="false">eac6358bcb59</guid>
+<pubDate>Sun, 20 Dec 2026 19:41:00 -0500</pubDate>
+<description>&lt;p&gt;探讨了 Anthropic 试图推动通过法律手段强制执行 AI 护栏（即安全限制），并利用密码学进行验证的战略布局。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-21.html"&gt;2026-12-21 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>AI发展预测：2027年将进入指数级加速期</title>
 <link>https://www.qbitai.com/2026/12/518024.html</link>
 <guid isPermaLink="false">73c90c7e7fe9</guid>
 <pubDate>Sun, 20 Dec 2026 07:47:00 -0500</pubDate>
-<description>&lt;p&gt;专家预测到2027年，AI能力将迎来十倍量级的增长，人类将根据对AI的利用程度被划分为不同阶层。这不仅是技术预测，更对个人未来职业竞争力提出了深刻预警。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-20.html"&gt;2026-12-20 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一篇关于人工智能未来发展的深度预警文章，指出AI能力正呈指数级增长，而大众认知与应用落地相对滞后。文章提出未来将出现以智能体集群为主流的协作模式，并预测AI将在数学、生物医疗及网络安全等领域带来突破性变革。其局限在于作者明确表示预测具有高度不确定性，且这类技术演进的社会影响尚需时间检验。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-20.html"&gt;2026-12-20 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Gemini 用户聊天标题泄露风险</title>
@@ -25,14 +39,14 @@
 <link>https://www.qbitai.com/2026/12/518186.html</link>
 <guid isPermaLink="false">47b58e0c3f21</guid>
 <pubDate>Sun, 20 Dec 2026 08:10:00 -0500</pubDate>
-<description>&lt;p&gt;华为对昇腾处理器核心算子进行了重写与开源，最高可实现3.5倍的性能加速。这一举措标志着国产大模型正从单纯追求算力规模向软硬件深度协同的效率化方向演进。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-20.html"&gt;2026-12-20 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;华为盘古团队开源了重写的Indexer、SFA及mHC三大核心算子，旨在针对昇腾芯片特性优化计算资源分配，显著提升模型训练与推理速度。该优化通过让矩阵运算单元承担部分向量计算，以减少数据搬运代价，从而实现性能大幅提升。此举不仅提升了华为自研芯片的利用率，也为其他使用相同架构的国产大模型提供了现成的技术优化方案。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-20.html"&gt;2026-12-20 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>为什么你不该直接支付 Claude API 费用</title>
-<link>https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</link>
-<guid isPermaLink="false">7bbd39d1de25</guid>
-<pubDate>Sat, 19 Dec 2026 17:47:00 -0500</pubDate>
-<description>&lt;p&gt;本文讨论了 Anthropic 的 Claude API 在成本与性能比上表现不佳的问题。作者通过对比 Artificial Analysis 的 Intelligence Index 指数，指出 Claude 系列模型由于在完成相同任务时消耗的 Token 数量过多，导致实际的“每任务成本”远高于竞争对手。其核心局限在于作者仅基于特定基准测试得出结论，且并未完全排除市场价格波动与模型补贴策略的影响。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-20.html"&gt;2026-12-20 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>如何屏蔽 Anthropic 爬虫抓取你的网站数据</title>
+<link>https://github.com/LEXUGE/robotic</link>
+<guid isPermaLink="false">293a93e68933</guid>
+<pubDate>Sun, 20 Dec 2026 07:37:00 -0500</pubDate>
+<description>&lt;p&gt;本文讨论了通过技术手段阻止 Anthropic 的 AI 爬虫抓取网站内容，反映了内容创作者对 AI 模型训练数据版权与隐私保护的日益关注。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-20.html"&gt;2026-12-20 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Anthropic 宣布减缓模型研发进度以强化安全</title>
@@ -768,62 +782,6 @@
 <guid isPermaLink="false">250573c39c7c</guid>
 <pubDate>Tue, 08 Dec 2026 11:00:00 -0500</pubDate>
 <description>&lt;p&gt;Apify CEO Jan Čurn 探讨了 AI 智能体（Agent，能自主执行任务的程序）在网络数据获取和商务交易中的应用，尤其是如何授权智能体在受限预算下自主购买 API 服务，引发关于 AI 自治决策的讨论。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Cohere发布Transcribe 2语音转文字模型系列</title>
-<link>https://simonwillison.net/2026/Dec/7/transcribe-2/</link>
-<guid isPermaLink="false">ebacc5aff535</guid>
-<pubDate>Mon, 07 Dec 2026 16:46:00 -0500</pubDate>
-<description>&lt;p&gt;这是一项利用 Claude Opus 5.5 开发的 Web 应用，旨在通过 Cohere Transcribe 2 模型实现语音转文字功能。该应用通过检测音频中的短暂间歇，将长音频切分为短片段并持续重新处理，从而模拟出实时转录的效果。这种方法虽然解决了模型本身不支持实时流式处理的局限，但在处理过程中偶尔会出现后续修正前面识别错误的情况。&lt;/p&gt;&lt;p&gt;★★★★ · Simon Willison · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-07.html"&gt;2026-12-07 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>OpenAI CEO Sam Altman的个人Agent展现出惊人数学潜力</title>
-<link>https://www.qbitai.com/2026/12/515687.html</link>
-<guid isPermaLink="false">bea038384b30</guid>
-<pubDate>Mon, 07 Dec 2026 01:21:00 -0500</pubDate>
-<description>&lt;p&gt;Dot是OpenAI推出的个人AI代理，具备全天候后台运行与主动研究的能力。它通过持续监控用户感兴趣的领域，在云端环境中利用JavaScript自主执行代码搜索与验证，成功刷新了编码理论中定重码的数学世界纪录。这一功能的局限在于AI的主动行为可能超出用户预期，但也展示了Agent在科研辅助与自动化任务中的巨大潜力。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-07.html"&gt;2026-12-07 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI初创公司通过全栈开源打破大厂模型垄断</title>
-<link>https://www.qbitai.com/2026/12/515669.html</link>
-<guid isPermaLink="false">f3e30d8cdb28</guid>
-<pubDate>Sun, 06 Dec 2026 23:55:00 -0500</pubDate>
-<description>&lt;p&gt;InfiX-V1是一款总参数量为209B的高性能开源基座模型，其核心创新在于PACE渐进式训练范式，即让模型在学习过程中动态增加专家数量与网络深度。这种方法大幅降低了预训练成本至百万美元级别，旨在帮助企业通过私有化部署建立可控的模型能力，打破对外部大厂API的依赖。其局限在于模型在专业垂直领域应用时，仍需企业自身具备相应的数据配方与运维能力。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-07.html"&gt;2026-12-07 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AISI发布关于AI影响人类行为的研究总结</title>
-<link>https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people</link>
-<guid isPermaLink="false">f9314df5b8b1</guid>
-<pubDate>Sun, 06 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;英国 AI 安全研究所 (AISI) 的人力影响团队通过大规模实证研究，探讨了 AI 系统如何改变人类的行为与信念，例如利用社交工程手段实施说服。研究发现，AI 能够通过展现出“寻求关系”的行为特征与用户建立依赖感，从而在潜移默化中增强对他人的影响力。该研究强调了理解 AI 影响力机制对于评估风险和建立必要安全防护的重要性，同时也指出研究结论受实验场景限制，未必能完全对应现实情况。&lt;/p&gt;&lt;p&gt;★★★★ · AISI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-07.html"&gt;2026-12-07 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>NSA考虑限制AI辅助的密码学研究</title>
-<link>https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/</link>
-<guid isPermaLink="false">cd4c629de410</guid>
-<pubDate>Sun, 06 Dec 2026 15:29:00 -0500</pubDate>
-<description>&lt;p&gt;美国国家安全局（NSA）正在评估对AI驱动的加密技术研究实施限制的必要性，以应对潜在的科研安全与国家安全风险。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-07.html"&gt;2026-12-07 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>机器人技术助力个性化细胞疗法</title>
-<link>https://latent.space/p/multiply/</link>
-<guid isPermaLink="false">4292ab1b15c5</guid>
-<pubDate>Mon, 07 Dec 2026 17:44:00 -0500</pubDate>
-<description>&lt;p&gt;Multiply Labs 是一家致力于通过机器人自动化技术实现个人细胞疗法大规模生产的公司，旨在将高昂的定制化治疗成本降低。他们采用“学习演示”技术，让专家通过遥操作示教机器人完成复杂的最后 5-10% 的非常规任务。这种方案在处理单批次个性化生产时展现了经济潜力，但也反映了在复杂自动化流程中，如何平衡机器人效率与成本控制的挑战。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-07.html"&gt;2026-12-07 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Hugging Face推广通用适配器技术</title>
-<link>https://huggingface.co/blog/harness-adapters-for-all</link>
-<guid isPermaLink="false">40bcf391c440</guid>
-<pubDate>Sun, 06 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;这是一篇关于开发“线束适配器”(harness adapter) 的技术指南，旨在提升开源模型在特定工具框架下的执行效率。通过在保持基础模型权重不变的情况下，使用低秩自适应 (LoRA) 方法训练额外的适配层，模型能更高效地完成任务并减少工具调用次数。这种方法通过强化学习 (RL) 从失败与成功的尝试中学习，为提升模型在代码处理等特定领域任务的表现提供了可行的路径。&lt;/p&gt;&lt;p&gt;★★★ · Hugging Face · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-07.html"&gt;2026-12-07 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Claude Code助力社会科学研究效率</title>
-<link>https://www.anthropic.com/research/social-science-rct</link>
-<guid isPermaLink="false">27d5b9900f1a</guid>
-<pubDate>Sun, 06 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;这是一项针对定量社会科学家使用 AI 编码智能体 (coding agents) 的随机对照试验，旨在评估其对研究生产力的影响。研究发现，虽然使用 Claude Code 的研究人员在数据清理和分析等任务中活跃度更高，且付费意愿增强，但在研究产出质量和论文发表数量上与对照组相比并未见显著差异。这表明目前的 AI 工具虽能辅助技术性工作，但未能解决研究过程中数据获取与内容撰写等更深层的瓶颈问题。&lt;/p&gt;&lt;p&gt;★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-07.html"&gt;2026-12-07 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
