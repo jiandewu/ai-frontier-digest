@@ -6,9 +6,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-18",
-   "value": 7301.33,
-   "previous": 7196.6,
+   "date": "2026-12-21",
+   "value": 7349.16,
+   "previous": 7301.33,
    "source": "https://fred.stlouisfed.org/series/SP500"
   },
   {
@@ -50,9 +50,9 @@
    "unit": "$",
    "decimals": 2,
    "change": "abs",
-   "date": "2026-12-14",
-   "value": 3.393,
-   "previous": 3.464,
+   "date": "2026-12-21",
+   "value": 3.324,
+   "previous": 3.393,
    "source": "https://fred.stlouisfed.org/series/GASREGW"
   },
   {
@@ -62,7 +62,7 @@
    "decimals": 0,
    "change": "pct",
    "date": "2026-12-22",
-   "value": 3614.6,
+   "value": 3613.6,
    "previous": 3635.9,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-22",
-   "value": 3603.06,
-   "previous": 3624.26,
+   "date": "2026-12-21",
+   "value": 3624.26,
+   "previous": 3619.74,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -85,36 +85,36 @@
    "unit": "",
    "decimals": 0,
    "change": "abs",
-   "date": "2026-12-21",
-   "value": 471,
-   "previous": 553,
-   "detail": "cs.AI 105 · cs.CL 67 · cs.CV 156 · cs.LG 143",
+   "date": "2026-12-22",
+   "value": 1099,
+   "previous": 471,
+   "detail": "cs.AI 220 · cs.CL 146 · cs.CV 411 · cs.LG 322",
    "source": "https://arxiv.org/list/cs.AI/new"
   }
  ],
  "news": [
   {
    "section": "AI",
-   "number": "4B",
-   "label": "紫东太初具身智能模型的参数规模",
-   "title": "紫东太初开源4B具身智能模型",
-   "link": "https://www.qbitai.com/2026/12/518393.html"
+   "number": "10 倍",
+   "label": "Claude模型成本降低的幅度",
+   "title": "Claude 5.6 发布及模型成本大幅下降",
+   "link": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
   },
   {
    "section": "科学",
-   "number": "8,025",
-   "label": "机器学习在波多黎各附近探测到的微震次数",
-   "title": "机器学习识别出波多黎各附近的大量微震",
-   "link": "https://phys.org/news/2026-12-machine-thousands-previously-undetected-earthquakes.html"
+   "number": "1.6亿美元",
+   "label": "NASA授予的月球载荷项目合同金额",
+   "title": "NASA签署合同推进月球基地建设",
+   "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
   },
   {
    "section": "美股",
    "number": "5%",
-   "label": "10年期美债收益率突破的重要心理关口",
+   "label": "10年期美债收益率突破的心理关口",
    "title": "10年期美债收益率重返5%关口，假期前市场聚焦通胀数据",
    "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-21.html#news-1"
   }
  ],
- "newsKey": "ai-161319e6b534,ai-1a45ab573308,ai-35e85e644809,ai-4b2b099dde59,ai-6c6bf9729b70,ai-9705c15bfffb,ai-b6808cbbb626,ai-b76a88aec480,ai-d7185ea5b9e1,ai-eac6358bcb59,market-2026-12-21-1,market-2026-12-21-2,market-2026-12-21-3,market-2026-12-21-4,market-2026-12-21-5,science-1c40985d0542,science-2df3d688fc44,science-60a6087441d6,science-714ff81ab752,science-866465beedc6,science-8cc5b0eae482,science-cd26634db525,science-f4526aca14eb",
- "updated": "2026-12-22T07:43:14+00:00"
+ "newsKey": "ai-05b4320b4b5f,ai-1d334f1fc6a5,ai-2a8327019bf9,ai-2bc4f3e01458,ai-3a7f556b6628,ai-47ee5c7a801b,ai-7f4587aef4ed,ai-aeb6ccc70b9b,ai-c0efd3bb69fc,ai-d79d153617dc,market-2026-12-21-1,market-2026-12-21-2,market-2026-12-21-3,market-2026-12-21-4,market-2026-12-21-5,science-1bdb05b9283c,science-1c3ece059fde,science-307acb7401a7,science-518b52d197ee,science-5b236d599932,science-64c5b826da71,science-96eebf0ff2b8,science-a69bacb4238e",
+ "updated": "2026-12-22T19:58:32+00:00"
 }
