@@ -6,6 +6,12 @@
 
 <!-- latest:start -->
 
+### [Sergey Levine：通用机器人技术将在 2027 年迎来突破吗？](2026/2026-12-22-3a7f556b.md)
+
+Dwarkesh Podcast · 2026-12-22 · Sergey Levine – Will we unlock general-purpose robotics in 2027?
+
+本期节目，Dwarkesh Patel 邀请了 UC Berkeley 教授、Physical Intelligence 联合创始人 Sergey Levine。作为强化学习（Reinforcement Learning, RL）领域的先驱，Levine 深入探讨了机器人技术的发展路径。他认为，当前机器人领域的最大瓶颈在于缺乏类似于大语言模型所拥有的“常识”和“先验知识”。过去在“手臂农场”（Arm Farm）进行的实验表明，单纯的随机探索无法解决复杂任务，而将基础模型（Foundation Models）的语义理解能力引入机器人控制，是提升其鲁棒性（Robustness）的关键。Levine 认为，机器人无法像软件开发那样通过“刷题”实现跃升，它们必须通过在真实物理世界中的实际交互来学习，因为物理反馈不仅不可预测，且缺乏像编程那样自动化的海量数据。他对比了机器人与软件自动化的差异，指出短期内机器人将更多地渗透至数据中心布线等高价值工业场景，而非全面进入消费级家用领域。此外，他提出了关于“任务周期”的评价指标，并探讨了机器人如何像个人电脑一样，从“大型专用机”演变为嵌入在冰箱、生活设备中无处不在的辅助工具。最后，他反思了深度强化学习在 LLM 领域取得的巨大成功，认为这是得益于其在特定受控环境下的良好建模与优化。
+
 ### [AI 代理与银行业的未来：从数据孤岛到实时智能](2026/2026-12-17-03f5a0ec.md)
 
 Practical AI · 2026-12-17 · 约 51 分钟 · An AI Agent Walks Into a Bank…
@@ -30,18 +36,13 @@ Dwarkesh Podcast · 2026-12-02 · Anthropic & OpenAI should release their secret
 
 本期节目探讨了人工智能实验室在递归自我改进（Recursive Self-Improvement，简称 RSI）方面的节奏控制问题。嘉宾分析了 Anthropic 的 Dario Amodei 关于设立等待期的提议，并提出了一个关键修正案：AI 实验室在利用刚训练好的模型开发更强后续模型之前，必须将其对外公开发布至少一定天数。文字稿指出，随着智能爆炸（Intelligence Explosion）的加速，内部模型与外部公开模型之间的差距可能越来越大，而现实世界是目前检验模型对齐（Alignment）的唯一途径。如果不进行外部部署，公众将无法真正意识到超级智能的风险。此外，强制公开部署有助于防止权力过度集中在少数领先的 AI 公司手中，避免形成一家独大的巨型垄断企业，同时也能通过保障失败者的使用权来降低竞赛的赌注。嘉宾建议，各大实验室和立法者不应阻碍公开部署，而应将其视为确保人工智能安全与普惠的关键一环。
 
-### [AI 崛起的前夜：研究者如何看待超级智能的临界点](2026/2026-11-27-ee98a806.md)
-
-Dwarkesh Podcast · 2026-11-27 · AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil
-
-本期节目由播客主 Dwarkesh Patel 主持，邀请了 Google DeepMind 的研究员 Ege Erdil 和 AI Futures Project 的作者 Daniel Kokotajlo，共同探讨人工智能的发展现状与未来风险。两人虽对人工智能持谨慎态度，但就“智能大爆发（Intelligence Explosion）”发生的时间节点及紧迫性存在分歧。Daniel 认为 2027 年左右可能实现 AI 研发过程的完全自动化，导致超级智能出现，风险极高；Ege 则认为这种可能性的概率相对较低，且倾向于将 AI 视为一种像人类后代般的演进，而非必然的入侵者。嘉宾们深入讨论了“软件生成的奇点（Software-only Singularity）”、当前 AI 模型的对齐（Alignment）挑战、研发过程中的透明度与安全性，以及为什么目前全球对这项技术的潜在社会冲击缺乏理性的公共讨论。此外，节目还涉及了 AI 在经济领域的实际能力与局限、对中国在 AI 竞赛中角色的看法，以及对未来几年 AI 进展的预测。
-
 <!-- latest:end -->
 
 ## 往期
 
 <!-- archive:start -->
 
+- 2026-11-27：[AI 崛起的前夜：研究者如何看待超级智能的临界点](2026/2026-11-27-ee98a806.md)（Dwarkesh Podcast）
 - 2026-11-26：[后人类时代的生存：当人工智能重塑文明](2026/2026-11-26-7adef1ab.md)（Practical AI）
 - 2026-11-24：[递归自我改进与超级智能的辩论：Dwarkesh Patel 的回应](2026/2026-11-24-943d9ed1.md)（Dwarkesh Podcast）
 - 2026-11-19：[构建以人为本的AI：银行场景下的实践与思考](2026/2026-11-19-103349f9.md)（Practical AI）

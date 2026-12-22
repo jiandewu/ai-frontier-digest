@@ -5,7 +5,14 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/podcast/</link>
 <description>英文播客的中文导读：嘉宾是谁、聊了什么、值不值得听。</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 17 Dec 2026 13:04:00 -0500</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 14:39:00 -0500</lastBuildDate>
+<item>
+<title>Sergey Levine：通用机器人技术将在 2027 年迎来突破吗？</title>
+<link>https://jiande.is-a.si/ai-frontier-digest/podcast/2026/2026-12-22-3a7f556b.html</link>
+<guid isPermaLink="false">podcast-3a7f556b6628</guid>
+<pubDate>Tue, 22 Dec 2026 14:39:00 -0500</pubDate>
+<description>&lt;p&gt;本期节目，Dwarkesh Patel 邀请了 UC Berkeley 教授、Physical Intelligence 联合创始人 Sergey Levine。作为强化学习（Reinforcement Learning, RL）领域的先驱，Levine 深入探讨了机器人技术的发展路径。他认为，当前机器人领域的最大瓶颈在于缺乏类似于大语言模型所拥有的“常识”和“先验知识”。过去在“手臂农场”（Arm Farm）进行的实验表明，单纯的随机探索无法解决复杂任务，而将基础模型（Foundation Models）的语义理解能力引入机器人控制，是提升其鲁棒性（Robustness）的关键。Levine 认为，机器人无法像软件开发那样通过“刷题”实现跃升，它们必须通过在真实物理世界中的实际交互来学习，因为物理反馈不仅不可预测，且缺乏像编程那样自动化的海量数据。他对比了机器人与软件自动化的差异，指出短期内机器人将更多地渗透至数据中心布线等高价值工业场景，而非全面进入消费级家用领域。此外，他提出了关于“任务周期”的评价指标，并探讨了机器人如何像个人电脑一样，从“大型专用机”演变为嵌入在冰箱、生活设备中无处不在的辅助工具。最后，他反思了深度强化学习在 LLM 领域取得的巨大成功，认为这是得益于其在特定受控环境下的良好建模与优化。&lt;/p&gt;&lt;p&gt;Dwarkesh Podcast · 2026-12-22 · &lt;a href="https://www.dwarkesh.com/p/sergey-levine-2"&gt;收听原节目&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>AI 代理与银行业的未来：从数据孤岛到实时智能</title>
 <link>https://jiande.is-a.si/ai-frontier-digest/podcast/2026/2026-12-17-03f5a0ec.html</link>
