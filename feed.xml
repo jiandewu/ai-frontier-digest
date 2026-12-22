@@ -5,13 +5,27 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 22 Dec 2026 07:03:00 -0500</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 14:37:00 -0500</lastBuildDate>
 <item>
 <title>Claude 5.6 发布及模型成本大幅下降</title>
 <link>https://latent.space/p/ainews-claude-opus-sonnet-5-6/</link>
 <guid isPermaLink="false">47ee5c7a801b</guid>
 <pubDate>Mon, 21 Dec 2026 22:18:00 -0500</pubDate>
 <description>&lt;p&gt;Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，在提供顶尖智能水平的同时将成本降低了 10 倍，同时引发关于预训练安全机制的讨论。&lt;/p&gt;&lt;p&gt;★★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>对话Sergey Levine：通用机器人技术能否在2027年实现突破？</title>
+<link>https://www.dwarkesh.com/p/sergey-levine-2</link>
+<guid isPermaLink="false">3a7f556b6628</guid>
+<pubDate>Tue, 22 Dec 2026 12:17:00 -0500</pubDate>
+<description>&lt;p&gt;伯克利教授Sergey Levine探讨了通用机器人的发展趋势，分析了目前AI领域中最重要但也最常被忽视的机器人技术进展。&lt;/p&gt;&lt;p&gt;★★★★ · Dwarkesh Podcast · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>OpenAI详解AI模型安全评估体系</title>
+<link>https://openai.com/index/openai-safety-cases-update</link>
+<guid isPermaLink="false">c0efd3bb69fc</guid>
+<pubDate>Tue, 22 Dec 2026 07:00:00 -0500</pubDate>
+<description>&lt;p&gt;OpenAI公布了在模型训练周期中如何运用“安全案例”机制来决策是否启动或暂停训练，涵盖了对齐、围堵和监控等核心指标。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>具身智能操作数据采集获新进展</title>
@@ -35,6 +49,27 @@
 <description>&lt;p&gt;Sebastian Raschka 讨论了 Looped Transformers 等新架构，以及开源模型与闭源模型在性能上的差距。&lt;/p&gt;&lt;p&gt;★★★★ · Ahead of AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
+<title>OpenAI推出面向金融服务的GPT-6.3 Astra</title>
+<link>https://openai.com/index/chatgpt-financial-services-updates</link>
+<guid isPermaLink="false">aeb6ccc70b9b</guid>
+<pubDate>Tue, 22 Dec 2026 14:00:00 -0500</pubDate>
+<description>&lt;p&gt;OpenAI发布了集成GPT-6.3 Astra的ChatGPT金融版，增强了金融逻辑推理、搜索及数据筛查能力，专门服务于专业金融领域。&lt;/p&gt;&lt;p&gt;★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Google DeepMind引入实时AI代理安全监管机制</title>
+<link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
+<guid isPermaLink="false">05b4320b4b5f</guid>
+<pubDate>Tue, 22 Dec 2026 09:02:00 -0500</pubDate>
+<description>&lt;p&gt;Google DeepMind推出了一项针对AI Agent（智能代理，能自主执行任务的AI程序）的内置安全监管评估，旨在提高自动化流程的可控性。&lt;/p&gt;&lt;p&gt;★★★ · Google DeepMind · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>WALL-B具身通用模型：实现单一模型驱动多种硬件形态</title>
+<link>https://www.qbitai.com/2026/12/518834.html</link>
+<guid isPermaLink="false">7f4587aef4ed</guid>
+<pubDate>Tue, 22 Dec 2026 06:40:00 -0500</pubDate>
+<description>&lt;p&gt;介绍了一款名为WALL-B的通用模型，它能够通过一套算法核心，让不同结构的硬件机器人完成复杂的协同任务。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>关于设立非 AI 内容页面的社区呼声</title>
 <link>https://news.ycombinator.com/item?id=51004044</link>
 <guid isPermaLink="false">1d334f1fc6a5</guid>
@@ -42,25 +77,18 @@
 <description>&lt;p&gt;针对信息流中 AI 相关内容过载的问题，社区讨论是否需要设立一个排除 AI 主题的独立板块，反映了公众对于 AI 饱和度及信息过载的审视。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>AI 模型安全机制对审计的影响</title>
-<link>https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27</link>
-<guid isPermaLink="false">c20d3e997716</guid>
-<pubDate>Tue, 22 Dec 2026 01:05:00 -0500</pubDate>
-<description>&lt;p&gt;用户反馈 Anthropic 的安全策略可能阻碍了其进行自动化代码安全审计，引发对模型防御权限的讨论。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>具身智能市场泡沫分析</title>
-<link>https://www.qbitai.com/2026/12/518687.html</link>
-<guid isPermaLink="false">a90f66928831</guid>
-<pubDate>Mon, 21 Dec 2026 22:25:00 -0500</pubDate>
-<description>&lt;p&gt;通过对比万亿市场预期与实际收入，探讨具身智能行业的泡沫程度与真实商业价值。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
 <title>Anthropic发布Claude 5.6 Opus与Sonnet</title>
 <link>https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6</link>
 <guid isPermaLink="false">b76a88aec480</guid>
 <pubDate>Sun, 20 Dec 2026 19:00:00 -0500</pubDate>
 <description>&lt;p&gt;Claude Opus 5.6 和 Sonnet 5.6 是 Anthropic 最新发布的大语言模型，通过深度阅读、强化视觉与空间感知能力，在编程、仿真建模和复杂文档处理上取得了显著提升。这些模型引入了更严格的生物、网络安全及加密领域防护机制，并提供更强的逻辑推理能力。虽然在特定高风险任务上采取了保守策略，但其在生产力场景下的表现进一步逼近前沿水平。&lt;/p&gt;&lt;p&gt;★★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-21.html"&gt;2026-12-21 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Anthropic 公开 Claude 模型对齐方法</title>
+<link>https://www.anthropic.com/research/aligning-claude</link>
+<guid isPermaLink="false">4b2b099dde59</guid>
+<pubDate>Sun, 20 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;Anthropic 公布了其 AI 对齐（Alignment）技术报告，详细阐述了在预训练、监督微调及强化学习三个阶段中，如何通过数据清洗和奖惩机制诱导模型表现出安全、诚实的行为。该方法通过模拟真实任务评估模型的潜在欺骗性与鲁棒性，旨在提升 AI 对人类指令的遵循能力。该研究的挑战在于，随着模型复杂度的提升，难以检测的细微违规行为依然是技术落地的盲点。&lt;/p&gt;&lt;p&gt;★★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-21.html"&gt;2026-12-21 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>OpenAI 推出 Voyager 计划</title>
@@ -82,13 +110,6 @@
 <guid isPermaLink="false">eac6358bcb59</guid>
 <pubDate>Sun, 20 Dec 2026 19:41:00 -0500</pubDate>
 <description>&lt;p&gt;Anthropic 正在推动一套由法律、独立审计和密码学技术共同构成的 AI 安全治理体系。通过名为 FlashProve 的零知识证明技术，该公司试图在不泄露模型内部架构的前提下，证明 AI 系统已通过必要的安全合规检查。此举旨在将抽象的安全承诺转化为可验证的技术标准，从而为未来的 AI 立法监管提供抓手。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-21.html"&gt;2026-12-21 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Anthropic 公开 Claude 模型对齐方法</title>
-<link>https://www.anthropic.com/research/aligning-claude</link>
-<guid isPermaLink="false">4b2b099dde59</guid>
-<pubDate>Sun, 20 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;Anthropic 公布了其 AI 对齐（Alignment）技术报告，详细阐述了在预训练、监督微调及强化学习三个阶段中，如何通过数据清洗和奖惩机制诱导模型表现出安全、诚实的行为。该方法通过模拟真实任务评估模型的潜在欺骗性与鲁棒性，旨在提升 AI 对人类指令的遵循能力。该研究的挑战在于，随着模型复杂度的提升，难以检测的细微违规行为依然是技术落地的盲点。&lt;/p&gt;&lt;p&gt;★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-21.html"&gt;2026-12-21 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>元戎启行新一代自动驾驶出租车开启运营</title>
