@@ -5,13 +5,62 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 21 Dec 2026 21:23:00 -0500</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 07:03:00 -0500</lastBuildDate>
+<item>
+<title>Claude 5.6 发布及模型成本大幅下降</title>
+<link>https://latent.space/p/ainews-claude-opus-sonnet-5-6/</link>
+<guid isPermaLink="false">47ee5c7a801b</guid>
+<pubDate>Mon, 21 Dec 2026 22:18:00 -0500</pubDate>
+<description>&lt;p&gt;Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，在提供顶尖智能水平的同时将成本降低了 10 倍，同时引发关于预训练安全机制的讨论。&lt;/p&gt;&lt;p&gt;★★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>具身智能操作数据采集获新进展</title>
+<link>https://www.qbitai.com/2026/12/518786.html</link>
+<guid isPermaLink="false">d79d153617dc</guid>
+<pubDate>Tue, 22 Dec 2026 01:31:00 -0500</pubDate>
+<description>&lt;p&gt;通过多相机裸手捕获技术，无需佩戴手套即可采集大规模灵巧操作数据，助力具身智能（将 AI 赋予物理实体）训练。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI 时代还有必要学习编程吗？</title>
+<link>https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42</link>
+<guid isPermaLink="false">2bc4f3e01458</guid>
+<pubDate>Mon, 21 Dec 2026 18:10:00 -0500</pubDate>
+<description>&lt;p&gt;探讨在推理模型（Reasoning Model）强大的背景下，人类掌握编程技能的必要性和价值取向。&lt;/p&gt;&lt;p&gt;★★★★ · Ahead of AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Looped Transformers 技术与开源模型差距</title>
+<link>https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3</link>
+<guid isPermaLink="false">2a8327019bf9</guid>
+<pubDate>Mon, 21 Dec 2026 17:53:00 -0500</pubDate>
+<description>&lt;p&gt;Sebastian Raschka 讨论了 Looped Transformers 等新架构，以及开源模型与闭源模型在性能上的差距。&lt;/p&gt;&lt;p&gt;★★★★ · Ahead of AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>关于设立非 AI 内容页面的社区呼声</title>
+<link>https://news.ycombinator.com/item?id=51004044</link>
+<guid isPermaLink="false">1d334f1fc6a5</guid>
+<pubDate>Tue, 22 Dec 2026 04:36:00 -0500</pubDate>
+<description>&lt;p&gt;针对信息流中 AI 相关内容过载的问题，社区讨论是否需要设立一个排除 AI 主题的独立板块，反映了公众对于 AI 饱和度及信息过载的审视。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI 模型安全机制对审计的影响</title>
+<link>https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27</link>
+<guid isPermaLink="false">c20d3e997716</guid>
+<pubDate>Tue, 22 Dec 2026 01:05:00 -0500</pubDate>
+<description>&lt;p&gt;用户反馈 Anthropic 的安全策略可能阻碍了其进行自动化代码安全审计，引发对模型防御权限的讨论。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>具身智能市场泡沫分析</title>
+<link>https://www.qbitai.com/2026/12/518687.html</link>
+<guid isPermaLink="false">a90f66928831</guid>
+<pubDate>Mon, 21 Dec 2026 22:25:00 -0500</pubDate>
+<description>&lt;p&gt;通过对比万亿市场预期与实际收入，探讨具身智能行业的泡沫程度与真实商业价值。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Anthropic发布Claude 5.6 Opus与Sonnet</title>
 <link>https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6</link>
 <guid isPermaLink="false">b76a88aec480</guid>
 <pubDate>Sun, 20 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;官方发布Claude 5.6系列，强调了其在编程分析、视觉处理和复杂任务交互方面的能力跃迁。&lt;/p&gt;&lt;p&gt;★★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-21.html"&gt;2026-12-21 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Claude Opus 5.6 和 Sonnet 5.6 是 Anthropic 最新发布的大语言模型，通过深度阅读、强化视觉与空间感知能力，在编程、仿真建模和复杂文档处理上取得了显著提升。这些模型引入了更严格的生物、网络安全及加密领域防护机制，并提供更强的逻辑推理能力。虽然在特定高风险任务上采取了保守策略，但其在生产力场景下的表现进一步逼近前沿水平。&lt;/p&gt;&lt;p&gt;★★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-21.html"&gt;2026-12-21 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>OpenAI 推出 Voyager 计划</title>
@@ -39,28 +88,28 @@
 <link>https://www.anthropic.com/research/aligning-claude</link>
 <guid isPermaLink="false">4b2b099dde59</guid>
 <pubDate>Sun, 20 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;Anthropic 发布两份技术报告，详细阐述了其如何通过对齐（Alignment，即确保 AI 的行为符合人类价值观和意图）训练方法及评估体系来约束 Claude 的行为。这份透明化资料对理解大模型安全性保障机制具有重要参考意义。&lt;/p&gt;&lt;p&gt;★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-21.html"&gt;2026-12-21 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>开发者社区对 Anthropic 的激烈反弹</title>
-<link>https://verne.sh/goodbye-anthropic/</link>
-<guid isPermaLink="false">35e85e644809</guid>
-<pubDate>Sun, 20 Dec 2026 18:50:00 -0500</pubDate>
-<description>&lt;p&gt;这是一篇关于用户因不满 Anthropic 的平台治理策略而选择弃用的个人陈述。作者因该企业对模型使用范围及交互内容的控制行为感到反感，决定终止所有订阅并删除相关数据。该评论反映了部分用户对 AI 公司在内容管控与研发方向上的自主权存在深度疑虑，强调了用户对 AI 使用自由的重视。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-21.html"&gt;2026-12-21 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Anthropic 公布了其 AI 对齐（Alignment）技术报告，详细阐述了在预训练、监督微调及强化学习三个阶段中，如何通过数据清洗和奖惩机制诱导模型表现出安全、诚实的行为。该方法通过模拟真实任务评估模型的潜在欺骗性与鲁棒性，旨在提升 AI 对人类指令的遵循能力。该研究的挑战在于，随着模型复杂度的提升，难以检测的细微违规行为依然是技术落地的盲点。&lt;/p&gt;&lt;p&gt;★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-21.html"&gt;2026-12-21 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>元戎启行新一代自动驾驶出租车开启运营</title>
 <link>https://www.qbitai.com/2026/12/518584.html</link>
 <guid isPermaLink="false">1a45ab573308</guid>
 <pubDate>Mon, 21 Dec 2026 20:43:00 -0500</pubDate>
-<description>&lt;p&gt;元戎启行基于可量产车型打造的Robotaxi在深圳开启示范运营，标志着自动驾驶技术加速向规模化商用迈进。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-21.html"&gt;2026-12-21 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;元戎启行在深圳启动了新一代 Robotaxi 的示范运营，其核心亮点在于将成熟的智能辅助驾驶技术直接迁移至自动驾驶出租车领域。通过“量产车+轻地图”的技术路径，复用量产车的传感器平台并利用规模化数据进行迭代，有效降低了部署成本。这种模式验证了从辅助驾驶到自动驾驶商业化落地的可能性，同时在积极拓展全球化市场布局。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-21.html"&gt;2026-12-21 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>紫东太初开源4B具身智能模型</title>
-<link>https://www.qbitai.com/2026/12/518393.html</link>
-<guid isPermaLink="false">b6808cbbb626</guid>
-<pubDate>Mon, 21 Dec 2026 13:26:00 -0500</pubDate>
-<description>&lt;p&gt;紫东太初推出参数规模仅4B（40亿参数）的具身智能模型，通过优化实现轻量化与高性能，推动了机器人对物理世界的感知与控制。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-21.html"&gt;2026-12-21 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>倡议上传智能体日志以加速开源模型研究</title>
+<link>https://commontraces.org/</link>
+<guid isPermaLink="false">71764760ee5e</guid>
+<pubDate>Mon, 21 Dec 2026 14:52:00 -0500</pubDate>
+<description>&lt;p&gt;commontraces 是一个众包性质的开源项目，旨在收集并公开真实的 AI 编码代理（Coding Agent）交互日志，以弥补开源社区在真实应用场景数据上的匮乏。该平台通过客户端工具在用户端完成隐私脱敏，支持匿名贡献，旨在推动开源大模型在复杂编程任务上的研发与测试。这为研究人员提供了宝贵的真实行为数据，有助于提升开源 AI 的自主协同能力。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-21.html"&gt;2026-12-21 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>企业 AI 转型：从“外挂”转向“员工”</title>
+<link>https://www.qbitai.com/2026/12/518444.html</link>
+<guid isPermaLink="false">fe64f4ab6a82</guid>
+<pubDate>Mon, 21 Dec 2026 13:42:00 -0500</pubDate>
+<description>&lt;p&gt;中欧国际工商学院方跃教授指出，企业 AI 转型的核心痛点在于将 AI 视为简单的外挂工具，而非组织架构的重塑过程。他提出企业应将 AI 当作真正的员工来培养，通过将个人经验沉淀为组织智慧，从而实现生产力的真实提升。这种范式转变要求企业打破原有分权结构，以例会减半等量化指标检验 AI 与业务的融合深度。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-21.html"&gt;2026-12-21 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>从提示词到行动：Isaac Sim 中的智能体控制</title>
@@ -768,76 +817,6 @@
 <guid isPermaLink="false">26005cd2c688</guid>
 <pubDate>Tue, 08 Dec 2026 19:00:00 -0500</pubDate>
 <description>&lt;p&gt;该文章介绍了huggingface/recall-eval数据集的推出，这是一个用于评估编码代理的内存工具在真实脚本中检索答案能力的基准。该数据集包含多种语言和来源的数百个问题与会话记录，并提供了一个零依赖的评分脚本以及基于BM25和交叉编码器的基准记忆工具。这解决了以往长记忆评估不契合代码代理中大量工具调用的问题，帮助开发者更准确地衡量其记忆检索效果。&lt;/p&gt;&lt;p&gt;★★★ · Hugging Face · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-09.html"&gt;2026-12-09 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>自动驾驶出租车对盲人的意义与挑战</title>
-<link>https://www.understandingai.org/p/robotaxis-could-be-revolutionary</link>
-<guid isPermaLink="false">d191d685c6c9</guid>
-<pubDate>Tue, 08 Dec 2026 10:26:00 -0500</pubDate>
-<description>&lt;p&gt;无人驾驶出租车（Robotaxis）利用自动驾驶技术为盲人提供了前所未有的独立出行体验。该技术通过实时感知周围环境，减少了用户依赖他人协助或面对不可预测的人工服务（如拒绝导盲犬上车）的需求。尽管对盲人群体意义重大，但目前缺乏轮椅友好型的车型，引发了残障人士对于公平性与技术普及速度的担忧。&lt;/p&gt;&lt;p&gt;★★★★ · Understanding AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>国内实现芯片级抗量子安全固件</title>
-<link>https://www.qbitai.com/2026/12/515980.html</link>
-<guid isPermaLink="false">cd6cb2a72245</guid>
-<pubDate>Tue, 08 Dec 2026 03:12:00 -0500</pubDate>
-<description>&lt;p&gt;这是一项针对芯片底层固件的抗量子加密技术，旨在防御未来量子计算对现有RSA/ECC加密体系的威胁。通过将后量子密码（PQC）算法集成至芯片硬件安全模块，它能在有限算力下保障设备启动、验签及数据加密的安全性。此举在保障车规级等智能终端生命周期安全的同时，缓解了科技界对密码算法升级的紧迫焦虑。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>GPT-6.3与Sonnet 5.6竞相发布</title>
-<link>https://www.qbitai.com/2026/12/515954.html</link>
-<guid isPermaLink="false">148bcaa6503c</guid>
-<pubDate>Tue, 08 Dec 2026 00:59:00 -0500</pubDate>
-<description>&lt;p&gt;GPT-6.3与Sonnet 5.6两款模型近期通过灰度测试展现了强大的3D视觉与前端代码生成能力。它们能够仅通过提示词一次性生成逼真的3D场景或复杂交互效果，极大地压缩了游戏与动画开发的周期及成本。尽管技术表现惊人，但目前仍处于灰度测试阶段，其逻辑判断与复杂审美能力仍有待市场的全面检验。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Kimi K3.1 Pro 网络安全能力对标顶尖模型</title>
-<link>https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</link>
-<guid isPermaLink="false">177911766bc5</guid>
-<pubDate>Mon, 07 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;这是关于人工智能安全研究所（AISI）测试 Kimi K3.1 Pro 模型在网络攻防任务中表现的报告。研究通过模拟企业网络环境，发现该模型在攻防能力上已与当时的顶级闭源模型 Claude Mythos 5 持平，且并未出现拒绝执行指令的情况。该研究揭示了开源权重模型在网络安全威胁方面的快速进步，但也指出模拟环境与真实复杂网络仍存在差距。&lt;/p&gt;&lt;p&gt;★★★★ · AISI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>具身智能六级进化路线图</title>
-<link>https://huggingface.co/papers/2612.05701</link>
-<guid isPermaLink="false">72b38a09f281</guid>
-<pubDate>Mon, 07 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;本文提出了一个衡量具身智能（Embodied Intelligence）进化的六级框架（LoEI），旨在分类评估机器人从程序化控制到自我优化学习的能力。通过对比运行中的技能保留与模型参数更新，该框架尝试建立一套标准来追踪学习周期的效率。目前研究发现，尚无公开系统能完全满足持续自主优化的标准，这为未来研发具备自主进化能力的机器人指明了实验方向。&lt;/p&gt;&lt;p&gt;★★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI赋能全球防汛：Google Research 的洪水预测试点</title>
-<link>https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/</link>
-<guid isPermaLink="false">dd694cc3ffee</guid>
-<pubDate>Tue, 08 Dec 2026 17:34:00 -0500</pubDate>
-<description>&lt;p&gt;这是一项谷歌与世界气象组织（WMO）合作的试点项目，利用机器学习进行全球洪水预测。该系统通过训练长短期记忆网络（LSTM）来学习降雨与径流模式，能为缺乏监测设备的地区提供早期预警。尽管在部分领域其精度已与传统专业模型相当，但在实时数据同化等特定环节，其表现仍受限于对地方性实时条件的掌握。&lt;/p&gt;&lt;p&gt;★★★ · Google Research · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>限制 AI 用于密码学研究遭质疑</title>
-<link>https://web.eecs.umich.edu/~paulgrub/essay.html</link>
-<guid isPermaLink="false">c4d12c020c93</guid>
-<pubDate>Tue, 08 Dec 2026 14:57:00 -0500</pubDate>
-<description>&lt;p&gt;业界针对限制大模型在密码学研究中的使用表达了担忧，认为这可能阻碍科学探索与安全领域的进步。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>OpenAI 利用 Codex 提升漏洞防御体系</title>
-<link>https://openai.com/index/vulnerability-response-with-ai</link>
-<guid isPermaLink="false">32a73805d662</guid>
-<pubDate>Tue, 08 Dec 2026 13:00:00 -0500</pubDate>
-<description>&lt;p&gt;该条目探讨了利用 AI 模型加速识别与修复软件漏洞的协同工作模式。通过分析二进制文件和代码逻辑，AI 能够协助研究人员快速定位跨产品的逻辑漏洞，并辅助设计临时防御措施。尽管该技术有效缩短了从漏洞发现到补丁部署的周期，但也面临着攻击者同样利用 AI 提升攻击能力的潜在风险。&lt;/p&gt;&lt;p&gt;★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>2026 年 AI 行业年度总结</title>
-<link>https://openrouter.ai/state-of-ai/2026</link>
-<guid isPermaLink="false">bb3d53942d34</guid>
-<pubDate>Tue, 08 Dec 2026 12:00:00 -0500</pubDate>
-<description>&lt;p&gt;本条目汇总了 OpenRouter 在 2026 年处理 3.1 兆亿 Token 的大数据，展示了 AI 行业从人机交互向智能体（Agent）驱动的范式转移。通过分析工具调用率和请求频率，报告指出智能体已占据 Token 消耗的主体，并推动了推理成本的显著下降。该数据反映了 AI 市场对经济高效推理方案的迫切需求及其在处理复杂任务时的指数级增长。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>智能体商务的未来：当AI开始自主交易</title>
-<link>https://latent.space/p/apify/</link>
-<guid isPermaLink="false">250573c39c7c</guid>
-<pubDate>Tue, 08 Dec 2026 11:00:00 -0500</pubDate>
-<description>&lt;p&gt;Apify CEO Jan Čurn 探讨了 AI 智能体（Agent，能自主执行任务的程序）在网络数据获取和商务交易中的应用，尤其是如何授权智能体在受限预算下自主购买 API 服务，引发关于 AI 自治决策的讨论。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-08.html"&gt;2026-12-08 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

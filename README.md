@@ -9,15 +9,15 @@
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
 | ★★★★★ | [Anthropic发布Claude 5.6 Opus与Sonnet](https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6) | 官方发布Claude 5.6系列，强调了其在编程分析、视觉处理和复杂任务交互方面的能力跃迁。 | Anthropic |
-| ★★★★★ | [AI发展预测：2027年将进入指数级加速期](https://www.qbitai.com/2026/12/518024.html) | 专家预测到2027年，AI能力将迎来十倍量级的增长，人类将根据对AI的利用程度被划分为不同阶层。这不仅是技术预测，更对个人未来职业竞争力提出了深刻预警。 | 量子位 |
+| ★★★★ | [具身智能操作数据采集获新进展](https://www.qbitai.com/2026/12/518786.html) | 通过多相机裸手捕获技术，无需佩戴手套即可采集大规模灵巧操作数据，助力具身智能（将 AI 赋予物理实体）训练。 | 量子位 |
+| ★★★★ | [AI 时代还有必要学习编程吗？](https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42) | 探讨在推理模型（Reasoning Model）强大的背景下，人类掌握编程技能的必要性和价值取向。 | Ahead of AI |
+| ★★★★ | [Looped Transformers 技术与开源模型差距](https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3) | Sebastian Raschka 讨论了 Looped Transformers 等新架构，以及开源模型与闭源模型在性能上的差距。 | Ahead of AI |
 | ★★★★ | [OpenAI 推出 Voyager 计划](https://openai.com/index/voyager) | OpenAI 发起 Voyager 计划，旨在为企业和研究人员提供前沿 AI 能力，以解决行业中长期存在的复杂难题。 | OpenAI |
 | ★★★★ | [GPT-Ada 助力物理学研究突破](https://openai.com/index/gpt-ada-physics) | 物理学家利用 GPT-Ada 模型在模拟加速宇宙膨胀和实时模拟标准模型（描述基本粒子的物理理论）方面取得了重要研究进展。 | OpenAI |
 | ★★★★ | [Anthropic 的 AI 合规治理愿景](https://danclark.org/blog/anthropic-verified-ai-guardrails) | 探讨了 Anthropic 试图推动通过法律手段强制执行 AI 护栏（即安全限制），并利用密码学进行验证的战略布局。 | Hacker News |
 | ★★★★ | [Anthropic 公开 Claude 模型对齐方法](https://www.anthropic.com/research/aligning-claude) | Anthropic 发布两份技术报告，详细阐述了其如何通过对齐（Alignment，即确保 AI 的行为符合人类价值观和意图）训练方法及评估体系来约束 Claude 的行为。这份透明化资料对理解大模型安全性保障机制具有重要参考意义。 | Anthropic |
-| ★★★★ | [Gemini 用户聊天标题泄露风险](https://paul.koeck.dev/writeups/gemini-chat-titles) | 研究人员发现一个漏洞，导致 Google Gemini 用户的历史聊天记录标题被意外公开展示，引发了对隐私保护机制的关注。 | Hacker News |
-| ★★★★ | [华为盘古大模型底层算子开源与优化](https://www.qbitai.com/2026/12/518186.html) | 华为对昇腾处理器核心算子进行了重写与开源，最高可实现3.5倍的性能加速。这一举措标志着国产大模型正从单纯追求算力规模向软硬件深度协同的效率化方向演进。 | 量子位 |
-| ★★★ | [从提示词到行动：Isaac Sim 中的智能体控制](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) | 介绍了如何利用 AI 智能体（Agent）在 NVIDIA Isaac Sim 仿真环境中控制机器人，实现从文本指令到物理操作的自动化。 | Hugging Face |
-| ★★★ | [Y Combinator 如何为 AI 重塑自我](https://latent.space/p/yc-ai/) | YC 合伙人 Jared Friedman 分享了这家顶尖孵化器如何从内部转型，全面拥抱“AI 原生”初创公司，以及 AI 编程技术如何改变创业生态。 | Latent Space |
+| ★★★ | [关于设立非 AI 内容页面的社区呼声](https://news.ycombinator.com/item?id=51004044) | 针对信息流中 AI 相关内容过载的问题，社区讨论是否需要设立一个排除 AI 主题的独立板块，反映了公众对于 AI 饱和度及信息过载的审视。 | Hacker News |
+| ★★★ | [具身智能市场泡沫分析](https://www.qbitai.com/2026/12/518687.html) | 通过对比万亿市场预期与实际收入，探讨具身智能行业的泡沫程度与真实商业价值。 | 量子位 |
 
 <!-- latest:end -->
 
@@ -25,13 +25,13 @@
 
 <!-- archive:start -->
 
+- [2026-12-22](digest/2026/2026-12-22.md)：7 条精选
 - [2026-12-21](digest/2026/2026-12-21.md)：10 条精选
 - [2026-12-20](digest/2026/2026-12-20.md)：4 条精选
 - [2026-12-19](digest/2026/2026-12-19.md)：10 条精选
 - [2026-12-18](digest/2026/2026-12-18.md)：10 条精选
 - [2026-12-17](digest/2026/2026-12-17.md)：10 条精选
 - [2026-12-16](digest/2026/2026-12-16.md)：10 条精选
-- [2026-12-15](digest/2026/2026-12-15.md)：10 条精选
 - [2026-W51（12-14 至 12-20）](digest/2026/2026-W51.md)：10 条精选
 - [2026-W50（12-07 至 12-13）](digest/2026/2026-W50.md)：10 条精选
 - [2026-W49（11-30 至 12-06）](digest/2026/2026-W49.md)：10 条精选
