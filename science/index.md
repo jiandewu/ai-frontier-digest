@@ -8,14 +8,14 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
-| ★★★★★ | [发现分解“永久化学品”的新途径](https://www.sciencedaily.com/releases/2026/12/261218015830.htm) | 科学家捕获了多氟烷基物质（PFAS，俗称“永久化学品”）在极端高温下分解的化学反应过程。这一发现有望提供更节能、低残留的PFAS销毁与处理方案。 | ScienceDaily |
+| ★★★★ | [厄尔尼诺现象在全球引发极端天气](https://phys.org/news/2026-12-el-nio-impacts-world-week.html) | 强厄尔尼诺（El Niño）现象导致近期全球多地出现致命洪水、干旱及异常高温，凸显了气候模式对人类生存环境的巨大影响。 | Phys.org |
+| ★★★★ | [SpaceX星舰再次测试，助推器成功回收](https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html) | SpaceX的星舰（Starship）完成了新的试飞任务，并首次实现了助推器在发射台的成功捕获回收，标志着可重复使用运载技术的重要进步。 | Phys.org |
+| ★★★★ | [NASA签署合同推进月球基地建设](https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/) | NASA授予Voyager Technologies价值1.6亿美元的合同，用于向月球南极运送月球基础设施演示载荷，这是人类建立月球基地计划的关键一步。 | NASA |
 | ★★★★ | [天文学家可能探测到了宇宙首批恒星的星团](https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/) | 观测结果暗示发现了由氢和氦组成的宇宙早期恒星群，有助于人类理解恒星演化的起源。 | Ars Technica |
 | ★★★★ | [计算科学核心假设被推翻](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/) | 研究人员推翻了计算复杂性理论中的一项核心假设，该假设与著名的“P与NP问题（P versus NP problem）”密切相关，深刻改变了对计算难题难度的认知。 | Quanta Magazine |
-| ★★★★ | [机器学习识别出波多黎各附近的大量微震](https://phys.org/news/2026-12-machine-thousands-previously-undetected-earthquakes.html) | 研究团队利用机器学习工具，在波多黎各附近海域识别出此前未发现的数千次地震，推测地壳深处可能存在板块撕裂。 | Phys.org |
-| ★★★★ | [Gaia望远镜数据发布：发现数千颗潜在系外行星](https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html) | 通过Gaia望远镜收集的大量数据，天文学家新识别出数千颗太阳系外的行星候选者，这一成果极大地拓展了我们对系外行星（exoplanets）分布的认知。 | Phys.org |
 | ★★★★ | [格陵兰岛冰盖下的气候历史预警](https://www.sciencedaily.com/releases/2026/12/261219011221.htm) | 基于格陵兰岛冰盖下的古代沉积物研究显示，在气温仅比今日高4.7°C时，该冰盖曾发生大规模退缩。这项发现警示我们，持续变暖对格陵兰冰盖的稳定性具有深远影响。 | ScienceDaily |
-| ★★★★ | [2026年全球极端高温与风暴成因解析](https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/) | 研究显示，2026年全球月平均气温突破了比工业化前水平高出2摄氏度的临界点，厄尔尼诺现象（El Niño）仅是导致此次极端天气的部分原因，揭示了全球气候系统变化的复杂性。 | Ars Technica |
-| ★★★ | [哈勃数据揭示矮行星“妊神星”内部结构](https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/) | 利用Hubble空间望远镜的数据，科学家成功解析了外太阳系蛋形矮行星妊神星（Haumea）的内部结构谜团。 | NASA |
+| ★★★★ | [发现分解“永久化学品”的新途径](https://www.sciencedaily.com/releases/2026/12/261218015830.htm) | 科学家捕获了多氟烷基物质（PFAS，俗称“永久化学品”）在极端高温下分解的化学反应过程。这一发现有望提供更节能、低残留的PFAS销毁与处理方案。 | ScienceDaily |
+| ★★★ | [月球勘测轨道飞行器实现燃料优化操作](https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/) | 月球勘测轨道飞行器（LRO）通过创新的轨道机动操作，几乎消除了对推进剂的依赖，延长了飞行器的服役寿命。 | NASA |
 
 <!-- latest:end -->
 
@@ -23,13 +23,13 @@
 
 <!-- archive:start -->
 
+- [2026-12-22](digest/2026/2026-12-22.md)：5 条精选
 - [2026-12-21](digest/2026/2026-12-21.md)：8 条精选
 - [2026-12-20](digest/2026/2026-12-20.md)：3 条精选
 - [2026-12-19](digest/2026/2026-12-19.md)：6 条精选
 - [2026-12-18](digest/2026/2026-12-18.md)：8 条精选
 - [2026-12-17](digest/2026/2026-12-17.md)：8 条精选
 - [2026-12-16](digest/2026/2026-12-16.md)：7 条精选
-- [2026-12-15](digest/2026/2026-12-15.md)：8 条精选
 - [2026-W51（12-14 至 12-20）](digest/2026/2026-W51.md)：8 条精选
 - [2026-W50（12-07 至 12-13）](digest/2026/2026-W50.md)：8 条精选
 - [2026-W49（11-30 至 12-06）](digest/2026/2026-W49.md)：8 条精选
