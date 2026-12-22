@@ -8,14 +8,14 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
+| ★★★★ | [芯片上的三个时间晶体锁定为共享节奏](https://phys.org/news/2026-12-crystals-chip-rhythm.html) | 科学家首次在芯片上观察到多个时间晶体（time crystal，一种在无外力驱动下能自发保持周期性震荡的物质状态）之间产生相互作用并同步节奏的现象。 | Phys.org |
+| ★★★★ | [石炭纪巨型节肢动物的崛起或源于天敌缺失](https://phys.org/news/2026-12-giant-carboniferous-arthropods-arisen-lack.html) | 研究发现石炭纪时期节肢动物体型巨大并非受大气高氧含量驱动，而是因为当时缺乏能够捕食它们的天敌，这挑战了传统的演化理论。 | Phys.org |
+| ★★★★ | [回顾NASA的2026：从重返月球到火星计划](https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/) | 2026年是NASA的历史性一年，Artemis II任务成功实现人类时隔50年重返绕月轨道，并正式启动了月球基地建设与空间观测任务。 | NASA |
 | ★★★★ | [海鞘成分展现出逆转衰老潜力](https://www.sciencedaily.com/releases/2026/12/261221061308.htm) | 研究发现海鞘中天然存在的缩醛磷脂（plasmalogens）能够改善衰老小鼠的记忆并促进脑部修复，该结论仅基于动物实验，尚需临床验证。 | ScienceDaily |
 | ★★★★ | [阿波罗17号封存样本揭示月球特殊化学特征](https://www.sciencedaily.com/releases/2026/12/261222065140.htm) | 科学家对自1972年封存至今的月岩进行分析，发现了独特的硫化学印记，这可能为月球大气起源或行星碰撞历史提供新证据。 | ScienceDaily |
-| ★★★★ | [厄尔尼诺现象在全球引发极端天气](https://phys.org/news/2026-12-el-nio-impacts-world-week.html) | 强厄尔尼诺（El Niño）现象导致近期全球多地出现致命洪水、干旱及异常高温，凸显了气候模式对人类生存环境的巨大影响。 | Phys.org |
-| ★★★★ | [SpaceX星舰再次测试，助推器成功回收](https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html) | SpaceX的星舰（Starship）完成了新的试飞任务，并首次实现了助推器在发射台的成功捕获回收，标志着可重复使用运载技术的重要进步。 | Phys.org |
 | ★★★★ | [NASA签署合同推进月球基地建设](https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/) | NASA授予Voyager Technologies价值1.6亿美元的合同，用于向月球南极运送月球基础设施演示载荷，这是人类建立月球基地计划的关键一步。 | NASA |
 | ★★★★ | [天文学家可能探测到了宇宙首批恒星的星团](https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/) | 观测结果暗示发现了由氢和氦组成的宇宙早期恒星群，有助于人类理解恒星演化的起源。 | Ars Technica |
 | ★★★★ | [计算科学核心假设被推翻](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/) | 研究人员推翻了计算复杂性理论中的一项核心假设，该假设与著名的“P与NP问题（P versus NP problem）”密切相关，深刻改变了对计算难题难度的认知。 | Quanta Magazine |
-| ★★★ | [利用霓虹脂鲤细胞制成微型激光器](https://www.sciencenews.org/article/neon-tetra-fish-cells-lasers-light) | 物理学家发现，霓虹脂鲤（neon tetra）的细胞在加入染料并进行能量激励后，可以发出聚焦的激光束，展示了自然界对激光技术的启发意义。 | Science News |
 
 <!-- latest:end -->
 
