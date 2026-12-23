@@ -62,7 +62,7 @@
    "decimals": 0,
    "change": "pct",
    "date": "2026-12-23",
-   "value": 3613.3,
+   "value": 3621.8,
    "previous": 3607.3,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-23",
-   "value": 3578.63,
-   "previous": 3624.26,
+   "date": "2026-12-21",
+   "value": 3624.26,
+   "previous": 3619.74,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -95,26 +95,19 @@
  "news": [
   {
    "section": "AI",
-   "number": "400Hz",
-   "label": "具身智能数据采集系统的采样频率",
-   "title": "具身智能操作数据采集获新进展",
-   "link": "https://www.qbitai.com/2026/12/518786.html"
-  },
-  {
-   "section": "科学",
-   "number": "1.6亿美元",
-   "label": "NASA授予Voyager的月球载荷合同金额",
-   "title": "NASA签署合同推进月球基地建设",
-   "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
+   "number": "1%",
+   "label": "航天入轨成本有望降至的幅度",
+   "title": "马斯克星舰完成全回收，航天入轨成本有望降至 1%",
+   "link": "https://www.qbitai.com/2026/12/518892.html"
   },
   {
    "section": "美股",
-   "number": "700%",
-   "label": "莫德纳2026年累计涨幅",
-   "title": "莫德纳今年大涨超700%，有望创下2020年特斯拉以来标普500最大年度涨幅",
-   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-22.html#news-4"
+   "number": "20万亿美元",
+   "label": "降息后美国10年内预计获利金额",
+   "title": "特朗普称若美联储降息300个基点，美国将在10年内获利20万亿美元",
+   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-22.html#news-3"
   }
  ],
- "newsKey": "ai-2a8327019bf9,ai-2bc4f3e01458,ai-3a7f556b6628,ai-47ee5c7a801b,ai-aeb6ccc70b9b,ai-bc5ac5f251f8,ai-c0efd3bb69fc,ai-c20d3e997716,ai-d79d153617dc,ai-fc4ec8457aa9,market-2026-12-22-1,market-2026-12-22-2,market-2026-12-22-3,market-2026-12-22-4,market-2026-12-22-5,science-0584bfa6e9c8,science-518b52d197ee,science-5b236d599932,science-64c5b826da71,science-671b8773d328,science-96eebf0ff2b8,science-a69bacb4238e,science-b23fb765133a",
- "updated": "2026-12-23T07:33:05+00:00"
+ "newsKey": "ai-12b229bd6784,ai-38b445db8562,ai-47c8b3394061,ai-838522de5eff,ai-accfebce9b94,ai-bf066db5dfbc,ai-e161351a57f5,market-2026-12-22-1,market-2026-12-22-2,market-2026-12-22-3,market-2026-12-22-4,market-2026-12-22-5,science-1b5c53225e1c,science-56a29d05764b,science-5c62e150ad82,science-6c730c2d017a,science-79a597eb6568,science-978de1371f1c,science-d0ae11004a7a,science-da1efd253857",
+ "updated": "2026-12-23T19:39:41+00:00"
 }
