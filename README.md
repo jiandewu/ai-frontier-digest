@@ -10,6 +10,7 @@
 |---|---|---|---|
 | ★★★★★ | [Anthropic发布Claude 5.6 Opus与Sonnet](https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6) | 官方发布Claude 5.6系列，强调了其在编程分析、视觉处理和复杂任务交互方面的能力跃迁。 | Anthropic |
 | ★★★★★ | [Anthropic 公开 Claude 模型对齐方法](https://www.anthropic.com/research/aligning-claude) | Anthropic 发布两份技术报告，详细阐述了其如何通过对齐（Alignment，即确保 AI 的行为符合人类价值观和意图）训练方法及评估体系来约束 Claude 的行为。这份透明化资料对理解大模型安全性保障机制具有重要参考意义。 | Anthropic |
+| ★★★★ | [Google Gemini 重回 AI 技术前沿](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) | 社区讨论指出 Google 的 Gemini 模型已通过更新重新回到顶尖大模型的竞争行列。这对了解当前生成式 AI 领域的实力对比与技术走向非常有意义。 | Hacker News |
 | ★★★★ | [对话Sergey Levine：通用机器人技术能否在2027年实现突破？](https://www.dwarkesh.com/p/sergey-levine-2) | 伯克利教授Sergey Levine探讨了通用机器人的发展趋势，分析了目前AI领域中最重要但也最常被忽视的机器人技术进展。 | Dwarkesh Podcast |
 | ★★★★ | [OpenAI详解AI模型安全评估体系](https://openai.com/index/openai-safety-cases-update) | OpenAI公布了在模型训练周期中如何运用“安全案例”机制来决策是否启动或暂停训练，涵盖了对齐、围堵和监控等核心指标。 | OpenAI |
 | ★★★★ | [具身智能操作数据采集获新进展](https://www.qbitai.com/2026/12/518786.html) | 通过多相机裸手捕获技术，无需佩戴手套即可采集大规模灵巧操作数据，助力具身智能（将 AI 赋予物理实体）训练。 | 量子位 |
@@ -17,7 +18,6 @@
 | ★★★★ | [Looped Transformers 技术与开源模型差距](https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3) | Sebastian Raschka 讨论了 Looped Transformers 等新架构，以及开源模型与闭源模型在性能上的差距。 | Ahead of AI |
 | ★★★★ | [OpenAI 推出 Voyager 计划](https://openai.com/index/voyager) | OpenAI 发起 Voyager 计划，旨在为企业和研究人员提供前沿 AI 能力，以解决行业中长期存在的复杂难题。 | OpenAI |
 | ★★★★ | [Anthropic 的 AI 合规治理愿景](https://danclark.org/blog/anthropic-verified-ai-guardrails) | 探讨了 Anthropic 试图推动通过法律手段强制执行 AI 护栏（即安全限制），并利用密码学进行验证的战略布局。 | Hacker News |
-| ★★★ | [Google DeepMind引入实时AI代理安全监管机制](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) | Google DeepMind推出了一项针对AI Agent（智能代理，能自主执行任务的AI程序）的内置安全监管评估，旨在提高自动化流程的可控性。 | Google DeepMind |
 
 <!-- latest:end -->
 
