@@ -62,7 +62,7 @@
    "decimals": 0,
    "change": "pct",
    "date": "2026-12-24",
-   "value": 3667.1,
+   "value": 3646.7,
    "previous": 3618.6,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-24",
-   "value": 3583.72,
-   "previous": 3578.63,
+   "date": "2026-12-23",
+   "value": 3578.63,
+   "previous": 3603.06,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -95,26 +95,19 @@
  "news": [
   {
    "section": "AI",
-   "number": "1%",
-   "label": "星舰航天入轨的成本预期降幅",
-   "title": "马斯克星舰完成全回收，航天入轨成本有望降至 1%",
-   "link": "https://www.qbitai.com/2026/12/518892.html"
-  },
-  {
-   "section": "科学",
-   "number": "5112个火星日",
-   "label": "好奇号在火星运行的任务总时长",
-   "title": "好奇号火星车成为在火星运行时间最长的任务",
-   "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+   "number": "82%",
+   "label": "国产AI新药分子结构预测的首选成功率",
+   "title": "国产AI刷新纪录：新药结构预测成功率提升至82%",
+   "link": "https://www.qbitai.com/2026/12/519324.html"
   },
   {
    "section": "美股",
    "number": "2500亿美元",
-   "label": "SpaceX拟向英伟达采购的芯片订单总额",
+   "label": "SpaceX计划采购英伟达芯片的价值",
    "title": "英伟达据报获SpaceX价值2500亿美元芯片订单",
    "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-23.html#news-4"
   }
  ],
- "newsKey": "ai-0421ea39a5d6,ai-12b229bd6784,ai-38b445db8562,ai-47c8b3394061,ai-5152183af65d,ai-838522de5eff,ai-a2b4d40c2b16,ai-bf066db5dfbc,ai-cab61e0c8621,market-2026-12-23-1,market-2026-12-23-2,market-2026-12-23-3,market-2026-12-23-4,market-2026-12-23-5,science-1b5c53225e1c,science-248827a19488,science-3af9e4ff63cd,science-56a29d05764b,science-93562215a7f0,science-978de1371f1c,science-d0ae11004a7a,science-d8f8759b8fdb",
- "updated": "2026-12-24T07:38:38+00:00"
+ "newsKey": "ai-28d6296fcf06,ai-71c858f37b9e,ai-7250fe0ac9e4,ai-bafb9f67477b,ai-d259095bd86a,ai-dfdc7d5d549d,market-2026-12-23-1,market-2026-12-23-2,market-2026-12-23-3,market-2026-12-23-4,market-2026-12-23-5,science-08ba113c0cbb,science-0d22c7404a81,science-7c437509558c,science-9b8d615d4f78,science-d8bd60a05090",
+ "updated": "2026-12-24T19:37:02+00:00"
 }
