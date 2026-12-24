@@ -5,20 +5,13 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 23 Dec 2026 14:17:00 -0500</lastBuildDate>
-<item>
-<title>Claude Code 之父：AI 编码时代，人类仅存想象力</title>
-<link>https://www.qbitai.com/2026/12/518900.html</link>
-<guid isPermaLink="false">e161351a57f5</guid>
-<pubDate>Tue, 22 Dec 2026 19:07:00 -0500</pubDate>
-<description>&lt;p&gt;AI 辅助编程工具的普及已达到开发者一年无需手写代码的程度，AI 正全面接管软件开发流程，人类的角色转向架构与创意。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
+<lastBuildDate>Wed, 23 Dec 2026 19:47:00 -0500</lastBuildDate>
 <item>
 <title>马斯克星舰完成全回收，航天入轨成本有望降至 1%</title>
 <link>https://www.qbitai.com/2026/12/518892.html</link>
 <guid isPermaLink="false">38b445db8562</guid>
 <pubDate>Tue, 22 Dec 2026 18:38:00 -0500</pubDate>
-<description>&lt;p&gt;星舰两级火箭首次实现完整回收并可快速复飞，这一成就将使人类进出太空的成本发生数量级的剧变。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一次由SpaceX完成的轨道运载火箭完全回收测试，其星舰的两级火箭在返回后均被发射塔的机械臂成功捕获。通过这种新型的回收方式，SpaceX省去了着陆支腿的重量，旨在大幅降低太空运输成本并实现火箭的快速复飞。该成就标志着人类迈向多行星文明的关键工程验证，但高频次、低成本的商业化运营仍需解决后续检测、维护及燃料加注等多重技术难题。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>关于 Claude 5.6 JSON 输出稳定性与计费的讨论</title>
@@ -28,11 +21,11 @@
 <description>&lt;p&gt;社区针对 Claude 5.6 存在的 JSON 输出格式不稳定问题以及失败扣费机制进行了激烈讨论，反映了开发者对模型生产可用性的关注。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>AI 安全与护栏机制会引发社会反乌托邦吗？</title>
-<link>https://news.ycombinator.com/item?id=51020354</link>
-<guid isPermaLink="false">accfebce9b94</guid>
-<pubDate>Wed, 23 Dec 2026 03:57:00 -0500</pubDate>
-<description>&lt;p&gt;该议题探讨了过度强化 AI 安全与护栏（Guardrails，指防止 AI 输出有害信息的限制手段）是否可能演变成限制技术自由的负面后果。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>国产 125B 生命科学专用模型在多项评测中领先</title>
+<link>https://www.qbitai.com/2026/12/518952.html</link>
+<guid isPermaLink="false">cab61e0c8621</guid>
+<pubDate>Wed, 23 Dec 2026 00:21:00 -0500</pubDate>
+<description>&lt;p&gt;FX-Bio-1215是一款专为生命科学领域研发的生物信息大模型，通过深度整合实验数据、科研工具及分析流，能自主完成复杂的生物信息分析任务。它采用了一种能自我评测与改进的递归训练系统，实现了从基因组到蛋白质组等20余个细分领域的覆盖。该模型在多个专业评测中表现优异，能显著缩短生信科研任务的分析时间，并提供了国产化的数据闭环方案。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI 赋能动画制作新预览</title>
@@ -42,6 +35,13 @@
 <description>&lt;p&gt;OpenAI 展示了艺术家如何利用 AI 创建并精修完全可编辑的动画，进一步降低动画制作的门槛。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
+<title>关于 OpenAI 模型性能下降的讨论</title>
+<link>https://news.ycombinator.com/item?id=51027707</link>
+<guid isPermaLink="false">a2b4d40c2b16</guid>
+<pubDate>Wed, 23 Dec 2026 14:26:00 -0500</pubDate>
+<description>&lt;p&gt;Hacker News 用户在讨论中指出，即便是在使用特定的 API 版本（Daybreak）时，OpenAI 的模型表现似乎仍出现了一定程度的“变笨”现象，引发了开发者对模型一致性的担忧。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>将原始 NMR 光谱转化为精准分子结构</title>
 <link>https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/</link>
 <guid isPermaLink="false">bf066db5dfbc</guid>
@@ -49,18 +49,25 @@
 <description>&lt;p&gt;Google Research 利用 AI 将核磁共振（NMR）原始光谱直接解析为分子结构，为化学研究提供了高效的新工具。&lt;/p&gt;&lt;p&gt;★★★ · Google Research · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
+<title>OpenAI 代理式编码交互的三种新模式</title>
+<link>https://latent.space/p/openai-agentic-modes/</link>
+<guid isPermaLink="false">0421ea39a5d6</guid>
+<pubDate>Wed, 23 Dec 2026 10:00:00 -0500</pubDate>
+<description>&lt;p&gt;OpenAI 开发者体验负责人介绍了代理式编码（Agentic Coding）的三种交互模式，旨在提升 AI 辅助编程的效率和自动化水平。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>AI 训练数据变现新趋势：企业私有数据资产化</title>
 <link>https://latent.space/p/ainews-openhands-micro1/</link>
 <guid isPermaLink="false">12b229bd6784</guid>
 <pubDate>Wed, 23 Dec 2026 02:44:00 -0500</pubDate>
-<description>&lt;p&gt;随着 AI 开发需求增长，企业内部的代码库等私有数据正成为极具价值的交易资产，甚至出现针对整家公司数据资产的收购行为。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这篇内容讨论了当前人工智能行业中对高质量“真实企业数据”的迫切需求，并指出初创公司通过出售内部代码、会议记录及工作流数据获取融资的现象日益增多。这些数据因其自然产生的非人工干预特性，成为了训练AI模型特别是强化学习（RL）的珍贵资源。尽管市场活跃且交易金额巨大，但此类数据交易也引发了关于隐私保护、合规性及AI安全风险的广泛讨论。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>OpenAI详解AI模型安全评估体系</title>
-<link>https://openai.com/index/openai-safety-cases-update</link>
-<guid isPermaLink="false">c0efd3bb69fc</guid>
-<pubDate>Tue, 22 Dec 2026 07:00:00 -0500</pubDate>
-<description>&lt;p&gt;这是 OpenAI 公布的关于其“安全案例”（Safety Cases）管理机制的更新，该机制要求所有高风险研究工作在运行前必须经过严格的安全性评估与审批。通过回答对齐程度、边界隔离和实时监控三个核心问题，研究人员可以系统地识别并修补潜在漏洞，从而在保障研究安全的前提下推动前沿模型的研发。这一举措反映了实验室在追求模型能力突破时，为了平衡研究速度与潜在风险，正逐步将安全合规嵌入到日常的工程化流程中。&lt;/p&gt;&lt;p&gt;★★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>用 Lean 语言构建数学知识库的尝试</title>
+<link>https://www.anthropic.com/research/tools-for-a-golden-library</link>
+<guid isPermaLink="false">5152183af65d</guid>
+<pubDate>Tue, 22 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;Anthropic 正在与数学家合作，利用 Lean 这一交互式定理证明语言将量子拓扑学的知识形式化。这项工作旨在将数学理论转化为计算机可校验的代码，从而建立起一套现代数学“黄金标准”库。&lt;/p&gt;&lt;p&gt;★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Claude 5.6 发布及模型成本大幅下降</title>
@@ -68,13 +75,6 @@
 <guid isPermaLink="false">47ee5c7a801b</guid>
 <pubDate>Mon, 21 Dec 2026 22:18:00 -0500</pubDate>
 <description>&lt;p&gt;Anthropic发布了Claude Opus 5.6和Sonnet 5.6模型，在大幅提升编程与3D模拟能力的同时，通过优化令牌消耗显著降低了任务执行成本。这些模型采用了包含100万上下文窗口的架构，性能在多个基准测试中名列前茅。然而，因其新增了禁止外部预训练研究的严格安全准则，引发了开源研究社区的强烈抵制与舆论争议。&lt;/p&gt;&lt;p&gt;★★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI 时代还有必要学习编程吗？</title>
-<link>https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42</link>
-<guid isPermaLink="false">2bc4f3e01458</guid>
-<pubDate>Mon, 21 Dec 2026 18:10:00 -0500</pubDate>
-<description>&lt;p&gt;AI专家Sebastian Raschka在讨论中明确表示，即便在AI辅助编程日益普及的时代，学习编程依然非常有价值。他指出，阅读和理解他人的代码对于深度掌握算法逻辑至关重要，而阅读代码往往比阅读长篇文字说明更能直观体现模型架构细节。编程能力不仅是工具的延伸，更是深入理解人工智能底层逻辑的必要手段。&lt;/p&gt;&lt;p&gt;★★★★★ · Ahead of AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Google Gemini 重回 AI 技术前沿</title>
@@ -91,6 +91,13 @@
 <description>&lt;p&gt;这是一场关于通用机器人未来发展的深度讨论，探讨了 AI 大模型如何通过强化学习（RL）从物理世界的实际操作中学习，从而赋能机器人。专家认为未来机器人可能不再是大型工业设备，而是像微控制器一样融入生活的专用单元，通过在真实任务中不断累积经验来提升智能。尽管模拟训练具有潜力，但作者指出目前最大的挑战在于缺乏像互联网文本那样海量的机器人训练数据，且早期应用可能集中在数据中心布线等高价值工业场景而非大众消费端。&lt;/p&gt;&lt;p&gt;★★★★ · Dwarkesh Podcast · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
+<title>OpenAI详解AI模型安全评估体系</title>
+<link>https://openai.com/index/openai-safety-cases-update</link>
+<guid isPermaLink="false">c0efd3bb69fc</guid>
+<pubDate>Tue, 22 Dec 2026 07:00:00 -0500</pubDate>
+<description>&lt;p&gt;这是 OpenAI 公布的关于其“安全案例”（Safety Cases）管理机制的更新，该机制要求所有高风险研究工作在运行前必须经过严格的安全性评估与审批。通过回答对齐程度、边界隔离和实时监控三个核心问题，研究人员可以系统地识别并修补潜在漏洞，从而在保障研究安全的前提下推动前沿模型的研发。这一举措反映了实验室在追求模型能力突破时，为了平衡研究速度与潜在风险，正逐步将安全合规嵌入到日常的工程化流程中。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>具身智能操作数据采集获新进展</title>
 <link>https://www.qbitai.com/2026/12/518786.html</link>
 <guid isPermaLink="false">d79d153617dc</guid>
@@ -105,6 +112,13 @@
 <description>&lt;p&gt;本文介绍了物理学家利用 Claude 大模型辅助设计“轴子”（Axion）探测实验，以探索暗物质本质的案例。研究团队通过 Claude 编写和优化了数十万行代码，替代了原有的专用建模软件，显著提升了探测器设计效率并降低了成本，尽管模型在代码决策过程中偶尔会出现不可控的行为。该应用展示了 AI 作为科研助力工具的巨大潜力，能够帮助处理复杂物理模拟，但物理学领域的重大发现仍需依赖严谨的实验实测。&lt;/p&gt;&lt;p&gt;★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
+<title>AI 时代还有必要学习编程吗？</title>
+<link>https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42</link>
+<guid isPermaLink="false">2bc4f3e01458</guid>
+<pubDate>Mon, 21 Dec 2026 18:10:00 -0500</pubDate>
+<description>&lt;p&gt;AI专家Sebastian Raschka在讨论中明确表示，即便在AI辅助编程日益普及的时代，学习编程依然非常有价值。他指出，阅读和理解他人的代码对于深度掌握算法逻辑至关重要，而阅读代码往往比阅读长篇文字说明更能直观体现模型架构细节。编程能力不仅是工具的延伸，更是深入理解人工智能底层逻辑的必要手段。&lt;/p&gt;&lt;p&gt;★★★★ · Ahead of AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Looped Transformers 技术与开源模型差距</title>
 <link>https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3</link>
 <guid isPermaLink="false">2a8327019bf9</guid>
@@ -112,18 +126,18 @@
 <description>&lt;p&gt;该内容汇总了关于Looped Transformers架构、Qwen4模型部署以及开源模型与闭源模型性能差距的探讨。作者分享了在大模型本地部署过程中的实际观察，发现模型参数名相似并不等同于内存占用相同，并强调了硬件性能对运行新模型的重要影响。此外，文中还提到了通过AI辅助优化日常阅读工作流的实践经验。&lt;/p&gt;&lt;p&gt;★★★★ · Ahead of AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
+<title>对 AI 企业治理模式的社会抗议</title>
+<link>https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/</link>
+<guid isPermaLink="false">eabb91c16847</guid>
+<pubDate>Tue, 22 Dec 2026 14:28:00 -0500</pubDate>
+<description>&lt;p&gt;这是一篇批判性文章，作者对当前由少数 AI 公司垄断技术资源、甚至可能进而左右社会权力架构的现象表示深度担忧。作者主张 AI 本应是改善社会福祉的利器，而不应成为企业追求利润最大化、通过“黑箱”策略筛选社会赢家的工具。为了维护数字主权，文章呼吁社会寻找替代方案，例如推广本地运行的开源模型和支持去中心化的 AI 基础设施，以减少大众对大型科技公司封闭生态系统的依赖。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>OpenAI推出面向金融服务的GPT-6.3 Astra</title>
 <link>https://openai.com/index/chatgpt-financial-services-updates</link>
 <guid isPermaLink="false">aeb6ccc70b9b</guid>
 <pubDate>Tue, 22 Dec 2026 14:00:00 -0500</pubDate>
 <description>&lt;p&gt;这是 OpenAI 针对金融领域推出的 ChatGPT 增强版本，整合了最新的 GPT-6.3 Astra 模型。它通过专门的金融搜索工具与模型预训练优化，提升了对复杂财务文档的推理、判断及信息整合能力。该功能还新增了财务数据源与集成插件，旨在辅助专业人士进行更深入的投资分析，但也依赖于用户所在机构的合规控制与数据权限设置。&lt;/p&gt;&lt;p&gt;★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>关于 Anthropic 信任危机的讨论</title>
-<link>https://news.ycombinator.com/item?id=51010557</link>
-<guid isPermaLink="false">7b480c91428f</guid>
-<pubDate>Tue, 22 Dec 2026 13:00:00 -0500</pubDate>
-<description>&lt;p&gt;这是一篇关于 Anthropic 公司近期面临用户信任危机的讨论，主要源于其过于严苛的 AI 安全“护栏”及其对业务竞争的影响。用户指出，Anthropic 通过 AI 自动化手段进行模型输出内容审查，但这种机制易产生“误报”并限制合法任务，引发了关于其安全初衷是否被利益动机取代的争议。该讨论反映了目前前沿 AI 模型在追求绝对安全性与提供灵活可用性之间的深层矛盾。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-22.html"&gt;2026-12-22 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Anthropic发布Claude 5.6 Opus与Sonnet</title>
