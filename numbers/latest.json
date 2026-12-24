@@ -6,9 +6,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-22",
-   "value": 7318.07,
-   "previous": 7349.16,
+   "date": "2026-12-23",
+   "value": 7378.44,
+   "previous": 7318.07,
    "source": "https://fred.stlouisfed.org/series/SP500"
   },
   {
@@ -17,9 +17,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-22",
-   "value": 24745.98,
-   "previous": 25017.28,
+   "date": "2026-12-23",
+   "value": 25028.96,
+   "previous": 24745.98,
    "source": "https://fred.stlouisfed.org/series/NASDAQCOM"
   },
   {
@@ -28,9 +28,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-22",
-   "value": 47403.4,
-   "previous": 47976.41,
+   "date": "2026-12-23",
+   "value": 46886.18,
+   "previous": 47002.85,
    "source": "https://fred.stlouisfed.org/series/CBBTCUSD"
   },
   {
@@ -61,9 +61,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-23",
-   "value": 3621.8,
-   "previous": 3607.3,
+   "date": "2026-12-24",
+   "value": 3667.1,
+   "previous": 3618.6,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
   },
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-21",
-   "value": 3624.26,
-   "previous": 3619.74,
+   "date": "2026-12-24",
+   "value": 3583.72,
+   "previous": 3578.63,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -85,10 +85,10 @@
    "unit": "",
    "decimals": 0,
    "change": "abs",
-   "date": "2026-12-23",
-   "value": 486,
-   "previous": 1099,
-   "detail": "cs.AI 119 · cs.CL 72 · cs.CV 166 · cs.LG 129",
+   "date": "2026-12-24",
+   "value": 454,
+   "previous": 486,
+   "detail": "cs.AI 99 · cs.CL 82 · cs.CV 142 · cs.LG 131",
    "source": "https://arxiv.org/list/cs.AI/new"
   }
  ],
@@ -96,18 +96,25 @@
   {
    "section": "AI",
    "number": "1%",
-   "label": "航天入轨成本有望降至的幅度",
+   "label": "星舰航天入轨的成本预期降幅",
    "title": "马斯克星舰完成全回收，航天入轨成本有望降至 1%",
    "link": "https://www.qbitai.com/2026/12/518892.html"
   },
   {
+   "section": "科学",
+   "number": "5112个火星日",
+   "label": "好奇号在火星运行的任务总时长",
+   "title": "好奇号火星车成为在火星运行时间最长的任务",
+   "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+  },
+  {
    "section": "美股",
-   "number": "20万亿美元",
-   "label": "降息后美国10年内预计获利金额",
-   "title": "特朗普称若美联储降息300个基点，美国将在10年内获利20万亿美元",
-   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-22.html#news-3"
+   "number": "2500亿美元",
+   "label": "SpaceX拟向英伟达采购的芯片订单总额",
+   "title": "英伟达据报获SpaceX价值2500亿美元芯片订单",
+   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-23.html#news-4"
   }
  ],
- "newsKey": "ai-12b229bd6784,ai-38b445db8562,ai-47c8b3394061,ai-838522de5eff,ai-accfebce9b94,ai-bf066db5dfbc,ai-e161351a57f5,market-2026-12-22-1,market-2026-12-22-2,market-2026-12-22-3,market-2026-12-22-4,market-2026-12-22-5,science-1b5c53225e1c,science-56a29d05764b,science-5c62e150ad82,science-6c730c2d017a,science-79a597eb6568,science-978de1371f1c,science-d0ae11004a7a,science-da1efd253857",
- "updated": "2026-12-23T19:39:41+00:00"
+ "newsKey": "ai-0421ea39a5d6,ai-12b229bd6784,ai-38b445db8562,ai-47c8b3394061,ai-5152183af65d,ai-838522de5eff,ai-a2b4d40c2b16,ai-bf066db5dfbc,ai-cab61e0c8621,market-2026-12-23-1,market-2026-12-23-2,market-2026-12-23-3,market-2026-12-23-4,market-2026-12-23-5,science-1b5c53225e1c,science-248827a19488,science-3af9e4ff63cd,science-56a29d05764b,science-93562215a7f0,science-978de1371f1c,science-d0ae11004a7a,science-d8f8759b8fdb",
+ "updated": "2026-12-24T07:38:38+00:00"
 }
