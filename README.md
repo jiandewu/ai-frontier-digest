@@ -8,16 +8,16 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
+| ★★★★★ | [AI大厂如何监管“超级员工”：OpenAI与Anthropic的代理人监管方案](https://latent.space/p/ainews-agent-oversight/) | 探讨了领先实验室如何监管那些协助构建下一代模型的AI代理人（Agents），揭示了AI开发过程中的安全控制与监督机制。 | Latent Space |
 | ★★★★★ | [马斯克星舰完成全回收，航天入轨成本有望降至 1%](https://www.qbitai.com/2026/12/518892.html) | 星舰两级火箭首次实现完整回收并可快速复飞，这一成就将使人类进出太空的成本发生数量级的剧变。 | 量子位 |
-| ★★★★★ | [Claude 5.6 发布及模型成本大幅下降](https://latent.space/p/ainews-claude-opus-sonnet-5-6/) | Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，在提供顶尖智能水平的同时将成本降低了 10 倍，同时引发关于预训练安全机制的讨论。 | Latent Space |
-| ★★★★ | [国产 125B 生命科学专用模型在多项评测中领先](https://www.qbitai.com/2026/12/518952.html) | 国产模型在生命科学领域表现强劲，通过超大规模参数（125B）训练，在基因与蛋白质分析任务上超越了 GPT-6.2 Astra。 | 量子位 |
+| ★★★★ | [国产AI刷新纪录：新药结构预测成功率提升至82%](https://www.qbitai.com/2026/12/519324.html) | 国产AI在生物医药领域取得突破，新药分子结构预测的首选成功率达到82%，标志着AI辅助科学计算能力的显著进步。 | 量子位 |
 | ★★★★ | [AI 赋能动画制作新预览](https://openai.com/index/animating-worlds) | OpenAI 展示了艺术家如何利用 AI 创建并精修完全可编辑的动画，进一步降低动画制作的门槛。 | OpenAI |
-| ★★★★ | [Google Gemini 重回 AI 技术前沿](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) | 社区讨论指出 Google 的 Gemini 模型已通过更新重新回到顶尖大模型的竞争行列。这对了解当前生成式 AI 领域的实力对比与技术走向非常有意义。 | Hacker News |
-| ★★★★ | [对话Sergey Levine：通用机器人技术能否在2027年实现突破？](https://www.dwarkesh.com/p/sergey-levine-2) | 伯克利教授Sergey Levine探讨了通用机器人的发展趋势，分析了目前AI领域中最重要但也最常被忽视的机器人技术进展。 | Dwarkesh Podcast |
-| ★★★★ | [OpenAI详解AI模型安全评估体系](https://openai.com/index/openai-safety-cases-update) | OpenAI公布了在模型训练周期中如何运用“安全案例”机制来决策是否启动或暂停训练，涵盖了对齐、围堵和监控等核心指标。 | OpenAI |
-| ★★★★ | [Claude 助力物理学家探索暗物质](https://www.anthropic.com/research/will-claude-discover-dark-matter) | 加州大学伯克利分校的物理学家利用 Claude 大模型加速暗物质实验 CAL 的研发进程。该案例展示了 AI 如何通过辅助科研流程，成为高精尖科学研究中的得力助手。 | Anthropic |
-| ★★★★ | [AI 时代还有必要学习编程吗？](https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42) | 探讨在推理模型（Reasoning Model）强大的背景下，人类掌握编程技能的必要性和价值取向。 | Ahead of AI |
-| ★★★★ | [Looped Transformers 技术与开源模型差距](https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3) | Sebastian Raschka 讨论了 Looped Transformers 等新架构，以及开源模型与闭源模型在性能上的差距。 | Ahead of AI |
+| ★★★★ | [空间智能：AGI之路的关键拼图](https://huggingface.co/papers/2612.31362) | 系统性阐述了空间智能（即AI在物理环境中的感知、推理与行动能力），认为它是实现通用人工智能（AGI）的核心支柱之一。 | HF Daily Papers |
+| ★★★ | [MemoraX W1：为AI代理人打造更高效的长期记忆系统](https://huggingface.co/papers/2612.37536) | 提出一种新型记忆写入模型，通过分段强化学习和离线蒸馏技术，实现对AI代理长期记忆的高质量结构化存储与检索。 | HF Daily Papers |
+| ★★★ | [关于 OpenAI 模型性能下降的讨论](https://news.ycombinator.com/item?id=51027707) | Hacker News 用户在讨论中指出，即便是在使用特定的 API 版本（Daybreak）时，OpenAI 的模型表现似乎仍出现了一定程度的“变笨”现象，引发了开发者对模型一致性的担忧。 | Hacker News |
+| ★★★ | [将原始 NMR 光谱转化为精准分子结构](https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/) | Google Research 利用 AI 将核磁共振（NMR）原始光谱直接解析为分子结构，为化学研究提供了高效的新工具。 | Google Research |
+| ★★★ | [OpenAI 代理式编码交互的三种新模式](https://latent.space/p/openai-agentic-modes/) | OpenAI 开发者体验负责人介绍了代理式编码（Agentic Coding）的三种交互模式，旨在提升 AI 辅助编程的效率和自动化水平。 | Latent Space |
+| ★★★ | [Inferrax：基于 Rust 和 Metal 的高性能 LLM 推理引擎](https://github.com/erfanzar/inferrex) | 开源项目 Inferrax 利用 Rust 语言和 Apple Metal 框架，实现了在 23GB 显存内运行 95B 参数的混合专家模型（MoE），展示了强大的本地计算优化能力。 | Hacker News |
 
 <!-- latest:end -->
 
@@ -25,13 +25,13 @@
 
 <!-- archive:start -->
 
+- [2026-12-24](digest/2026/2026-12-24.md)：5 条精选
 - [2026-12-23](digest/2026/2026-12-23.md)：9 条精选
 - [2026-12-22](digest/2026/2026-12-22.md)：10 条精选
 - [2026-12-21](digest/2026/2026-12-21.md)：10 条精选
 - [2026-12-20](digest/2026/2026-12-20.md)：4 条精选
 - [2026-12-19](digest/2026/2026-12-19.md)：10 条精选
 - [2026-12-18](digest/2026/2026-12-18.md)：10 条精选
-- [2026-12-17](digest/2026/2026-12-17.md)：10 条精选
 - [2026-W51（12-14 至 12-20）](digest/2026/2026-W51.md)：10 条精选
 - [2026-W50（12-07 至 12-13）](digest/2026/2026-W50.md)：10 条精选
 - [2026-W49（11-30 至 12-06）](digest/2026/2026-W49.md)：10 条精选

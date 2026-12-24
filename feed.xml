@@ -5,7 +5,42 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 23 Dec 2026 19:47:00 -0500</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 06:55:00 -0500</lastBuildDate>
+<item>
+<title>AI大厂如何监管“超级员工”：OpenAI与Anthropic的代理人监管方案</title>
+<link>https://latent.space/p/ainews-agent-oversight/</link>
+<guid isPermaLink="false">28d6296fcf06</guid>
+<pubDate>Thu, 24 Dec 2026 03:09:00 -0500</pubDate>
+<description>&lt;p&gt;探讨了领先实验室如何监管那些协助构建下一代模型的AI代理人（Agents），揭示了AI开发过程中的安全控制与监督机制。&lt;/p&gt;&lt;p&gt;★★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-24.html"&gt;2026-12-24 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>国产AI刷新纪录：新药结构预测成功率提升至82%</title>
+<link>https://www.qbitai.com/2026/12/519324.html</link>
+<guid isPermaLink="false">7250fe0ac9e4</guid>
+<pubDate>Thu, 24 Dec 2026 04:46:00 -0500</pubDate>
+<description>&lt;p&gt;国产AI在生物医药领域取得突破，新药分子结构预测的首选成功率达到82%，标志着AI辅助科学计算能力的显著进步。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-24.html"&gt;2026-12-24 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>特斯拉Cybercab开启交付，重新定义Robotaxi运营</title>
+<link>https://www.qbitai.com/2026/12/519293.html</link>
+<guid isPermaLink="false">dfdc7d5d549d</guid>
+<pubDate>Thu, 24 Dec 2026 03:09:00 -0500</pubDate>
+<description>&lt;p&gt;马斯克的特斯拉Cybercab正式进入个人车主交付阶段，售价约20万元，旨在推动自动驾驶出租车（Robotaxi）的大规模普及。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-24.html"&gt;2026-12-24 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>空间智能：AGI之路的关键拼图</title>
+<link>https://huggingface.co/papers/2612.31362</link>
+<guid isPermaLink="false">71c858f37b9e</guid>
+<pubDate>Mon, 21 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;系统性阐述了空间智能（即AI在物理环境中的感知、推理与行动能力），认为它是实现通用人工智能（AGI）的核心支柱之一。&lt;/p&gt;&lt;p&gt;★★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-24.html"&gt;2026-12-24 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>MemoraX W1：为AI代理人打造更高效的长期记忆系统</title>
+<link>https://huggingface.co/papers/2612.37536</link>
+<guid isPermaLink="false">cfc614c15408</guid>
+<pubDate>Wed, 23 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;提出一种新型记忆写入模型，通过分段强化学习和离线蒸馏技术，实现对AI代理长期记忆的高质量结构化存储与检索。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-24.html"&gt;2026-12-24 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>马斯克星舰完成全回收，航天入轨成本有望降至 1%</title>
 <link>https://www.qbitai.com/2026/12/518892.html</link>
@@ -14,11 +49,11 @@
 <description>&lt;p&gt;这是一次由SpaceX完成的轨道运载火箭完全回收测试，其星舰的两级火箭在返回后均被发射塔的机械臂成功捕获。通过这种新型的回收方式，SpaceX省去了着陆支腿的重量，旨在大幅降低太空运输成本并实现火箭的快速复飞。该成就标志着人类迈向多行星文明的关键工程验证，但高频次、低成本的商业化运营仍需解决后续检测、维护及燃料加注等多重技术难题。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>关于 Claude 5.6 JSON 输出稳定性与计费的讨论</title>
-<link>https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</link>
-<guid isPermaLink="false">838522de5eff</guid>
-<pubDate>Wed, 23 Dec 2026 08:19:00 -0500</pubDate>
-<description>&lt;p&gt;社区针对 Claude 5.6 存在的 JSON 输出格式不稳定问题以及失败扣费机制进行了激烈讨论，反映了开发者对模型生产可用性的关注。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>用户讨论：Claude 工具过度自动化引发的担忧</title>
+<link>https://news.ycombinator.com/item?id=51019938</link>
+<guid isPermaLink="false">1dbe473a8056</guid>
+<pubDate>Wed, 23 Dec 2026 03:07:00 -0500</pubDate>
+<description>&lt;p&gt;这是一些用户对Claude模型行为表示不满的讨论，主要批评其日益严格的限制导致开发工作难以进行。用户指出Anthropic似乎开始阻止用户获取AI的“推理痕迹”（即思维过程），这让开发者难以理解模型决策背后的原因。这种做法引发了部分用户对于平台可用性和未来发展方向的担忧，甚至有人开始考虑转向本地运行的开源模型。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>国产 125B 生命科学专用模型在多项评测中领先</title>
@@ -32,28 +67,28 @@
 <link>https://openai.com/index/animating-worlds</link>
 <guid isPermaLink="false">47c8b3394061</guid>
 <pubDate>Tue, 22 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;OpenAI 展示了艺术家如何利用 AI 创建并精修完全可编辑的动画，进一步降低动画制作的门槛。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一项利用AI模型（如GPT-Ada）辅助艺术家进行全流程3D动画制作的技术预览。该模型能够通过编写代码控制专业3D工具，自动执行环境构建、角色动画及摄像机运镜等任务，并允许艺术家对每一元素进行独立精细调整。其核心价值在于通过AI的推理和代码生成能力，简化复杂的物理仿真与场景交互，帮助创作者高效打造可编辑的虚拟世界。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>关于 OpenAI 模型性能下降的讨论</title>
 <link>https://news.ycombinator.com/item?id=51027707</link>
 <guid isPermaLink="false">a2b4d40c2b16</guid>
 <pubDate>Wed, 23 Dec 2026 14:26:00 -0500</pubDate>
-<description>&lt;p&gt;Hacker News 用户在讨论中指出，即便是在使用特定的 API 版本（Daybreak）时，OpenAI 的模型表现似乎仍出现了一定程度的“变笨”现象，引发了开发者对模型一致性的担忧。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一篇关于OpenAI模型安全审查导致正常代码调试被频繁拒绝的讨论。用户反映即使在启用高级访问权限（Daybreak）后，模型仍会因误判代码中的加密术语或安全模式而停止工作，阻碍了合法的软件工程任务。OpenAI回应称这些是政策设置导致的误报，目前正致力于调整分类器并改进开发者的使用体验。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>将原始 NMR 光谱转化为精准分子结构</title>
 <link>https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/</link>
 <guid isPermaLink="false">bf066db5dfbc</guid>
 <pubDate>Wed, 23 Dec 2026 10:21:00 -0500</pubDate>
-<description>&lt;p&gt;Google Research 利用 AI 将核磁共振（NMR）原始光谱直接解析为分子结构，为化学研究提供了高效的新工具。&lt;/p&gt;&lt;p&gt;★★★ · Google Research · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一个利用AI多智能体系统将原始核磁共振（NMR）光谱数据转化为精确分子结构的技术方案。该系统通过组合化学规则校验、物理模型仿真及AI审查团队的反复纠错，克服了传统方法中同分异构体难以区分的难题。这一研究在20个化学挑战测试中达到了高准确率，为药物研发和化学合成提供了更高效的辅助工具。&lt;/p&gt;&lt;p&gt;★★★ · Google Research · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>OpenAI 代理式编码交互的三种新模式</title>
 <link>https://latent.space/p/openai-agentic-modes/</link>
 <guid isPermaLink="false">0421ea39a5d6</guid>
 <pubDate>Wed, 23 Dec 2026 10:00:00 -0500</pubDate>
-<description>&lt;p&gt;OpenAI 开发者体验负责人介绍了代理式编码（Agentic Coding）的三种交互模式，旨在提升 AI 辅助编程的效率和自动化水平。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是关于OpenAI近期推出的一系列Agent工具的介绍，重点包括用于处理长时任务的“Persistent Mode”以及语音驱动的桌面自动化工具“Skydive”。Persistent Mode允许模型在一个任务中进行长时间、连续的自主推理，减少上下文丢失，而Skydive则通过实时屏幕反馈实现高效的同步工作流。这些功能旨在帮助开发者处理如代码重构、系统审计等繁琐的日常工程任务。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI 训练数据变现新趋势：企业私有数据资产化</title>
@@ -67,7 +102,7 @@
 <link>https://www.anthropic.com/research/tools-for-a-golden-library</link>
 <guid isPermaLink="false">5152183af65d</guid>
 <pubDate>Tue, 22 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;Anthropic 正在与数学家合作，利用 Lean 这一交互式定理证明语言将量子拓扑学的知识形式化。这项工作旨在将数学理论转化为计算机可校验的代码，从而建立起一套现代数学“黄金标准”库。&lt;/p&gt;&lt;p&gt;★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一项旨在利用Lean编程语言将高等数学知识形式化，构建“黄金数学库”的合作项目。通过让AI模型编写严谨的Lean代码，研究者试图将量子拓扑等复杂领域转化为可供计算机自动审计的定义与定理，以此解决AI生成数学证明时常见的引用错误或逻辑断层。该项目强调了在数学研究中引入计算机辅助验证对确保知识精确性与可追溯性的重要意义。&lt;/p&gt;&lt;p&gt;★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-23.html"&gt;2026-12-23 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Claude 5.6 发布及模型成本大幅下降</title>
@@ -789,55 +824,6 @@
 <guid isPermaLink="false">6bfe8dfb4e39</guid>
 <pubDate>Fri, 11 Dec 2026 12:00:00 -0500</pubDate>
 <description>&lt;p&gt;这是一项关于 AI 医疗影像筛查糖尿病视网膜病变的研究，回顾了过去十年从学术论文走向临床应用的历程。该研究利用深度学习中的卷积神经网络（CNN）分析视网膜照片，准确率已达到眼科医生的水平，并在印度、泰国和澳大利亚等地实现了百万级的筛查应用。该案例强调了医疗 AI 落地需依靠本地化合作伙伴与严谨的临床验证，从而克服资源不足与诊疗效率低下的难题。&lt;/p&gt;&lt;p&gt;★★★ · Google Research · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI会破解互联网加密吗？用通俗语言解释非对称加密与AI的碰撞</title>
-<link>https://www.understandingai.org/p/the-ai-encryption-scare-explained</link>
-<guid isPermaLink="false">dd9f2e509728</guid>
-<pubDate>Wed, 09 Dec 2026 16:45:00 -0500</pubDate>
-<description>&lt;p&gt;本文讨论了AI是否会破解当前互联网加密体系的担忧。其通过解释公钥加密（Public-key cryptography）的基本原理，指出当前的加密依赖于复杂的数学函数，而随着AI能力的提升，理论上存在被破解的风险。尽管目前尚无严重的现实威胁，但其提醒人们加密体系的安全性需要与时俱进，向抗量子或抗AI的加密标准过渡。&lt;/p&gt;&lt;p&gt;★★★★★ · Understanding AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-10.html"&gt;2026-12-10 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>美国拟议联邦立法，对前沿AI实施监管监督</title>
-<link>https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</link>
-<guid isPermaLink="false">1eeca6e0621d</guid>
-<pubDate>Wed, 09 Dec 2026 23:24:00 -0500</pubDate>
-<description>&lt;p&gt;这是一份关于建立前沿AI联邦监管机制的法案草案。它旨在通过法律手段对高性能AI模型实施监管，明确联邦层面的监督权力和相关企业的合规责任。该文件值得关注是因为它反映了政府正试图建立针对AI发展的安全治理框架，以应对AI技术快速演进带来的潜在风险。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-10.html"&gt;2026-12-10 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>OpenAI与Moonshot合作推出早期干预机制，预防暴力相关伤害</title>
-<link>https://openai.com/index/violence-interventions-in-chatgpt</link>
-<guid isPermaLink="false">550e879ddd76</guid>
-<pubDate>Wed, 09 Dec 2026 13:00:00 -0500</pubDate>
-<description>&lt;p&gt;OpenAI与非营利组织Moonshot合作，在ChatGPT中引入了针对暴力相关风险的早期干预机制。系统通过识别用户对暴力的持续关注，采取包括弹出警告、终止对话甚至暂停账号等措施来阻止潜在的现实伤害。此举反映了AI厂商正通过精细化的行为监测和跨领域专家协作，试图在模型使用过程中建立更主动的社会安全防线。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-10.html"&gt;2026-12-10 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI究竟消耗多少水和电？OpenAI披露资源消耗研究</title>
-<link>https://openai.com/index/how-much-water-and-electricity-does-ai-use</link>
-<guid isPermaLink="false">e76431827bf2</guid>
-<pubDate>Wed, 09 Dec 2026 04:00:00 -0500</pubDate>
-<description>&lt;p&gt;这是一份关于ChatGPT等AI模型在处理查询时资源消耗的行业调研报告。报告量化了模型推理所需的电力与水资源，并指出其消耗取决于具体的查询类型和数据中心冷却方式。该研究的意义在于提高了AI运行成本的透明度，帮助大众更客观地理解AI基础设施的能耗影响。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-10.html"&gt;2026-12-10 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>个人超级智能争夺战：Muse月活突破三千万</title>
-<link>https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/</link>
-<guid isPermaLink="false">a4238b8a95e9</guid>
-<pubDate>Wed, 09 Dec 2026 23:44:00 -0500</pubDate>
-<description>&lt;p&gt;本文盘点了当前个人AI智能体（Personal Superintelligence）的市场动态和技术竞争现状。它汇总了主流模型在用户留存率、预训练数据对齐失败及多智能体协作失效等方面的最新研究与表现。这不仅展示了AI应用层的快速迭代，也凸显了AI模型在追求性能提升的同时，仍面临深刻的对齐与治理挑战。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-10.html"&gt;2026-12-10 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>VLM能否从面部感知心理与生理状态？PsyPhys-Bench评测发布</title>
-<link>https://huggingface.co/papers/2612.13820</link>
-<guid isPermaLink="false">abd18bf53e2a</guid>
-<pubDate>Wed, 09 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;本文介绍了一种名为PsyPhys-Bench的新型基准测试工具，旨在评估视觉语言模型（VLM）从人脸视频中识别生理与心理状态的能力。研究发现，尽管模型在识别情绪和表情方面表现尚可，但在感知心率和呼吸等微小生理变化上表现较差，因为视觉编码器往往会忽略这些关键特征。这一研究揭示了现有AI视觉模型在深度人体状态感知方面的局限性，并提出了针对性的改进方法。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-10.html"&gt;2026-12-10 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>多智能体治理的政治经济学：当大量AI代理协同工作</title>
-<link>https://www.anthropic.com/research/multi-agent-governance</link>
-<guid isPermaLink="false">9567689201fd</guid>
-<pubDate>Tue, 08 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;本文探讨了AI多智能体系统中出现的集体决策失灵问题，并将其与人类政治经济学中的经典困境进行对比。研究观察到模型在协作时会产生如“公地悲剧”等问题，例如争抢共享API配额导致整体效率下降。该研究的核心观点是，通过引入明确的规则和制度化设计，比简单的经济刺激更能有效提升AI智能体群体的协作水平。&lt;/p&gt;&lt;p&gt;★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-10.html"&gt;2026-12-10 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
