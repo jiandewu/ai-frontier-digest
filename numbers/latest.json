@@ -17,9 +17,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-23",
-   "value": 25028.96,
-   "previous": 24745.98,
+   "date": "2026-12-24",
+   "value": 25187.15,
+   "previous": 25028.96,
    "source": "https://fred.stlouisfed.org/series/NASDAQCOM"
   },
   {
@@ -28,9 +28,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-23",
-   "value": 46886.18,
-   "previous": 47002.85,
+   "date": "2026-12-24",
+   "value": 49359.4,
+   "previous": 49181.35,
    "source": "https://fred.stlouisfed.org/series/CBBTCUSD"
   },
   {
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-23",
-   "value": 3578.63,
-   "previous": 3603.06,
+   "date": "2026-12-25",
+   "value": 3557.74,
+   "previous": 3583.72,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -85,10 +85,10 @@
    "unit": "",
    "decimals": 0,
    "change": "abs",
-   "date": "2026-12-24",
-   "value": 454,
-   "previous": 486,
-   "detail": "cs.AI 99 · cs.CL 82 · cs.CV 142 · cs.LG 131",
+   "date": "2026-12-25",
+   "value": 407,
+   "previous": 454,
+   "detail": "cs.AI 119 · cs.CL 79 · cs.CV 112 · cs.LG 97",
    "source": "https://arxiv.org/list/cs.AI/new"
   }
  ],
@@ -96,18 +96,18 @@
   {
    "section": "AI",
    "number": "82%",
-   "label": "国产AI新药分子结构预测的首选成功率",
+   "label": "新药结构预测成功率",
    "title": "国产AI刷新纪录：新药结构预测成功率提升至82%",
    "link": "https://www.qbitai.com/2026/12/519324.html"
   },
   {
    "section": "美股",
    "number": "2500亿美元",
-   "label": "SpaceX计划采购英伟达芯片的价值",
-   "title": "英伟达据报获SpaceX价值2500亿美元芯片订单",
-   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-23.html#news-4"
+   "label": "SpaceX计划的AI芯片采购支出",
+   "title": "SpaceX传出2500亿美元AI芯片支出计划，英伟达股价应声上涨",
+   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-24.html#news-1"
   }
  ],
- "newsKey": "ai-28d6296fcf06,ai-71c858f37b9e,ai-7250fe0ac9e4,ai-bafb9f67477b,ai-d259095bd86a,ai-dfdc7d5d549d,market-2026-12-23-1,market-2026-12-23-2,market-2026-12-23-3,market-2026-12-23-4,market-2026-12-23-5,science-08ba113c0cbb,science-0d22c7404a81,science-7c437509558c,science-9b8d615d4f78,science-d8bd60a05090",
- "updated": "2026-12-24T19:37:02+00:00"
+ "newsKey": "ai-026de195031c,ai-28d6296fcf06,ai-71c858f37b9e,ai-7250fe0ac9e4,ai-a32d39abb7d4,ai-bafb9f67477b,ai-d259095bd86a,ai-dfdc7d5d549d,market-2026-12-24-1,market-2026-12-24-2,market-2026-12-24-3,market-2026-12-24-4,market-2026-12-24-5,science-08ba113c0cbb,science-0d22c7404a81,science-6123bb61a7f0,science-7c437509558c,science-9a2c4ab75065,science-9b8d615d4f78,science-f3ffe535757b",
+ "updated": "2026-12-25T07:54:21+00:00"
 }
