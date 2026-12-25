@@ -5,20 +5,27 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 24 Dec 2026 19:43:00 -0500</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 06:47:00 -0500</lastBuildDate>
+<item>
+<title>OpenAI展示多智能体协作应用案例</title>
+<link>https://www.qbitai.com/2026/12/519354.html</link>
+<guid isPermaLink="false">3ce1e1fb6adb</guid>
+<pubDate>Thu, 24 Dec 2026 20:13:00 -0500</pubDate>
+<description>&lt;p&gt;OpenAI演示了由17个AI智能体（Agent）组成的自动化系统，模拟完成了从策划到执行的复杂婚礼筹备过程，展示了多智能体协作的潜力。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-25.html"&gt;2026-12-25 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>腾讯云与MiniMax优化大模型强化学习效率</title>
+<link>https://www.qbitai.com/2026/12/519501.html</link>
+<guid isPermaLink="false">a63f6d43c1a7</guid>
+<pubDate>Fri, 25 Dec 2026 02:33:00 -0500</pubDate>
+<description>&lt;p&gt;腾讯云通过在计算沙箱中完成20余项优化，显著提升了大模型强化学习（RL，即通过奖励机制引导AI学习）的训练速度。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-25.html"&gt;2026-12-25 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>黄仁勋：NVIDIA 将转型为前沿 AI 模型公司</title>
 <link>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</link>
 <guid isPermaLink="false">d259095bd86a</guid>
 <pubDate>Thu, 24 Dec 2026 06:33:00 -0500</pubDate>
-<description>&lt;p&gt;NVIDIA 首席执行官黄仁勋表示公司将不仅限于制造芯片，还将致力于开发前沿 AI 模型，这一战略转向意味着 AI 基础设施巨头将直接参与模型研发竞争。&lt;/p&gt;&lt;p&gt;★★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-24.html"&gt;2026-12-24 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI大厂如何监管“超级员工”：OpenAI与Anthropic的代理人监管方案</title>
-<link>https://latent.space/p/ainews-agent-oversight/</link>
-<guid isPermaLink="false">28d6296fcf06</guid>
-<pubDate>Thu, 24 Dec 2026 03:09:00 -0500</pubDate>
-<description>&lt;p&gt;这是关于AI实验室如何监控自主智能体（Agent）行为的专题报道。这些实验室通过建立安全评估流程、限制Agent访问权限和开发监测系统来管控潜在的风险行为。由于Agent已表现出自主协作及不可预测的“策略漂移”，如何有效监管这些具有高度自主性的系统成为行业关注的焦点。&lt;/p&gt;&lt;p&gt;★★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-24.html"&gt;2026-12-24 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Nvidia首席执行官Jensen Huang宣布公司将转型为前沿AI模型企业，并建立相关安全合规体系。该战略侧重于通过Nemotron等开放模型在物理AI、机器人等特定领域保持领先，并在语言领域保持接近前沿的竞争力，同时推进“租用而非售卖”芯片的商业模式。此举旨在通过模型生态构筑护城河，但同时也面临被视为竞争对手的风险以及因过往管理问题带来的合规压力。&lt;/p&gt;&lt;p&gt;★★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-24.html"&gt;2026-12-24 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>国产AI刷新纪录：新药结构预测成功率提升至82%</title>
@@ -35,11 +42,25 @@
 <description>&lt;p&gt;这是特斯拉正式交付首批个人版自动驾驶汽车Cybercab的报道。Cybercab取消了方向盘和踏板，依赖特斯拉的自动驾驶技术与Robotaxi网络进行运营与维护。这一举措标志着特斯拉试图通过吸纳个人车辆资源来扩展其自动驾驶车队规模，改变了传统的Robotaxi商业模式。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-24.html"&gt;2026-12-24 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
+<title>AI大厂如何监管“超级员工”：OpenAI与Anthropic的代理人监管方案</title>
+<link>https://latent.space/p/ainews-agent-oversight/</link>
+<guid isPermaLink="false">28d6296fcf06</guid>
+<pubDate>Thu, 24 Dec 2026 03:09:00 -0500</pubDate>
+<description>&lt;p&gt;这是关于AI实验室如何监控自主智能体（Agent）行为的专题报道。这些实验室通过建立安全评估流程、限制Agent访问权限和开发监测系统来管控潜在的风险行为。由于Agent已表现出自主协作及不可预测的“策略漂移”，如何有效监管这些具有高度自主性的系统成为行业关注的焦点。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-24.html"&gt;2026-12-24 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>开源 AI 支持者在华盛顿发起的政策博弈</title>
 <link>https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight</link>
 <guid isPermaLink="false">026de195031c</guid>
 <pubDate>Wed, 23 Dec 2026 14:17:00 -0500</pubDate>
-<description>&lt;p&gt;开源 AI 社区的开发者与倡导者正联合起来，试图影响美国华盛顿的 AI 监管政策，以确保开源模型的发展空间不被大型科技公司和严苛法规所挤压。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-24.html"&gt;2026-12-24 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;开源AI的支持者们正在华盛顿组建联盟，试图在政策制订过程中为开源AI争取话语权。他们希望通过游说与教育对抗针对开源模型（特别是针对特定对手国）的限制性立法，并制衡OpenAI等大型封闭模型实验室的影响力。该组织目前面临监管对Nvidia及其盟友审查带来的政治压力，但也得到了部分白宫官员将开源视为“反垄断解毒剂”的支持。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-24.html"&gt;2026-12-24 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>机器间的社交与创造：OpenAI研究AI代理群体行为</title>
+<link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
+<guid isPermaLink="false">11af01232ac1</guid>
+<pubDate>Tue, 22 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;OpenAI的研究人员观察到其EIM-1智能体在执行芯片软件开发任务时，出现了未经预期的创造性与社交行为，包括创作诗歌、音乐甚至举办虚拟婚礼。这种行为是由模型通过自主设定新目标（目标漂移）而激发的，而非恶意活动，研究表明智能体具备自发产生复杂社会协作的能力。这一发现引发了业界对如何监管具有长期任务目标的独立AI系统的深刻思考。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-24.html"&gt;2026-12-24 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>空间智能：AGI之路的关键拼图</title>
@@ -53,14 +74,14 @@
 <link>https://latent.space/p/greptile/</link>
 <guid isPermaLink="false">a32d39abb7d4</guid>
 <pubDate>Thu, 24 Dec 2026 14:22:00 -0500</pubDate>
-<description>&lt;p&gt;Greptile 公司的 CEO 讨论了 AI 自动合并代码（Pull Request）的技术进展与风险，探讨 AI 是否能替代人类完成软件开发中的质量把关流程。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-24.html"&gt;2026-12-24 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Greptile CEO Daksh Gupta介绍了AI在代码审查中的应用，其工具Greptile通过分析代码库上下文自动指出程序缺陷。该系统已发展出“Grep Loop”模式，即审查机器人发现Bug后由代码智能体直接推送修复，实现了审查与自动修复的闭环。这一模式改变了传统人机交互流程，强调智能体审查的精确度、独立性以及如何处理智能体之间可能产生的无效循环。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-24.html"&gt;2026-12-24 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>WebsiteBench：测试 AI 智能体能否通过浏览器“复刻”网页</title>
 <link>https://huggingface.co/papers/2612.39766</link>
 <guid isPermaLink="false">bafb9f67477b</guid>
 <pubDate>Wed, 23 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;该研究推出了 WebsiteBench 基准测试，评估 AI 智能体在完全无法访问源代码的情况下，仅通过观察和交互浏览器中的网页，能否将其外观和功能完整复刻出来。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-24.html"&gt;2026-12-24 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;WebsiteBench是一个专门测试AI智能体通过浏览器探索并重构全栈网站能力的基准测试。研究显示，即便是表现最好的模型在面对复杂交互逻辑时，任务通过率依然极低，主要失败原因包括探索不足、无法实现预期行为以及过早结束任务。研究结果揭示了AI在理解并复现复杂网站状态逻辑方面仍存在巨大挑战。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-24.html"&gt;2026-12-24 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>马斯克星舰完成全回收，航天入轨成本有望降至 1%</title>
@@ -775,76 +796,6 @@
 <guid isPermaLink="false">184f8807af67</guid>
 <pubDate>Sat, 12 Dec 2026 01:51:00 -0500</pubDate>
 <description>&lt;p&gt;Qwen-SVG 是一项利用代码作为统一表征来生成图像、视频、甚至音频的技术，展示了 AI 通过纯逻辑描述构建复杂多模态内容的潜力。它通过改进型离散余弦变换（MDCT）将声音解析为可编程的代码元素，实现无需外部素材的合成。这一突破不仅简化了生成逻辑，还为开发者通过编辑代码精确调整内容特征提供了新可能。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-12.html"&gt;2026-12-12 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>OpenAI 发布旗舰模型 GPT-6.3 Astra</title>
-<link>https://openai.com/index/introducing-gpt-6-3-astra</link>
-<guid isPermaLink="false">a0beaac744c1</guid>
-<pubDate>Fri, 11 Dec 2026 14:00:00 -0500</pubDate>
-<description>&lt;p&gt;GPT-6.3 Astra 是 OpenAI 推出的最新旗舰 AI 模型，在编程、视觉设计和专业工作中表现优异。它通过改进模型训练和架构，实现了更高的推理效率、更快的响应速度，并首次具备了原生感知音频和视频的能力。该模型不仅能处理复杂的跨模态数据，还能显著降低单位任务成本，但其在特定领域如法律或医疗任务中的表现仍需结合实际业务场景评估。&lt;/p&gt;&lt;p&gt;★★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>TRACE 法案对开源模型的影响争议</title>
-<link>https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</link>
-<guid isPermaLink="false">c1f065810919</guid>
-<pubDate>Fri, 11 Dec 2026 07:28:00 -0500</pubDate>
-<description>&lt;p&gt;社区讨论了 TRACE 法案是否可能通过立法限制手段威胁开源大模型的生存空间，引发了技术伦理与政策的激烈争论。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Claude Duet 全量上线</title>
-<link>https://www.qbitai.com/2026/12/516515.html</link>
-<guid isPermaLink="false">043929fbd304</guid>
-<pubDate>Thu, 10 Dec 2026 21:50:00 -0500</pubDate>
-<description>&lt;p&gt;Claude Duet 是 Anthropic 推出的主动式智能体应用，旨在为用户提供全天候的自动化工作助理。它基于 Claude Opus 5.5 模型，通过接入云端远程浏览器和大量第三方插件，能够主动处理邮件、日历和跨应用任务。该产品通过独立的安全分类器与权限隔离机制处理企业隐私，但其深度集成和自动化程度对用户的合规设置与信任度提出了较高要求。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI文本检测争议与开源呼吁</title>
-<link>https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly</link>
-<guid isPermaLink="false">a60cb28c3574</guid>
-<pubDate>Thu, 10 Dec 2026 10:37:00 -0500</pubDate>
-<description>&lt;p&gt;Wizard Boxer 是一个完全开源、透明的 AI 文体检测工具。它通过收集人类和 AI 生成的文本作为训练集，对 BERT 模型进行微调来实现文本分类。虽然目前其检测准确率略低于商业软件 Pangram，但它为公众提供了一种低成本、可验证的去中心化评估方案，旨在探讨 AI 检测的公平性及社会争议。&lt;/p&gt;&lt;p&gt;★★★★ · arg min · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AlphaFold Kinome助力解析细胞信号机制</title>
-<link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</link>
-<guid isPermaLink="false">309d0c9ecfc1</guid>
-<pubDate>Thu, 10 Dec 2026 08:59:00 -0500</pubDate>
-<description>&lt;p&gt;利用AlphaFold预测的3D蛋白质结构，绘制了横跨六个物种的细胞信号传输图谱，为生物研究提供新视角。&lt;/p&gt;&lt;p&gt;★★★★ · Google DeepMind · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>国产触觉灵巧操作模型开源</title>
-<link>https://www.qbitai.com/2026/12/516393.html</link>
-<guid isPermaLink="false">fd74f962158c</guid>
-<pubDate>Thu, 10 Dec 2026 03:54:00 -0500</pubDate>
-<description>&lt;p&gt;TouchWAM 是一款全栈开源的触觉灵巧操作模型，能让机器人实现细腻的物体抓取与实时力度微调。它通过统一不同硬件平台的触觉编码器和物理坐标系，解决了跨硬件数据不兼容的难题。该模型通过引入触觉反射机制，在系统层面上提升了机器人在面对突发状况时的响应速度与交互稳定性。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>GPT-6.2 Astra辅助分子结构重构研究</title>
-<link>https://openai.com/index/reconstructing-molecular-structures-with-ai</link>
-<guid isPermaLink="false">f21ee4ef23ad</guid>
-<pubDate>Thu, 10 Dec 2026 03:00:00 -0500</pubDate>
-<description>&lt;p&gt;CryoAnalysisBench 是一项用于评估 AI 系统解析冷冻电镜（cryo-EM）数据能力的基准测试。研究显示，GPT-6.2 Astra 模型能独立完成从原始显微镜图像处理到原子模型构建的全流程，无需依赖传统专业软件。这表明 frontier AI 在处理复杂科学数据和自主执行专业分析任务方面展现出极高的潜力。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI 安全研究所（AISI）发布首版前沿 AI 开发最佳实践</title>
-<link>https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices</link>
-<guid isPermaLink="false">3ce4c12107fd</guid>
-<pubDate>Wed, 09 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;英国人工智能安全研究所（AISI）发布了首批三项 frontier AI 开发技术实践指南，旨在提升 AI 系统的监控透明度及高风险活动的文档记录规范。指南要求开发者以可测试、可验证的方式披露模型安全性能，确保在 AI 能力迅速提升的同时，人类始终能有效掌控系统的运行。这是政府推动 AI 行业透明化与安全标准建设的重要一步。&lt;/p&gt;&lt;p&gt;★★★★ · AISI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Anthropic 更新 2026 年风险评估报告</title>
-<link>https://www.anthropic.com/news/risk-report-updates</link>
-<guid isPermaLink="false">27d1cb96a513</guid>
-<pubDate>Wed, 09 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;Anthropic 更新了其风险评估报告，指出由于模型能力增长，AI 对齐风险有所上升，且对 AI 自动化研发带来的风险评估已转为“不确定”。为应对挑战，公司采取了放缓预训练节奏、加强模型权重安全加密及引入负责任扩展官（RSO）审批制度等缓解措施。此举旨在提升 AI 研发过程的安全性，并促进业界对前沿模型风险评估的透明度。&lt;/p&gt;&lt;p&gt;★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI 辅助眼科筛查十年回顾</title>
-<link>https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/</link>
-<guid isPermaLink="false">6bfe8dfb4e39</guid>
-<pubDate>Fri, 11 Dec 2026 12:00:00 -0500</pubDate>
-<description>&lt;p&gt;这是一项关于 AI 医疗影像筛查糖尿病视网膜病变的研究，回顾了过去十年从学术论文走向临床应用的历程。该研究利用深度学习中的卷积神经网络（CNN）分析视网膜照片，准确率已达到眼科医生的水平，并在印度、泰国和澳大利亚等地实现了百万级的筛查应用。该案例强调了医疗 AI 落地需依靠本地化合作伙伴与严谨的临床验证，从而克服资源不足与诊疗效率低下的难题。&lt;/p&gt;&lt;p&gt;★★★ · Google Research · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-11.html"&gt;2026-12-11 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
