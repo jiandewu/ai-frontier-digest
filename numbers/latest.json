@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-25",
-   "value": 3557.74,
-   "previous": 3583.72,
+   "date": "2026-12-24",
+   "value": 3583.72,
+   "previous": 3578.63,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -95,19 +95,19 @@
  "news": [
   {
    "section": "AI",
-   "number": "82%",
-   "label": "新药结构预测成功率",
-   "title": "国产AI刷新纪录：新药结构预测成功率提升至82%",
-   "link": "https://www.qbitai.com/2026/12/519324.html"
+   "number": "17个",
+   "label": "自动化系统组成的AI智能体数量",
+   "title": "OpenAI展示多智能体协作应用案例",
+   "link": "https://www.qbitai.com/2026/12/519354.html"
   },
   {
    "section": "美股",
    "number": "2500亿美元",
-   "label": "SpaceX计划的AI芯片采购支出",
+   "label": "SpaceX计划采购AI芯片的金额",
    "title": "SpaceX传出2500亿美元AI芯片支出计划，英伟达股价应声上涨",
    "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-24.html#news-1"
   }
  ],
- "newsKey": "ai-026de195031c,ai-28d6296fcf06,ai-71c858f37b9e,ai-7250fe0ac9e4,ai-a32d39abb7d4,ai-bafb9f67477b,ai-d259095bd86a,ai-dfdc7d5d549d,market-2026-12-24-1,market-2026-12-24-2,market-2026-12-24-3,market-2026-12-24-4,market-2026-12-24-5,science-08ba113c0cbb,science-0d22c7404a81,science-6123bb61a7f0,science-7c437509558c,science-9a2c4ab75065,science-9b8d615d4f78,science-f3ffe535757b",
- "updated": "2026-12-25T07:54:21+00:00"
+ "newsKey": "ai-3ce1e1fb6adb,ai-a63f6d43c1a7,market-2026-12-24-1,market-2026-12-24-2,market-2026-12-24-3,market-2026-12-24-4,market-2026-12-24-5,science-244d6c119de6,science-63fd8ac6d280,science-8bd18a8d71a5,science-d3a32364a566,science-ecdd60f1d56f",
+ "updated": "2026-12-25T19:23:52+00:00"
 }
