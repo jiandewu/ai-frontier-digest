@@ -28,9 +28,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-24",
-   "value": 49359.4,
-   "previous": 49181.35,
+   "date": "2026-12-25",
+   "value": 49840.91,
+   "previous": 49873.28,
    "source": "https://fred.stlouisfed.org/series/CBBTCUSD"
   },
   {
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-24",
-   "value": 3583.72,
-   "previous": 3578.63,
+   "date": "2026-12-25",
+   "value": 3557.74,
+   "previous": 3583.72,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -94,20 +94,20 @@
  ],
  "news": [
   {
-   "section": "AI",
-   "number": "17个",
-   "label": "自动化系统组成的AI智能体数量",
-   "title": "OpenAI展示多智能体协作应用案例",
-   "link": "https://www.qbitai.com/2026/12/519354.html"
+   "section": "科学",
+   "number": "20倍",
+   "label": "恒星IRS4的质量约为太阳的倍数",
+   "title": "恒星形成区S106：宇宙中的雪天使",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
   },
   {
    "section": "美股",
-   "number": "2500亿美元",
-   "label": "SpaceX计划采购AI芯片的金额",
-   "title": "SpaceX传出2500亿美元AI芯片支出计划，英伟达股价应声上涨",
-   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-24.html#news-1"
+   "number": "50万辆",
+   "label": "特斯拉第四季度预计交付量",
+   "title": "特斯拉第四季度交付量预计突破50万辆创历史新高",
+   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-25.html#news-3"
   }
  ],
- "newsKey": "ai-3ce1e1fb6adb,ai-a63f6d43c1a7,market-2026-12-24-1,market-2026-12-24-2,market-2026-12-24-3,market-2026-12-24-4,market-2026-12-24-5,science-244d6c119de6,science-63fd8ac6d280,science-8bd18a8d71a5,science-d3a32364a566,science-ecdd60f1d56f",
- "updated": "2026-12-25T19:23:52+00:00"
+ "newsKey": "ai-15e445333e95,ai-c847fa290d61,ai-ed76c0b96ecd,market-2026-12-25-1,market-2026-12-25-2,market-2026-12-25-3,market-2026-12-25-4,market-2026-12-25-5,science-63fd8ac6d280,science-66805771f25e,science-8bd18a8d71a5,science-d3a32364a566,science-ecdd60f1d56f",
+ "updated": "2026-12-26T07:32:00+00:00"
 }
