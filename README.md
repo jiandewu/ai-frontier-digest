@@ -8,10 +8,10 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
+| ★★★★ | [开源模型性能追赶前沿 AI 的周期约为 11 个月](https://epoch.ai/data-insights/laptop-open-models-eci-gap) | 研究指出，高性能的开源模型在发布后约 11 个月内，其能力即可被笔记本电脑大小的本地模型所追赶。这意味着前沿 AI 能力正快速向个人硬件普及，对开发者和硬件生态具有重要参考意义。 | Hacker News |
 | ★★★★ | [DeepSeek发布高性价比图片搜索API](https://www.qbitai.com/2026/12/519626.html) | DeepSeek推出了支持文图互搜及局部检索的图片搜索API，并以极低的调用成本吸引开发者，极大降低了视觉搜索功能的集成门槛。 | 量子位 |
-| ★★★★ | [关于 Anthropic 是否利用用户数据训练 RL 环境的讨论](https://news.ycombinator.com/item?id=51050528) | 社区讨论 Anthropic 是否会将用户退出数据训练（opted-out traces）的行为轨迹用于强化学习（RL）环境的构建。这反映了用户对大模型隐私保护和数据合规性的高度敏感。 | Hacker News |
-| ★★★★ | [OpenAI展示多智能体协作应用案例](https://www.qbitai.com/2026/12/519354.html) | OpenAI演示了由17个AI智能体（Agent）组成的自动化系统，模拟完成了从策划到执行的复杂婚礼筹备过程，展示了多智能体协作的潜力。 | 量子位 |
-| ★★★ | [Anthropic员工确认Opus 5.6的安全规则审查机制](https://twitter.com/_sholtodouglas/status/2136543791209455758) | 员工确认了Opus 5.6模型在处理合规性规则和防范机制（Guardrails）方面存在过度谨慎的倾向，引发社区讨论。 | Hacker News |
+| ★★★★ | [Anthropic被曝限制员工参与开源AI研究](https://www.qbitai.com/2026/12/519486.html) | 有报道称AI公司Anthropic对员工参与外部开放研究项目施加限制，引发了业界对大模型企业封闭化趋势的关注。 | 量子位 |
+| ★★★ | [Inference Cooperative：探索分布式模型推理](https://docs.inference.coop/) | Inference Cooperative 探讨了一种通过社区协作进行模型推理的模式，旨在降低运行大型语言模型所需的算力成本。这对于关注 AI 基础设施架构及开源生态的开发者具有参考意义。 | Hacker News |
 | ★★★ | [RSIBench：评估 AI Agent 自我优化能力](https://huggingface.co/papers/2612.41450) | RSIBench 是一个基准测试，用于衡量 AI Agent（智能体）是否能递归修改并完善其自身的工具与测试框架，并评估这种优化是否具有跨任务的泛化能力。 | HF Daily Papers |
 
 <!-- latest:end -->
@@ -20,8 +20,8 @@
 
 <!-- archive:start -->
 
-- [2026-12-26](digest/2026/2026-12-26.md)：3 条精选
-- [2026-12-25](digest/2026/2026-12-25.md)：5 条精选
+- [2026-12-26](digest/2026/2026-12-26.md)：4 条精选
+- [2026-12-25](digest/2026/2026-12-25.md)：4 条精选
 - [2026-12-24](digest/2026/2026-12-24.md)：9 条精选
 - [2026-12-23](digest/2026/2026-12-23.md)：9 条精选
 - [2026-12-22](digest/2026/2026-12-22.md)：10 条精选
