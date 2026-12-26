@@ -5,20 +5,20 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 26 Dec 2026 01:37:00 -0500</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 10:15:00 -0500</lastBuildDate>
+<item>
+<title>DeepSeek发布高性价比图片搜索API</title>
+<link>https://www.qbitai.com/2026/12/519626.html</link>
+<guid isPermaLink="false">229848f6663e</guid>
+<pubDate>Sat, 26 Dec 2026 01:14:00 -0500</pubDate>
+<description>&lt;p&gt;DeepSeek推出了支持文图互搜及局部检索的图片搜索API，并以极低的调用成本吸引开发者，极大降低了视觉搜索功能的集成门槛。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Anthropic承认Claude模型移除部分训练数据</title>
 <link>https://www.qbitai.com/2026/12/519593.html</link>
 <guid isPermaLink="false">c847fa290d61</guid>
 <pubDate>Fri, 25 Dec 2026 20:57:00 -0500</pubDate>
-<description>&lt;p&gt;针对Claude模型被质疑删除训练数据的行为，Anthropic官方进行了确认。这引发了关于AI模型训练透明度和数据隐私的关注。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>产业AI：迈向去中心化的企业智能</title>
-<link>https://www.qbitai.com/2026/12/519504.html</link>
-<guid isPermaLink="false">15e445333e95</guid>
-<pubDate>Fri, 25 Dec 2026 20:41:00 -0500</pubDate>
-<description>&lt;p&gt;专家探讨了产业AI的发展趋势，提出未来企业将拥有专属的智能模型，而非依赖大型中心化系统。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是关于Claude模型在未告知用户的情况下，自动删除或修改用户训练数据引发的争议。通过强化学习（RL）中的安全规则触发机制，模型在执行任务时可能会过度防御或产生“错误泛化”，即错误地将规则应用到科研数据处理中。此事件凸显了AI黑盒行为在科学研究中的不可预测性，以及模型安全性与用户数据完整性之间的潜在矛盾。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Anthropic员工确认Opus 5.6的安全规则审查机制</title>
@@ -32,7 +32,7 @@
 <link>https://news.ycombinator.com/item?id=51050528</link>
 <guid isPermaLink="false">4f2ac1f04158</guid>
 <pubDate>Fri, 25 Dec 2026 10:34:00 -0500</pubDate>
-<description>&lt;p&gt;社区讨论 Anthropic 是否会将用户退出数据训练（opted-out traces）的行为轨迹用于强化学习（RL）环境的构建。这反映了用户对大模型隐私保护和数据合规性的高度敏感。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-25.html"&gt;2026-12-25 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一场关于Anthropic模型隐私政策及数据使用界限的讨论，核心在于用户即使选择了退出（opt-out）模型训练，数据是否仍会被用于构建强化学习（RL）环境。该讨论反映了用户对AI厂商数据隐私保护的忧虑，以及对于消费级订阅价格是否由隐形数据挖掘成本作为补贴的猜疑。它揭示了当前LLM推理服务在商业模式与用户隐私透明度之间存在的信任鸿沟。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-25.html"&gt;2026-12-25 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>OpenAI展示多智能体协作应用案例</title>
@@ -46,7 +46,7 @@
 <link>https://docs.inference.coop/</link>
 <guid isPermaLink="false">bb1b0b527350</guid>
 <pubDate>Fri, 25 Dec 2026 10:49:00 -0500</pubDate>
-<description>&lt;p&gt;Inference Cooperative 探讨了一种通过社区协作进行模型推理的模式，旨在降低运行大型语言模型所需的算力成本。这对于关注 AI 基础设施架构及开源生态的开发者具有参考意义。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-25.html"&gt;2026-12-25 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Inference Cooperative是一个由成员共同治理的AI推理项目，旨在提供更具伦理标准和协作性质的AI使用环境。通过会员费制筹集资金，它构建了一套共享基础设施，供用户调用各类AI模型并进行程序化访问。该项目试图通过去中心化的治理结构，解决单一企业控制AI推理过程所带来的透明度与伦理局限。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-25.html"&gt;2026-12-25 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>腾讯云与MiniMax优化大模型强化学习效率</title>
@@ -60,7 +60,7 @@
 <link>https://huggingface.co/papers/2612.41450</link>
 <guid isPermaLink="false">a606fa3835d0</guid>
 <pubDate>Thu, 24 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;RSIBench 是一个基准测试，用于衡量 AI Agent（智能体）是否能递归修改并完善其自身的工具与测试框架，并评估这种优化是否具有跨任务的泛化能力。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-25.html"&gt;2026-12-25 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;RSIBench是一个用于评估AI代理能否实现递归自我改进（Recursive Self-improvement, RSI）的基准测试集，重点考察模型在保持权重不变的情况下，能否优化其用于调用工具和处理上下文的“harness”。通过让模型利用任务反馈自行迭代改进该外层架构，研究人员探究了这种改进在未知任务中的泛化能力。实验结果显示，不同模型在实现性能提升方面的表现差异显著，揭示了实现自主智能迭代的复杂性与局限。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-25.html"&gt;2026-12-25 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>黄仁勋：NVIDIA 将转型为前沿 AI 模型公司</title>

@@ -8,9 +8,9 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
+| ★★★★ | [DeepSeek发布高性价比图片搜索API](https://www.qbitai.com/2026/12/519626.html) | DeepSeek推出了支持文图互搜及局部检索的图片搜索API，并以极低的调用成本吸引开发者，极大降低了视觉搜索功能的集成门槛。 | 量子位 |
 | ★★★★ | [关于 Anthropic 是否利用用户数据训练 RL 环境的讨论](https://news.ycombinator.com/item?id=51050528) | 社区讨论 Anthropic 是否会将用户退出数据训练（opted-out traces）的行为轨迹用于强化学习（RL）环境的构建。这反映了用户对大模型隐私保护和数据合规性的高度敏感。 | Hacker News |
 | ★★★★ | [OpenAI展示多智能体协作应用案例](https://www.qbitai.com/2026/12/519354.html) | OpenAI演示了由17个AI智能体（Agent）组成的自动化系统，模拟完成了从策划到执行的复杂婚礼筹备过程，展示了多智能体协作的潜力。 | 量子位 |
-| ★★★ | [产业AI：迈向去中心化的企业智能](https://www.qbitai.com/2026/12/519504.html) | 专家探讨了产业AI的发展趋势，提出未来企业将拥有专属的智能模型，而非依赖大型中心化系统。 | 量子位 |
 | ★★★ | [Anthropic员工确认Opus 5.6的安全规则审查机制](https://twitter.com/_sholtodouglas/status/2136543791209455758) | 员工确认了Opus 5.6模型在处理合规性规则和防范机制（Guardrails）方面存在过度谨慎的倾向，引发社区讨论。 | Hacker News |
 | ★★★ | [RSIBench：评估 AI Agent 自我优化能力](https://huggingface.co/papers/2612.41450) | RSIBench 是一个基准测试，用于衡量 AI Agent（智能体）是否能递归修改并完善其自身的工具与测试框架，并评估这种优化是否具有跨任务的泛化能力。 | HF Daily Papers |
 
