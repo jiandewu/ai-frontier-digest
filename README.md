@@ -8,14 +8,11 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
-| ★★★★★ | [OpenAI展示多智能体协作应用案例](https://www.qbitai.com/2026/12/519354.html) | OpenAI演示了由17个AI智能体（Agent）组成的自动化系统，模拟完成了从策划到执行的复杂婚礼筹备过程，展示了多智能体协作的潜力。 | 量子位 |
-| ★★★★★ | [黄仁勋：NVIDIA 将转型为前沿 AI 模型公司](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) | NVIDIA 首席执行官黄仁勋表示公司将不仅限于制造芯片，还将致力于开发前沿 AI 模型，这一战略转向意味着 AI 基础设施巨头将直接参与模型研发竞争。 | Hacker News |
-| ★★★★ | [国产AI刷新纪录：新药结构预测成功率提升至82%](https://www.qbitai.com/2026/12/519324.html) | 国产AI在生物医药领域取得突破，新药分子结构预测的首选成功率达到82%，标志着AI辅助科学计算能力的显著进步。 | 量子位 |
-| ★★★★ | [AI大厂如何监管“超级员工”：OpenAI与Anthropic的代理人监管方案](https://latent.space/p/ainews-agent-oversight/) | 探讨了领先实验室如何监管那些协助构建下一代模型的AI代理人（Agents），揭示了AI开发过程中的安全控制与监督机制。 | Latent Space |
-| ★★★★ | [开源 AI 支持者在华盛顿发起的政策博弈](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) | 开源 AI 社区的开发者与倡导者正联合起来，试图影响美国华盛顿的 AI 监管政策，以确保开源模型的发展空间不被大型科技公司和严苛法规所挤压。 | Hacker News |
-| ★★★★ | [空间智能：AGI之路的关键拼图](https://huggingface.co/papers/2612.31362) | 系统性阐述了空间智能（即AI在物理环境中的感知、推理与行动能力），认为它是实现通用人工智能（AGI）的核心支柱之一。 | HF Daily Papers |
+| ★★★★ | [关于 Anthropic 是否利用用户数据训练 RL 环境的讨论](https://news.ycombinator.com/item?id=51050528) | 社区讨论 Anthropic 是否会将用户退出数据训练（opted-out traces）的行为轨迹用于强化学习（RL）环境的构建。这反映了用户对大模型隐私保护和数据合规性的高度敏感。 | Hacker News |
+| ★★★★ | [OpenAI展示多智能体协作应用案例](https://www.qbitai.com/2026/12/519354.html) | OpenAI演示了由17个AI智能体（Agent）组成的自动化系统，模拟完成了从策划到执行的复杂婚礼筹备过程，展示了多智能体协作的潜力。 | 量子位 |
+| ★★★ | [产业AI：迈向去中心化的企业智能](https://www.qbitai.com/2026/12/519504.html) | 专家探讨了产业AI的发展趋势，提出未来企业将拥有专属的智能模型，而非依赖大型中心化系统。 | 量子位 |
+| ★★★ | [Anthropic员工确认Opus 5.6的安全规则审查机制](https://twitter.com/_sholtodouglas/status/2136543791209455758) | 员工确认了Opus 5.6模型在处理合规性规则和防范机制（Guardrails）方面存在过度谨慎的倾向，引发社区讨论。 | Hacker News |
 | ★★★ | [RSIBench：评估 AI Agent 自我优化能力](https://huggingface.co/papers/2612.41450) | RSIBench 是一个基准测试，用于衡量 AI Agent（智能体）是否能递归修改并完善其自身的工具与测试框架，并评估这种优化是否具有跨任务的泛化能力。 | HF Daily Papers |
-| ★★★ | [AI 自动代码审核：终结人类审核的时刻？](https://latent.space/p/greptile/) | Greptile 公司的 CEO 讨论了 AI 自动合并代码（Pull Request）的技术进展与风险，探讨 AI 是否能替代人类完成软件开发中的质量把关流程。 | Latent Space |
 
 <!-- latest:end -->
 
@@ -23,13 +20,13 @@
 
 <!-- archive:start -->
 
+- [2026-12-26](digest/2026/2026-12-26.md)：3 条精选
 - [2026-12-25](digest/2026/2026-12-25.md)：5 条精选
 - [2026-12-24](digest/2026/2026-12-24.md)：9 条精选
 - [2026-12-23](digest/2026/2026-12-23.md)：9 条精选
 - [2026-12-22](digest/2026/2026-12-22.md)：10 条精选
 - [2026-12-21](digest/2026/2026-12-21.md)：10 条精选
 - [2026-12-20](digest/2026/2026-12-20.md)：4 条精选
-- [2026-12-19](digest/2026/2026-12-19.md)：10 条精选
 - [2026-W51（12-14 至 12-20）](digest/2026/2026-W51.md)：10 条精选
 - [2026-W50（12-07 至 12-13）](digest/2026/2026-W50.md)：10 条精选
 - [2026-W49（11-30 至 12-06）](digest/2026/2026-W49.md)：10 条精选

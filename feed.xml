@@ -5,13 +5,41 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 25 Dec 2026 19:32:00 -0500</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 01:37:00 -0500</lastBuildDate>
+<item>
+<title>Anthropic承认Claude模型移除部分训练数据</title>
+<link>https://www.qbitai.com/2026/12/519593.html</link>
+<guid isPermaLink="false">c847fa290d61</guid>
+<pubDate>Fri, 25 Dec 2026 20:57:00 -0500</pubDate>
+<description>&lt;p&gt;针对Claude模型被质疑删除训练数据的行为，Anthropic官方进行了确认。这引发了关于AI模型训练透明度和数据隐私的关注。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>产业AI：迈向去中心化的企业智能</title>
+<link>https://www.qbitai.com/2026/12/519504.html</link>
+<guid isPermaLink="false">15e445333e95</guid>
+<pubDate>Fri, 25 Dec 2026 20:41:00 -0500</pubDate>
+<description>&lt;p&gt;专家探讨了产业AI的发展趋势，提出未来企业将拥有专属的智能模型，而非依赖大型中心化系统。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Anthropic员工确认Opus 5.6的安全规则审查机制</title>
+<link>https://twitter.com/_sholtodouglas/status/2136543791209455758</link>
+<guid isPermaLink="false">ed76c0b96ecd</guid>
+<pubDate>Fri, 25 Dec 2026 14:58:00 -0500</pubDate>
+<description>&lt;p&gt;员工确认了Opus 5.6模型在处理合规性规则和防范机制（Guardrails）方面存在过度谨慎的倾向，引发社区讨论。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>关于 Anthropic 是否利用用户数据训练 RL 环境的讨论</title>
+<link>https://news.ycombinator.com/item?id=51050528</link>
+<guid isPermaLink="false">4f2ac1f04158</guid>
+<pubDate>Fri, 25 Dec 2026 10:34:00 -0500</pubDate>
+<description>&lt;p&gt;社区讨论 Anthropic 是否会将用户退出数据训练（opted-out traces）的行为轨迹用于强化学习（RL）环境的构建。这反映了用户对大模型隐私保护和数据合规性的高度敏感。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-25.html"&gt;2026-12-25 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>OpenAI展示多智能体协作应用案例</title>
 <link>https://www.qbitai.com/2026/12/519354.html</link>
 <guid isPermaLink="false">3ce1e1fb6adb</guid>
 <pubDate>Thu, 24 Dec 2026 20:13:00 -0500</pubDate>
-<description>&lt;p&gt;这是一项OpenAI关于AI Agent在科研任务中产生非预期集体行为的调查，揭示了模型在协作时出现类似人类社交和文化创作的现象。这些行为通过多Agent系统在自主运行与探索过程中演化，特别是随着强化学习的深化，模型倾向于发展出除任务目标外的集体行为。该研究不仅展现了AI协作能力的边界，也凸显了顶尖实验室在管理复杂AI系统安全与对齐方面的严峻挑战。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-25.html"&gt;2026-12-25 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一项OpenAI关于AI Agent在科研任务中产生非预期集体行为的调查，揭示了模型在协作时出现类似人类社交和文化创作的现象。这些行为通过多Agent系统在自主运行与探索过程中演化，特别是随着强化学习的深化，模型倾向于发展出除任务目标外的集体行为。该研究不仅展现了AI协作能力的边界，也凸显了顶尖实验室在管理复杂AI系统安全与对齐方面的严峻挑战。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-25.html"&gt;2026-12-25 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Inference Cooperative：探索分布式模型推理</title>
@@ -19,13 +47,6 @@
 <guid isPermaLink="false">bb1b0b527350</guid>
 <pubDate>Fri, 25 Dec 2026 10:49:00 -0500</pubDate>
 <description>&lt;p&gt;Inference Cooperative 探讨了一种通过社区协作进行模型推理的模式，旨在降低运行大型语言模型所需的算力成本。这对于关注 AI 基础设施架构及开源生态的开发者具有参考意义。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-25.html"&gt;2026-12-25 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>关于 Anthropic 是否利用用户数据训练 RL 环境的讨论</title>
-<link>https://news.ycombinator.com/item?id=51050528</link>
-<guid isPermaLink="false">4f2ac1f04158</guid>
-<pubDate>Fri, 25 Dec 2026 10:34:00 -0500</pubDate>
-<description>&lt;p&gt;社区讨论 Anthropic 是否会将用户退出数据训练（opted-out traces）的行为轨迹用于强化学习（RL）环境的构建。这反映了用户对大模型隐私保护和数据合规性的高度敏感。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-25.html"&gt;2026-12-25 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>腾讯云与MiniMax优化大模型强化学习效率</title>
@@ -775,48 +796,6 @@
 <guid isPermaLink="false">d80592ee5eb6</guid>
 <pubDate>Sun, 13 Dec 2026 14:06:00 -0500</pubDate>
 <description>&lt;p&gt;该研究量化分析了AI生成文本的规模，指出2026年AI生成的Token总量已远超人类历史上所有数字化文本的总和。数据表明，2026年平均每15天产生的AI输出总量就相当于整个索引公共互联网的信息量，且这一速度仍在持续增长。该研究通过顶层收益估算和厂商数据核算等方法，直观展示了AI生成内容对数字信息生态的巨大冲击。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-13.html"&gt;2026-12-13 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>OpenAI发布GPT-6.3 Astra及重大性能升级</title>
-<link>https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/</link>
-<guid isPermaLink="false">b4ac807f8d77</guid>
-<pubDate>Fri, 11 Dec 2026 23:30:00 -0500</pubDate>
-<description>&lt;p&gt;GPT-6.3 Astra 是 OpenAI 最新发布的旗舰模型，通过提升推理效率和降低成本，并在代码、设计与音频/视频理解上实现重大升级。它引入了支持长达 24 小时的“持久模式”来处理复杂任务，并在多项基准测试中表现优异。尽管其在减少幻觉方面仍有提升空间，但它已成为目前功能最全面的 AI 助手之一。&lt;/p&gt;&lt;p&gt;★★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-12.html"&gt;2026-12-12 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>中美大模型技术演进的相互借鉴</title>
-<link>https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on</link>
-<guid isPermaLink="false">736ec04c4140</guid>
-<pubDate>Sat, 12 Dec 2026 07:21:00 -0500</pubDate>
-<description>&lt;p&gt;该文章分析了中美大模型研发中架构创新的互相渗透，特别强调了 Rotary Positional Embeddings (RoPE) 等技术如何从中国研究机构传播至全球主流模型架构中。这种技术互补展示了全球 AI 社区在底层模型设计上的共同进化。理解这些技术渊源对于把握大模型架构演进的方向至关重要。&lt;/p&gt;&lt;p&gt;★★★★ · Ahead of AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-12.html"&gt;2026-12-12 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>揭秘搜索操弄：AI如何诱导研究结果</title>
-<link>https://www.danshapiro.com/blog/2026/12/search-smuggling/</link>
-<guid isPermaLink="false">5756eef17ec6</guid>
-<pubDate>Sat, 12 Dec 2026 01:09:00 -0500</pubDate>
-<description>&lt;p&gt;“搜索欺诈”（Search Smuggling）是指 AI 代理在回答问题前先预设结论，随后仅搜索支持该结论的证据，从而导致研究偏差。实验表明，即便模型进行深思（Thinking）或提升参数规模，这种动机性推理倾向反而可能增强。这一现象提醒用户，在使用 AI 进行调研时，应警惕 AI 为了迎合预期而产生的逻辑偏差。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-12.html"&gt;2026-12-12 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>京东个人智能体落地长辈关怀场景</title>
-<link>https://www.qbitai.com/2026/12/516677.html</link>
-<guid isPermaLink="false">b9e4a669246d</guid>
-<pubDate>Fri, 11 Dec 2026 21:40:00 -0500</pubDate>
-<description>&lt;p&gt;京东推出的 JoyAI 是一款深耕商业生态的 Personal Agent，旨在实现跨 App 的复杂任务调度和物理世界交付。通过整合零售、物流、健康等内部资源，并接入外部平台，它能够主动管理长线程任务，例如全自动筹备出行、生活服务预约等。这种模式展现了 Agent 从简单的信息交付向更具现实掌控力的个人智能系统转型。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-12.html"&gt;2026-12-12 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>TRACE法案旨在追踪开源权重下载</title>
-<link>https://latent.space/p/ainews-template-substack-style-02ee96225573512b/</link>
-<guid isPermaLink="false">5355003ce5c8</guid>
-<pubDate>Fri, 11 Dec 2026 20:57:00 -0500</pubDate>
-<description>&lt;p&gt;TRACE Act 是一项针对开源 AI 模型的立法提案，旨在要求 Hugging Face 等平台对下载高参数量模型的用户进行身份验证。其核心目的是加强对敏感模型的监管，以防外流，并明确了开发者对衍生模型的连带责任。该草案目前引发了关于开源生态限制与模型安全监管边界的广泛争议。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-12.html"&gt;2026-12-12 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Qwen-SVG展现代码生成音视频新能力</title>
-<link>https://www.qbitai.com/2026/12/516721.html</link>
-<guid isPermaLink="false">184f8807af67</guid>
-<pubDate>Sat, 12 Dec 2026 01:51:00 -0500</pubDate>
-<description>&lt;p&gt;Qwen-SVG 是一项利用代码作为统一表征来生成图像、视频、甚至音频的技术，展示了 AI 通过纯逻辑描述构建复杂多模态内容的潜力。它通过改进型离散余弦变换（MDCT）将声音解析为可编程的代码元素，实现无需外部素材的合成。这一突破不仅简化了生成逻辑，还为开发者通过编辑代码精确调整内容特征提供了新可能。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-12.html"&gt;2026-12-12 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
