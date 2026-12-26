@@ -94,20 +94,13 @@
  ],
  "news": [
   {
-   "section": "科学",
-   "number": "20倍",
-   "label": "恒星IRS4的质量约为太阳的倍数",
-   "title": "恒星形成区S106：宇宙中的雪天使",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
-  },
-  {
    "section": "美股",
    "number": "50万辆",
-   "label": "特斯拉第四季度预计交付量",
+   "label": "特斯拉第四季度预计交付数量",
    "title": "特斯拉第四季度交付量预计突破50万辆创历史新高",
    "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-25.html#news-3"
   }
  ],
- "newsKey": "ai-15e445333e95,ai-c847fa290d61,ai-ed76c0b96ecd,market-2026-12-25-1,market-2026-12-25-2,market-2026-12-25-3,market-2026-12-25-4,market-2026-12-25-5,science-63fd8ac6d280,science-66805771f25e,science-8bd18a8d71a5,science-d3a32364a566,science-ecdd60f1d56f",
- "updated": "2026-12-26T07:32:00+00:00"
+ "newsKey": "ai-229848f6663e,ai-c847fa290d61,ai-ed76c0b96ecd,market-2026-12-25-1,market-2026-12-25-2,market-2026-12-25-3,market-2026-12-25-4,market-2026-12-25-5,science-75186a84b36d",
+ "updated": "2026-12-26T18:15:03+00:00"
 }
