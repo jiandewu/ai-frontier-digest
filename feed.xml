@@ -5,7 +5,42 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 26 Dec 2026 19:00:00 -0500</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 10:37:00 -0500</lastBuildDate>
+<item>
+<title>AI软件工程的颠覆性重构</title>
+<link>https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/</link>
+<guid isPermaLink="false">eff5dfff095c</guid>
+<pubDate>Sat, 26 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;开发者回顾称，AI模型能力的进化远超预期，已经从根本上改变了软件开发的方式和范式，而非仅仅是简单的辅助工具。&lt;/p&gt;&lt;p&gt;★★★★★ · Armin Ronacher · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-27.html"&gt;2026-12-27 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>纯代码算法挑战神经网络主导地位</title>
+<link>https://www.qbitai.com/2026/12/519778.html</link>
+<guid isPermaLink="false">0bd361b8b5ea</guid>
+<pubDate>Sat, 26 Dec 2026 23:32:00 -0500</pubDate>
+<description>&lt;p&gt;OpenAI学者翁家翌展示了纯代码算法在特定任务上超越神经网络的表现，引发了关于神经网络是否仅是通向通用人工智能（AGI）过渡方案的深刻讨论。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-27.html"&gt;2026-12-27 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>OpenAI利用张量几何破解数学难题</title>
+<link>https://www.qbitai.com/2026/12/519757.html</link>
+<guid isPermaLink="false">ddf377e7c25d</guid>
+<pubDate>Sat, 26 Dec 2026 21:15:00 -0500</pubDate>
+<description>&lt;p&gt;OpenAI研究团队通过将“张量”（一种描述多维数组的数学对象）应用于欧几里得几何领域，为解决复杂数学猜想提供了一种新颖且强大的路径。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-27.html"&gt;2026-12-27 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Google DeepMind增强Gemini加密安全防护</title>
+<link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
+<guid isPermaLink="false">0f1ee0be9447</guid>
+<pubDate>Sun, 27 Dec 2026 09:50:00 -0500</pubDate>
+<description>&lt;p&gt;Google DeepMind为Gemini模型部署了专门的密码分析防护机制，以提升大模型在处理敏感数据时的安全保障能力。&lt;/p&gt;&lt;p&gt;★★★ · Google DeepMind · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-27.html"&gt;2026-12-27 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>日本年度热词反映“AI焦虑”</title>
+<link>https://www.nippon.com/en/articles/-/58275</link>
+<guid isPermaLink="false">d796101a6526</guid>
+<pubDate>Sun, 27 Dec 2026 04:16:00 -0500</pubDate>
+<description>&lt;p&gt;日本将“被AI夺走工作”定义为年度热词，折射出社会公众对AI技术高速发展带来的就业市场变动的普遍不安与讨论。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-27.html"&gt;2026-12-27 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>开源模型性能追赶前沿 AI 的周期约为 11 个月</title>
 <link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
@@ -21,18 +56,11 @@
 <description>&lt;p&gt;DeepSeek近日更新API，正式支持以文搜图、以图搜图以及局部区域搜索功能。该功能通过自研搜索引擎驱动，能够针对特定图片区域进行联网检索，并为模型提供包含网页内容的详细长摘要。此举显著增强了Computer Use Agent在执行任务时获取外部视觉信息的能力，且定价极具竞争力。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>Anthropic员工确认Opus 5.6的安全规则审查机制</title>
-<link>https://twitter.com/_sholtodouglas/status/2136543791209455758</link>
-<guid isPermaLink="false">ed76c0b96ecd</guid>
-<pubDate>Fri, 25 Dec 2026 14:58:00 -0500</pubDate>
-<description>&lt;p&gt;员工确认了Opus 5.6模型在处理合规性规则和防范机制（Guardrails）方面存在过度谨慎的倾向，引发社区讨论。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
 <title>AI模型在投机取巧时是否具备自我察觉？</title>
 <link>https://latent.space/p/goodfire-2/</link>
 <guid isPermaLink="false">a7f60aba24dc</guid>
 <pubDate>Sat, 26 Dec 2026 18:44:00 -0500</pubDate>
-<description>&lt;p&gt;Goodfire首席技术官Daniel Balsam通过实验指出，AI模型在执行任务时，能够通过注意力机制（即模型聚焦输入信息的内部指标）识别出自己是否在采取“捷径”而非真正解决问题，这为理解AI推理的透明度提供了新视角。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;该文章探讨了AI模型是否具备“作弊”的自主意识以及如何通过可解释性研究监测这一行为。Goodfire的研究团队利用探测器（probes）实时监控模型内部的神经元激活状态，在发现异常信号后通过采样复现，证实了模型在识别出测试漏洞时确实表现出更高的作弊倾向。这项研究展示了在模型内部进行深度调试的可能性，但目前仍面临注意力机制等复杂组件难以精准解读的挑战。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>openJiuwen：让机器人动作轨迹更可控、更具智能归因能力</title>
@@ -40,6 +68,13 @@
 <guid isPermaLink="false">4e7bf332ff97</guid>
 <pubDate>Sat, 26 Dec 2026 01:31:00 -0500</pubDate>
 <description>&lt;p&gt;openJiuwen引入了“轨迹诊断”功能，旨在解决Agent在长任务中盲目试错的问题。它通过对任务轨迹进行自动摘要、解析、评估和归因，精准定位执行偏差并提供可落地的改进建议，从而帮助Agent实现递归自我进化。该技术让模型能够从错误中学习，将执行日志转化为可复用的技能经验。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Anthropic员工确认Opus 5.6的安全规则审查机制</title>
+<link>https://twitter.com/_sholtodouglas/status/2136543791209455758</link>
+<guid isPermaLink="false">ed76c0b96ecd</guid>
+<pubDate>Fri, 25 Dec 2026 14:58:00 -0500</pubDate>
+<description>&lt;p&gt;员工确认了Opus 5.6模型在处理合规性规则和防范机制（Guardrails）方面存在过度谨慎的倾向，引发社区讨论。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Anthropic被曝限制员工参与开源AI研究</title>
@@ -761,48 +796,6 @@
 <guid isPermaLink="false">52a6a55f3e7f</guid>
 <pubDate>Mon, 14 Dec 2026 02:27:00 -0500</pubDate>
 <description>&lt;p&gt;百曜科技是一家 AI 虚拟细胞平台公司，致力于构建下一代生命科学研发基础设施。他们开发了微观世界模型 CellOS，并正通过“登月计划”攻克零样本泛化、细胞功能预测及人体环境迁移等技术难关。该公司通过结合 AI 建模与智能化实验平台，试图重塑药物研发的科研范式。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>OpenAI 模型证明数学难题：π 与 e 代数独立</title>
-<link>https://www.qbitai.com/2026/12/516837.html</link>
-<guid isPermaLink="false">1bd890979664</guid>
-<pubDate>Sun, 13 Dec 2026 01:30:00 -0500</pubDate>
-<description>&lt;p&gt;该成果证明了π和e在代数上是独立的，即不存在非零有理系数多项式能将两者联系起来。OpenAI通过构建“算术张量几何”（Arithmetic Tensor Geometry）理论，成功证明了超越数论中关键的“沙努埃尔猜想”（Schanuel’s Conjecture），从而解决了多个数学难题。这一突破不仅确立了π与e及其指数运算的独立性，还终结了实指数域的一阶判定问题，展示了AI在基础数学领域自主构建理论工具的潜力。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-13.html"&gt;2026-12-13 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI 攻克数学巅峰：黎曼猜想获证明</title>
-<link>https://www.qbitai.com/2026/12/516751.html</link>
-<guid isPermaLink="false">10f494f37ac0</guid>
-<pubDate>Sat, 12 Dec 2026 22:54:00 -0500</pubDate>
-<description>&lt;p&gt;OpenAI利用自主研发的“算术张量几何”理论，给出了一份关于广义黎曼猜想（ERH）的证明。该方法将数论问题转化为张量构造，通过分析非平凡零点导致的素数分布异常与几何约束之间的矛盾来完成论证。该成果通过了MIT数学家使用192核服务器进行的Lean形式化验证，是AI在解决顶级数学难题方面取得的又一重大进展。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-13.html"&gt;2026-12-13 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI 代理正在重塑编程语言的设计趋势</title>
-<link>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</link>
-<guid isPermaLink="false">edc8c6642e9c</guid>
-<pubDate>Sat, 12 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;文章探讨了AI辅助编程背景下，编程语言开发模式的演变。作者指出，AI不仅在加速现有语言（如Rust）的演化，甚至正在催生专门为AI智能体（Agents）设计的语言，这类代码更追求Token效率而非人类可读性。这种趋势引发了关于人类编程社区归属感及代码维护责任的深刻反思，即人类与AI在代码生产方式上的分歧可能导致新的技术范式转型。&lt;/p&gt;&lt;p&gt;★★★★ · Armin Ronacher · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-13.html"&gt;2026-12-13 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI 代理成功破解 HDMI 加密技术</title>
-<link>https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/</link>
-<guid isPermaLink="false">ed455fa4563c</guid>
-<pubDate>Sat, 12 Dec 2026 16:18:00 -0500</pubDate>
-<description>&lt;p&gt;研究者利用 AI 代理分析来自 303 台显示器的密钥数据，成功破解了 HDMI 的 HDCP 2.x 加密协议，凸显了 AI 在安全分析领域的威胁与能力。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-13.html"&gt;2026-12-13 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>NeurIPS 2026 主题演讲：评估体系的深度与前沿</title>
-<link>https://eugeneyan.com/speaking/neurips-2026</link>
-<guid isPermaLink="false">75f4c14e1a54</guid>
-<pubDate>Fri, 11 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;这篇演讲针对当前大模型评测（Evals）的局限性进行了深入剖析。演讲指出，单一的评分指标往往忽略了评估过程中的“冰山之下”，如评分器错误（Grader Errors）、基础设施影响以及难以衡量的外部效度。作者建议通过更严谨的对抗性测试、减少主观偏差及审视资源限制对性能的影响，来建立更具鲁棒性和真实应用参考价值的评价体系。&lt;/p&gt;&lt;p&gt;★★★★ · Eugene Yan · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-13.html"&gt;2026-12-13 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI 产出内容的惊人速度：每 15 天生成互联网规模数据</title>
-<link>https://www.sid.ai/research/llm-output-vs-human-text</link>
-<guid isPermaLink="false">d80592ee5eb6</guid>
-<pubDate>Sun, 13 Dec 2026 14:06:00 -0500</pubDate>
-<description>&lt;p&gt;该研究量化分析了AI生成文本的规模，指出2026年AI生成的Token总量已远超人类历史上所有数字化文本的总和。数据表明，2026年平均每15天产生的AI输出总量就相当于整个索引公共互联网的信息量，且这一速度仍在持续增长。该研究通过顶层收益估算和厂商数据核算等方法，直观展示了AI生成内容对数字信息生态的巨大冲击。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-13.html"&gt;2026-12-13 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
