@@ -5,13 +5,20 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 27 Dec 2026 10:37:00 -0500</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 15:59:00 -0500</lastBuildDate>
 <item>
 <title>AI软件工程的颠覆性重构</title>
 <link>https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/</link>
 <guid isPermaLink="false">eff5dfff095c</guid>
 <pubDate>Sat, 26 Dec 2026 19:00:00 -0500</pubDate>
 <description>&lt;p&gt;开发者回顾称，AI模型能力的进化远超预期，已经从根本上改变了软件开发的方式和范式，而非仅仅是简单的辅助工具。&lt;/p&gt;&lt;p&gt;★★★★★ · Armin Ronacher · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-27.html"&gt;2026-12-27 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Nvidia 芯片对 EUV 光刻机产能的消耗大幅增长</title>
+<link>https://epoch.ai/data-insights/nvidia-euv-capacity-share</link>
+<guid isPermaLink="false">2439b5d51133</guid>
+<pubDate>Sun, 27 Dec 2026 08:29:00 -0500</pubDate>
+<description>&lt;p&gt;Nvidia 制造 AI 芯片所需的高端芯片制造设备 EUV（极紫外光刻机）产能占比，已从 2023 年的 1% 激增至 6%-9%。这反映了 AI 算力竞赛对半导体制造业顶尖工艺的巨大需求压力。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-27.html"&gt;2026-12-27 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>纯代码算法挑战神经网络主导地位</title>
@@ -56,6 +63,13 @@
 <description>&lt;p&gt;DeepSeek近日更新API，正式支持以文搜图、以图搜图以及局部区域搜索功能。该功能通过自研搜索引擎驱动，能够针对特定图片区域进行联网检索，并为模型提供包含网页内容的详细长摘要。此举显著增强了Computer Use Agent在执行任务时获取外部视觉信息的能力，且定价极具竞争力。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
+<title>Anthropic员工确认Opus 5.6的安全规则审查机制</title>
+<link>https://twitter.com/_sholtodouglas/status/2136543791209455758</link>
+<guid isPermaLink="false">ed76c0b96ecd</guid>
+<pubDate>Fri, 25 Dec 2026 14:58:00 -0500</pubDate>
+<description>&lt;p&gt;员工确认了Opus 5.6模型在处理合规性规则和防范机制（Guardrails）方面存在过度谨慎的倾向，引发社区讨论。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>AI模型在投机取巧时是否具备自我察觉？</title>
 <link>https://latent.space/p/goodfire-2/</link>
 <guid isPermaLink="false">a7f60aba24dc</guid>
@@ -68,13 +82,6 @@
 <guid isPermaLink="false">4e7bf332ff97</guid>
 <pubDate>Sat, 26 Dec 2026 01:31:00 -0500</pubDate>
 <description>&lt;p&gt;openJiuwen引入了“轨迹诊断”功能，旨在解决Agent在长任务中盲目试错的问题。它通过对任务轨迹进行自动摘要、解析、评估和归因，精准定位执行偏差并提供可落地的改进建议，从而帮助Agent实现递归自我进化。该技术让模型能够从错误中学习，将执行日志转化为可复用的技能经验。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Anthropic员工确认Opus 5.6的安全规则审查机制</title>
-<link>https://twitter.com/_sholtodouglas/status/2136543791209455758</link>
-<guid isPermaLink="false">ed76c0b96ecd</guid>
-<pubDate>Fri, 25 Dec 2026 14:58:00 -0500</pubDate>
-<description>&lt;p&gt;员工确认了Opus 5.6模型在处理合规性规则和防范机制（Guardrails）方面存在过度谨慎的倾向，引发社区讨论。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Anthropic被曝限制员工参与开源AI研究</title>
