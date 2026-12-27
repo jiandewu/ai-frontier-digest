@@ -11,7 +11,7 @@
 <link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
 <guid isPermaLink="false">a9af9ae6594c</guid>
 <pubDate>Sat, 26 Dec 2026 11:19:00 -0500</pubDate>
-<description>&lt;p&gt;研究指出，高性能的开源模型在发布后约 11 个月内，其能力即可被笔记本电脑大小的本地模型所追赶。这意味着前沿 AI 能力正快速向个人硬件普及，对开发者和硬件生态具有重要参考意义。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;该文章指出，小型开源模型（参数量在400亿以下）追赶顶尖闭源模型能力的时间差平均约为11个月。这些模型通过优化架构和训练技术，已能在个人笔记本电脑（如配备48GB内存的MacBook Pro）上本地运行，完成复杂的推理与编程任务。这不仅证明了小型化模型在离线环境下的实用价值，也标志着过去仅需云端支持的高级AI能力正在变得平民化。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>DeepSeek发布高性价比图片搜索API</title>
