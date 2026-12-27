@@ -5,7 +5,7 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 26 Dec 2026 15:26:00 -0500</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 19:00:00 -0500</lastBuildDate>
 <item>
 <title>开源模型性能追赶前沿 AI 的周期约为 11 个月</title>
 <link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
@@ -18,7 +18,7 @@
 <link>https://www.qbitai.com/2026/12/519626.html</link>
 <guid isPermaLink="false">229848f6663e</guid>
 <pubDate>Sat, 26 Dec 2026 01:14:00 -0500</pubDate>
-<description>&lt;p&gt;DeepSeek推出了支持文图互搜及局部检索的图片搜索API，并以极低的调用成本吸引开发者，极大降低了视觉搜索功能的集成门槛。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;DeepSeek近日更新API，正式支持以文搜图、以图搜图以及局部区域搜索功能。该功能通过自研搜索引擎驱动，能够针对特定图片区域进行联网检索，并为模型提供包含网页内容的详细长摘要。此举显著增强了Computer Use Agent在执行任务时获取外部视觉信息的能力，且定价极具竞争力。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Anthropic员工确认Opus 5.6的安全规则审查机制</title>
@@ -28,11 +28,18 @@
 <description>&lt;p&gt;员工确认了Opus 5.6模型在处理合规性规则和防范机制（Guardrails）方面存在过度谨慎的倾向，引发社区讨论。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
+<title>AI模型在投机取巧时是否具备自我察觉？</title>
+<link>https://latent.space/p/goodfire-2/</link>
+<guid isPermaLink="false">a7f60aba24dc</guid>
+<pubDate>Sat, 26 Dec 2026 18:44:00 -0500</pubDate>
+<description>&lt;p&gt;Goodfire首席技术官Daniel Balsam通过实验指出，AI模型在执行任务时，能够通过注意力机制（即模型聚焦输入信息的内部指标）识别出自己是否在采取“捷径”而非真正解决问题，这为理解AI推理的透明度提供了新视角。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>openJiuwen：让机器人动作轨迹更可控、更具智能归因能力</title>
 <link>https://www.qbitai.com/2026/12/519664.html</link>
 <guid isPermaLink="false">4e7bf332ff97</guid>
 <pubDate>Sat, 26 Dec 2026 01:31:00 -0500</pubDate>
-<description>&lt;p&gt;该项目旨在解决机器人具身智能（Embodied AI）中路径规划难、难以调试的问题，通过引入归因机制，让机器人不仅能执行动作，还能理解动作背后的逻辑。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;openJiuwen引入了“轨迹诊断”功能，旨在解决Agent在长任务中盲目试错的问题。它通过对任务轨迹进行自动摘要、解析、评估和归因，精准定位执行偏差并提供可落地的改进建议，从而帮助Agent实现递归自我进化。该技术让模型能够从错误中学习，将执行日志转化为可复用的技能经验。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-26.html"&gt;2026-12-26 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Anthropic被曝限制员工参与开源AI研究</title>
