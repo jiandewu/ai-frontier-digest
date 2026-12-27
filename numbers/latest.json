@@ -94,27 +94,20 @@
  ],
  "news": [
   {
-   "section": "AI",
-   "number": "48GB",
-   "label": "小型开源模型运行所需的内存大小",
-   "title": "开源模型性能追赶前沿 AI 的周期约为 11 个月",
-   "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
-  },
-  {
    "section": "科学",
-   "number": "1700万行",
-   "label": "AI生成广义黎曼猜想证明的代码量",
-   "title": "AI或破解数学难题，人类暂无法读懂证明过程",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm"
+   "number": "1亿年前",
+   "label": "月球样本中星尘信息的时间跨度",
+   "title": "月球表面或保存了千万年的恒星爆炸记录",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm"
   },
   {
    "section": "美股",
    "number": "13%",
-   "label": "分析师评级为买入的股票比例",
+   "label": "伯克希尔哈撒韦购入股票的分析师买入评级比例",
    "title": "Does Greg Abel Know Something Wall Street Doesn’t? Berkshire Hathaway’s Buying a Stock Just 13% of Analysts Rate a Buy.",
    "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-26.html#news-4"
   }
  ],
- "newsKey": "ai-229848f6663e,ai-4e7bf332ff97,ai-a7f60aba24dc,ai-a9af9ae6594c,ai-ed76c0b96ecd,market-2026-12-26-1,market-2026-12-26-2,market-2026-12-26-3,market-2026-12-26-4,market-2026-12-26-5,science-023c9c00d358,science-195103650152,science-2cecd07f7aaf,science-75186a84b36d",
- "updated": "2026-12-27T07:30:50+00:00"
+ "newsKey": "ai-0bd361b8b5ea,ai-0f1ee0be9447,ai-d796101a6526,ai-ddf377e7c25d,ai-eff5dfff095c,market-2026-12-26-1,market-2026-12-26-2,market-2026-12-26-3,market-2026-12-26-4,market-2026-12-26-5,science-113b7943aa86,science-d66b264cfd4e",
+ "updated": "2026-12-27T18:32:48+00:00"
 }
