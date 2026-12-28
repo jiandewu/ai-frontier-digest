@@ -6,9 +6,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-23",
-   "value": 7378.44,
-   "previous": 7318.07,
+   "date": "2026-12-24",
+   "value": 7430.93,
+   "previous": 7378.44,
    "source": "https://fred.stlouisfed.org/series/SP500"
   },
   {
@@ -39,9 +39,9 @@
    "unit": "",
    "decimals": 4,
    "change": "abs",
-   "date": "2026-12-18",
-   "value": 6.703,
-   "previous": 6.7052,
+   "date": "2026-12-24",
+   "value": 6.6785,
+   "previous": 6.704,
    "source": "https://fred.stlouisfed.org/series/DEXCHUS"
   },
   {
@@ -62,7 +62,7 @@
    "decimals": 0,
    "change": "pct",
    "date": "2026-12-28",
-   "value": 3613.5,
+   "value": 3609.5,
    "previous": 3646.7,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-28",
-   "value": 3553.67,
-   "previous": 3557.74,
+   "date": "2026-12-25",
+   "value": 3557.74,
+   "previous": 3583.72,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -94,20 +94,27 @@
  ],
  "news": [
   {
+   "section": "AI",
+   "number": "8 篇",
+   "label": "OpenAI发表的证明BSD猜想的论文数量",
+   "title": "OpenAI 攻克数学难题：完整证明 BSD 猜想",
+   "link": "https://www.qbitai.com/2026/12/519877.html"
+  },
+  {
    "section": "科学",
-   "number": "1亿年",
-   "label": "超新星爆发留下的放射性星尘距今时长",
-   "title": "月球表面或保存了千万年的恒星爆炸记录",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm"
+   "number": "6%",
+   "label": "美国煤炭消费量较去年的下降幅度",
+   "title": "美国煤炭行业持续衰退",
+   "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
   },
   {
    "section": "美股",
    "number": "5950亿美元",
-   "label": "五大云服务商预计面临的现金流缺口",
+   "label": "五大超大规模云服务商面临的现金流缺口规模",
    "title": "摩根大通预测科技巨头面临5950亿美元现金流缺口",
    "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-27.html#news-3"
   }
  ],
- "newsKey": "ai-5837efec41d7,ai-594b78570a58,market-2026-12-27-1,market-2026-12-27-2,market-2026-12-27-3,market-2026-12-27-4,market-2026-12-27-5,science-113b7943aa86,science-7fa5650a940a,science-8a4e4264343c,science-d66b264cfd4e",
- "updated": "2026-12-28T08:30:26+00:00"
+ "newsKey": "ai-44d61201e927,ai-5837efec41d7,ai-a2b15a690ec8,ai-b5ded3646b57,ai-fac814d7de66,market-2026-12-27-1,market-2026-12-27-2,market-2026-12-27-3,market-2026-12-27-4,market-2026-12-27-5,science-1d959f648758,science-262a61d1b9c3,science-5a4af2500231,science-610a3842738a,science-6961aaeed159,science-8ae15274167e,science-8d750b266973,science-bf1c2c3d1e2f",
+ "updated": "2026-12-28T23:27:59+00:00"
 }
