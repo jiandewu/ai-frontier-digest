@@ -5,7 +5,14 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 28 Dec 2026 02:22:00 -0500</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 14:25:00 -0500</lastBuildDate>
+<item>
+<title>OpenAI 攻克数学难题：完整证明 BSD 猜想</title>
+<link>https://www.qbitai.com/2026/12/519877.html</link>
+<guid isPermaLink="false">a2b15a690ec8</guid>
+<pubDate>Sun, 27 Dec 2026 19:37:00 -0500</pubDate>
+<description>&lt;p&gt;OpenAI 通过连续发表 8 篇论文，宣称已成功证明数学领域的“千禧年大奖难题”之一——BSD 猜想，展现了 AI 在科学发现中的前沿潜力。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Anthropic 工程师确认 Claude Desktop 植入“特洛伊木马”</title>
 <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
@@ -14,11 +21,25 @@
 <description>&lt;p&gt;针对 Claude Desktop 中疑似植入“特洛伊木马”（隐蔽的恶意后门程序）的讨论引发热议，相关工程师对此进行了回应。此事件引起了公众对 AI 客户端安全性和权限边界的极大关注。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>Anthropic 工程师引发伦理争议：AI 是否应在特定情况下拥有“杀人权”</title>
-<link>https://twitter.com/nicodalporto/status/2137242152950452287</link>
-<guid isPermaLink="false">594b78570a58</guid>
-<pubDate>Sun, 27 Dec 2026 18:05:00 -0500</pubDate>
-<description>&lt;p&gt;Anthropic 内部工程师讨论了 AI 是否应在某些极端场景下被允许采取致命行动。这一激进的观点触发了关于 AI 安全伦理（即 AI 对人类行为规范的约束）的深层讨论，值得关注。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>AI 娱乐产业的未来：生成式内容与实时互动世界</title>
+<link>https://latent.space/p/ai-media-2026/</link>
+<guid isPermaLink="false">fac814d7de66</guid>
+<pubDate>Mon, 28 Dec 2026 10:00:00 -0500</pubDate>
+<description>&lt;p&gt;展望 2026 年的 AI 娱乐，生成式模型不仅创造了爆款歌曲和短剧，还能构建实时可探索的交互式虚拟世界。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Anthropic 面临数据侵权与封号争议</title>
+<link>https://twitter.com/centendwiz/status/2137249654743941211</link>
+<guid isPermaLink="false">b5ded3646b57</guid>
+<pubDate>Mon, 28 Dec 2026 07:36:00 -0500</pubDate>
+<description>&lt;p&gt;关于 Anthropic 是否在未经许可的情况下使用科研人员数据，以及其账号封禁政策引发的社区舆论讨论。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>谷歌强化 Gemini 内容安全边界，新增数学问答拒绝机制</title>
+<link>https://www.qbitai.com/2026/12/519945.html</link>
+<guid isPermaLink="false">44d61201e927</guid>
+<pubDate>Mon, 28 Dec 2026 02:32:00 -0500</pubDate>
+<description>&lt;p&gt;谷歌对 Gemini 的数学能力设定了特定红线，涉及敏感议题时模型将拒绝回答，体现了大模型在安全性与合规性方面的调整。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI软件工程的颠覆性重构</title>
