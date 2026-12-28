@@ -5,48 +5,62 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 27 Dec 2026 15:59:00 -0500</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 02:22:00 -0500</lastBuildDate>
+<item>
+<title>Anthropic 工程师确认 Claude Desktop 植入“特洛伊木马”</title>
+<link>https://twitter.com/addyosmani/status/2137276318526148657</link>
+<guid isPermaLink="false">5837efec41d7</guid>
+<pubDate>Sun, 27 Dec 2026 21:32:00 -0500</pubDate>
+<description>&lt;p&gt;针对 Claude Desktop 中疑似植入“特洛伊木马”（隐蔽的恶意后门程序）的讨论引发热议，相关工程师对此进行了回应。此事件引起了公众对 AI 客户端安全性和权限边界的极大关注。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Anthropic 工程师引发伦理争议：AI 是否应在特定情况下拥有“杀人权”</title>
+<link>https://twitter.com/nicodalporto/status/2137242152950452287</link>
+<guid isPermaLink="false">594b78570a58</guid>
+<pubDate>Sun, 27 Dec 2026 18:05:00 -0500</pubDate>
+<description>&lt;p&gt;Anthropic 内部工程师讨论了 AI 是否应在某些极端场景下被允许采取致命行动。这一激进的观点触发了关于 AI 安全伦理（即 AI 对人类行为规范的约束）的深层讨论，值得关注。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>AI软件工程的颠覆性重构</title>
 <link>https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/</link>
 <guid isPermaLink="false">eff5dfff095c</guid>
 <pubDate>Sat, 26 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;开发者回顾称，AI模型能力的进化远超预期，已经从根本上改变了软件开发的方式和范式，而非仅仅是简单的辅助工具。&lt;/p&gt;&lt;p&gt;★★★★★ · Armin Ronacher · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-27.html"&gt;2026-12-27 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;作者认为软件工程正经历从人为主导向智能体（Agent）驱动的范式转移，编程环境正演变为更适合AI执行而非人类阅读的形式。虽然这种转变极大提升了生产力，使复杂的工程任务能快速完成，但也带来了职业认同危机与社区传承断层。这一趋势表明，软件开发的本质正在从构建逻辑转变为管理AI的输出，不仅挑战了现有的工程范式，也对人类程序员的职业未来提出了根本性的质询。&lt;/p&gt;&lt;p&gt;★★★★★ · Armin Ronacher · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-27.html"&gt;2026-12-27 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Nvidia 芯片对 EUV 光刻机产能的消耗大幅增长</title>
 <link>https://epoch.ai/data-insights/nvidia-euv-capacity-share</link>
 <guid isPermaLink="false">2439b5d51133</guid>
 <pubDate>Sun, 27 Dec 2026 08:29:00 -0500</pubDate>
-<description>&lt;p&gt;Nvidia 制造 AI 芯片所需的高端芯片制造设备 EUV（极紫外光刻机）产能占比，已从 2023 年的 1% 激增至 6%-9%。这反映了 AI 算力竞赛对半导体制造业顶尖工艺的巨大需求压力。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-27.html"&gt;2026-12-27 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;该文章估算Nvidia AI芯片对全球极紫外光（EUV）光刻机产能的需求占比，从2023年的1%激增至2026年的6%-9%。这种增长主要由计算芯片逻辑单元与高带宽内存（HBM）的制造需求驱动，且增速远超全球EUV产能的扩张速度。由于AI硬件高度依赖这种顶级芯片制造工艺，其供应瓶颈已成为AI行业发展的关键制约因素。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-27.html"&gt;2026-12-27 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>纯代码算法挑战神经网络主导地位</title>
 <link>https://www.qbitai.com/2026/12/519778.html</link>
 <guid isPermaLink="false">0bd361b8b5ea</guid>
 <pubDate>Sat, 26 Dec 2026 23:32:00 -0500</pubDate>
-<description>&lt;p&gt;OpenAI学者翁家翌展示了纯代码算法在特定任务上超越神经网络的表现，引发了关于神经网络是否仅是通向通用人工智能（AGI）过渡方案的深刻讨论。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-27.html"&gt;2026-12-27 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI工程师翁家翌通过实验证明，由AI生成的纯代码策略在视觉分类及强化学习任务中，可以不依赖神经网络或梯度下降实现高性能表现。其方法是利用大模型编写启发式代码（Heuristic Learning），直接处理环境反馈，在ImageNet等复杂任务上甚至击败了经典卷积神经网络。这一研究挑战了“复杂任务必须依赖深度学习”的既有常识，探索了更具可解释性与能效比的AI路径。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-27.html"&gt;2026-12-27 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>OpenAI利用张量几何破解数学难题</title>
 <link>https://www.qbitai.com/2026/12/519757.html</link>
 <guid isPermaLink="false">ddf377e7c25d</guid>
 <pubDate>Sat, 26 Dec 2026 21:15:00 -0500</pubDate>
-<description>&lt;p&gt;OpenAI研究团队通过将“张量”（一种描述多维数组的数学对象）应用于欧几里得几何领域，为解决复杂数学猜想提供了一种新颖且强大的路径。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-27.html"&gt;2026-12-27 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI与Anthropic的AI模型近期在多个数学猜想（如abc猜想、黎曼猜想）上取得了重大突破，其核心在于应用了一套名为“张量欧几里得几何”的数学框架。AI通过将矩阵乘法及复杂的数论问题转化为张量的几何定价与转换关系，从而巧妙绕过了传统代数计算的复杂性。尽管数学界对这种依赖AI与形式化验证工具Lean的“暴力破解”式证明表示疑虑，但这确实展示了AI在发现跨领域数学规律方面的惊人潜力。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-27.html"&gt;2026-12-27 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Google DeepMind增强Gemini加密安全防护</title>
 <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
 <guid isPermaLink="false">0f1ee0be9447</guid>
 <pubDate>Sun, 27 Dec 2026 09:50:00 -0500</pubDate>
-<description>&lt;p&gt;Google DeepMind为Gemini模型部署了专门的密码分析防护机制，以提升大模型在处理敏感数据时的安全保障能力。&lt;/p&gt;&lt;p&gt;★★★ · Google DeepMind · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-27.html"&gt;2026-12-27 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;针对AI模型在密码分析领域带来的潜在风险，Google在其Gemini模型中引入了新的防护机制。这些护栏旨在防止模型被用于破解主流加密方案或削弱加密系统的安全性，同时兼顾了防守安全研究与学术教育的合法需求。此举是在行业公认AI会加速加密破解威胁的背景下，采取的主动合规措施，旨在维护互联网基础设施的安全性。&lt;/p&gt;&lt;p&gt;★★★ · Google DeepMind · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-27.html"&gt;2026-12-27 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>日本年度热词反映“AI焦虑”</title>
 <link>https://www.nippon.com/en/articles/-/58275</link>
 <guid isPermaLink="false">d796101a6526</guid>
 <pubDate>Sun, 27 Dec 2026 04:16:00 -0500</pubDate>
-<description>&lt;p&gt;日本将“被AI夺走工作”定义为年度热词，折射出社会公众对AI技术高速发展带来的就业市场变动的普遍不安与讨论。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-27.html"&gt;2026-12-27 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;“Gyurareru”被日本三省堂选为2026年度词汇，该词由“奇点”（Singularity）的前缀与日语被动语态结合，意指被人工智能超越、替代或淘汰。这一词汇反映了AI技术迅速渗透至翻译、编程甚至辞书编写等领域后，日本社会对于就业前景和职业意义的广泛焦虑。该词的入选不仅记录了时代的社会情绪，也引发了关于人类创造力与机器智能边界的深入探讨。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-27.html"&gt;2026-12-27 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>开源模型性能追赶前沿 AI 的周期约为 11 个月</title>
@@ -754,55 +768,6 @@
 <guid isPermaLink="false">4a688ecfa686</guid>
 <pubDate>Tue, 15 Dec 2026 06:05:00 -0500</pubDate>
 <description>&lt;p&gt;群核科技发布的SpatialVerse方案通过3D高斯泼溅等技术将真实环境数字化，解决物理AI训练中极度缺乏高质量数据的问题。该流程实现了自动化场景生成、物理属性配置与Sim-to-Real训练闭环，旨在为机器人提供大规模、可交互的“数字教材”。此方案展示了空间智能如何作为大模型与物理世界之间的桥梁，通过产业级应用沉淀数据以驱动技术飞轮。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>开源模型进展概览：DeepSeek 新版本及多模态模型动态</title>
-<link>https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek</link>
-<guid isPermaLink="false">ed86357ab265</guid>
-<pubDate>Mon, 14 Dec 2026 08:46:00 -0500</pubDate>
-<description>&lt;p&gt;该文盘点了当前开源 AI 领域的模型发布进展与监管挑战，特别提及了美国立法对开源模型的潜在限制。近期模型如 DeepSeek-V4.1-Flash 和 Thinking Machines 的 Inkling 系列备受关注，显示出 MoE（混合专家模型）和“循环 Transformer”架构正成为提升性能的主流技术手段。尽管监管环境趋严，开源社区仍保持活跃并持续推进模型小型化与高效化。&lt;/p&gt;&lt;p&gt;★★★★★ · Interconnects · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Skydive：ChatGPT 可实时控制 Mac 电脑</title>
-<link>https://openai.com/index/meet-skydive</link>
-<guid isPermaLink="false">250fe17bbcbb</guid>
-<pubDate>Mon, 14 Dec 2026 13:00:00 -0500</pubDate>
-<description>&lt;p&gt;Skydive 是 ChatGPT 桌面版的一项新交互功能，能通过实时理解屏幕画面和语音指令直接操作电脑应用。它通过优化推理链路，将实时视频流和音频直接传给 GPT-6 模型以实现超快响应。其优势在于大幅提升了人机协作的执行效率，但受限于网页加载速度和应用程序的自身性能限制。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>DeepSeek-v4.1-Flash 版本发布</title>
-<link>https://api-docs.deepseek.com/zh-cn/updates/</link>
-<guid isPermaLink="false">cf9e7f8b7e08</guid>
-<pubDate>Mon, 14 Dec 2026 07:40:00 -0500</pubDate>
-<description>&lt;p&gt;DeepSeek-V4.1-Flash-1214 是基于英伟达和昇腾芯片训练的最新多模态模型，重点强化了自动电脑操作能力（CUA）。它通过并行化工具调用和高效的推理链路，显著缩短了复杂任务的执行时间。该模型不仅能处理编程和搜索任务，还提供了更灵活的思考强度控制，旨在平衡模型性能与计算成本。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>医疗专用模型 LingSante-3.1-flash 发布</title>
-<link>https://huggingface.co/papers/2612.16318</link>
-<guid isPermaLink="false">ecfc2e1d2206</guid>
-<pubDate>Sun, 13 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;LingSante-3.1-flash 是一款专为医疗推理与临床判断设计的开源混合专家模型。它通过多阶段预训练及多教师策略蒸馏（MOPD）技术，在保留通用能力的同时，强化了证据驱动的决策执行。该模型旨在解决医疗流程中模型需持续解读证据并执行复杂临床交互的挑战。&lt;/p&gt;&lt;p&gt;★★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Gemini Agent 动态速览</title>
-<link>https://gemini.google/overview/agent/</link>
-<guid isPermaLink="false">7887a50cfe26</guid>
-<pubDate>Mon, 14 Dec 2026 12:12:00 -0500</pubDate>
-<description>&lt;p&gt;Gemini Agent 是 Google 推出的能够执行跨应用任务的个性化 AI 助手，支持持续的语音或文字交互。它通过与 Gmail、Calendar 等应用深度集成，可在后台自主处理日程安排、邮件回复及价格比对等任务。虽然它能提供主动化的生活辅助，但所有涉及敏感操作的行为均需用户明确确认。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>蚂蚁集团顾进杰：医疗大模型的落地核心在于“智效比”</title>
-<link>https://www.qbitai.com/2026/12/517194.html</link>
-<guid isPermaLink="false">69ddf4feaed9</guid>
-<pubDate>Mon, 14 Dec 2026 02:28:00 -0500</pubDate>
-<description>&lt;p&gt;蚂蚁百灵发布的 LingSante 医疗大模型旨在通过“医学人机对齐”解决真实世界的医疗痛点，不仅关注榜单评分，更强调根据患者所处环境提供可落地的建议。该模型利用实时音视频感知实现多模态“望闻问切”，并通过高“智效比”实现边缘端高效部署。其意义在于降低医疗 AI 的应用门槛，辅助医生更高效地处理临床信息。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>百曜科技融资启动“登月计划”攻克虚拟细胞</title>
-<link>https://www.qbitai.com/2026/12/517193.html</link>
-<guid isPermaLink="false">52a6a55f3e7f</guid>
-<pubDate>Mon, 14 Dec 2026 02:27:00 -0500</pubDate>
-<description>&lt;p&gt;百曜科技是一家 AI 虚拟细胞平台公司，致力于构建下一代生命科学研发基础设施。他们开发了微观世界模型 CellOS，并正通过“登月计划”攻克零样本泛化、细胞功能预测及人体环境迁移等技术难关。该公司通过结合 AI 建模与智能化实验平台，试图重塑药物研发的科研范式。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-14.html"&gt;2026-12-14 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
