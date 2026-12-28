@@ -28,9 +28,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-26",
-   "value": 49206.2,
-   "previous": 49303.86,
+   "date": "2026-12-27",
+   "value": 49226.34,
+   "previous": 49249.08,
    "source": "https://fred.stlouisfed.org/series/CBBTCUSD"
   },
   {
@@ -61,9 +61,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-24",
-   "value": 3651.5,
-   "previous": 3618.6,
+   "date": "2026-12-28",
+   "value": 3613.5,
+   "previous": 3646.7,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
   },
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-25",
-   "value": 3557.74,
-   "previous": 3583.72,
+   "date": "2026-12-28",
+   "value": 3553.67,
+   "previous": 3557.74,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -95,19 +95,19 @@
  "news": [
   {
    "section": "科学",
-   "number": "1亿年前",
-   "label": "月球样本中星尘信息的时间跨度",
+   "number": "1亿年",
+   "label": "超新星爆发留下的放射性星尘距今时长",
    "title": "月球表面或保存了千万年的恒星爆炸记录",
    "link": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm"
   },
   {
    "section": "美股",
-   "number": "13%",
-   "label": "伯克希尔哈撒韦购入股票的分析师买入评级比例",
-   "title": "Does Greg Abel Know Something Wall Street Doesn’t? Berkshire Hathaway’s Buying a Stock Just 13% of Analysts Rate a Buy.",
-   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-26.html#news-4"
+   "number": "5950亿美元",
+   "label": "五大云服务商预计面临的现金流缺口",
+   "title": "摩根大通预测科技巨头面临5950亿美元现金流缺口",
+   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-27.html#news-3"
   }
  ],
- "newsKey": "ai-0bd361b8b5ea,ai-0f1ee0be9447,ai-d796101a6526,ai-ddf377e7c25d,ai-eff5dfff095c,market-2026-12-26-1,market-2026-12-26-2,market-2026-12-26-3,market-2026-12-26-4,market-2026-12-26-5,science-113b7943aa86,science-d66b264cfd4e",
- "updated": "2026-12-27T18:32:48+00:00"
+ "newsKey": "ai-5837efec41d7,ai-594b78570a58,market-2026-12-27-1,market-2026-12-27-2,market-2026-12-27-3,market-2026-12-27-4,market-2026-12-27-5,science-113b7943aa86,science-7fa5650a940a,science-8a4e4264343c,science-d66b264cfd4e",
+ "updated": "2026-12-28T08:30:26+00:00"
 }
