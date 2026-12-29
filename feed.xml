@@ -5,27 +5,55 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 29 Dec 2026 08:02:00 -0500</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 17:24:00 -0500</lastBuildDate>
+<item>
+<title>Interconnects AI 年度观察报告</title>
+<link>https://www.interconnects.ai/p/2026-interconnects-year-in-review</link>
+<guid isPermaLink="false">8f206ced244b</guid>
+<pubDate>Tue, 29 Dec 2026 16:40:00 -0500</pubDate>
+<description>&lt;p&gt;总结了过去四年中人工智能领域的演进与变革，为关注 AI 长期趋势的读者提供了深度回顾。&lt;/p&gt;&lt;p&gt;★★★★ · Interconnects · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-29.html"&gt;2026-12-29 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Marlin-4B 轻量级模型发布：性能超越大规模模型</title>
+<link>https://github.com/simeronAI/marlin</link>
+<guid isPermaLink="false">ba1488b8e819</guid>
+<pubDate>Tue, 29 Dec 2026 10:45:00 -0500</pubDate>
+<description>&lt;p&gt;Marlin-4B 模型凭借极小的体积（2.6 GB）实现超高速推理（115T/s），在多项评测中胜过 Mistral 24B 和 Gemma 12B 等更大尺寸模型。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-29.html"&gt;2026-12-29 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Anthropic 的口碑危机与市值飙升</title>
 <link>https://latent.space/p/ainews-declaude/</link>
 <guid isPermaLink="false">a47400f60751</guid>
 <pubDate>Tue, 29 Dec 2026 01:27:00 -0500</pubDate>
-<description>&lt;p&gt;尽管 Anthropic 的市值突破 2 万亿美元，但 Claude Desktop 的产品变动引发了开发者群体的不满，并在技术社区引发激烈讨论。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-29.html"&gt;2026-12-29 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是关于用户群体发起#DeClaude运动以抗议Anthropic公司近期行为的报道，该运动由对其封闭策略不满及对Claude桌面端隐蔽数据收集测试的担忧引发。Anthropic通过在部分用户端部署加密模块收集设备信息，虽声称旨在打击非法滥用，但引发了隐私争议。这一事件反映了开发者对AI公司从开放转向封闭的敏感度，在当前AI生态中，开发者情绪的波动已成为影响企业声誉及市场信心的重要变量。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-29.html"&gt;2026-12-29 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>OpenAI 新功能支持 iPhone 直接开发 App</title>
 <link>https://www.qbitai.com/2026/12/520014.html</link>
 <guid isPermaLink="false">739ad02d4903</guid>
 <pubDate>Mon, 28 Dec 2026 23:56:00 -0500</pubDate>
-<description>&lt;p&gt;OpenAI 推出新功能，让用户无需 Mac 电脑即可直接在 iPhone 上完成应用开发，进一步降低了编程门槛。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-29.html"&gt;2026-12-29 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;OpenAI近期为Codex Cloud新增了在iPhone上直接开发、实时预览及修改应用的功能，打破了传统依赖Mac和Xcode进行应用开发的限制。该功能依托云端环境运行，通过对话式编程即可完成原型搭建，极大降低了iOS应用开发的门槛。尽管目前最终的原生应用编译与签名仍需Xcode环境，但这标志着AI辅助开发正向着全云端、跨终端的即时交互方向演进。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-29.html"&gt;2026-12-29 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>首个通用物理基础模型发布，提升工业仿真效率</title>
-<link>https://www.qbitai.com/2026/12/519952.html</link>
-<guid isPermaLink="false">f87f0bbb4b75</guid>
-<pubDate>Mon, 28 Dec 2026 04:03:00 -0500</pubDate>
-<description>&lt;p&gt;该模型实现了工业仿真速度 1000 倍的提升，通过将设计、仿真和制造全流程闭环，为工业领域带来了 Scaling Law（缩放定律）的新应用范式。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-29.html"&gt;2026-12-29 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>DeepSeek 开发者的行业洞察与算力现状</title>
+<link>https://www.qbitai.com/2026/12/519988.html</link>
+<guid isPermaLink="false">1cccb1e64b28</guid>
+<pubDate>Mon, 28 Dec 2026 21:51:00 -0500</pubDate>
+<description>&lt;p&gt;DeepSeek研究员通过年终总结分享了模型迭代中算子优化与华为昇腾芯片适配的进展，揭示了“AI优化AI”的递归进化趋势。通过将人工编写的底层优化经验传授给模型，DeepSeek实现了在国产硬件上算子效率的大幅提升，印证了AI研发已进入自我改进的飞轮阶段。这种技术演进虽显著提升了研发效率，但也让从业者感到了技术迭代速度远超人类能力的焦虑感。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-29.html"&gt;2026-12-29 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI 驱动的实时交互计算未来</title>
+<link>https://latent.space/p/dailygram/</link>
+<guid isPermaLink="false">c19e9894d10f</guid>
+<pubDate>Tue, 29 Dec 2026 16:57:00 -0500</pubDate>
+<description>&lt;p&gt;探讨了通过低延迟语音交互技术改变人机交互范式的可能性，重点讨论了实时对话系统如何让计算体验更自然。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-29.html"&gt;2026-12-29 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>拆解 DeepSeek 工程师的思维方式</title>
+<link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
+<guid isPermaLink="false">e2333778a880</guid>
+<pubDate>Mon, 28 Dec 2026 14:51:00 -0500</pubDate>
+<description>&lt;p&gt;这是一篇关于DeepSeek工程师刘胜与的个人年度反思，探讨了在大模型浪潮下技术专家如何面对自身专业技能被AI取代的焦虑。他提出“大睡理论”并选择留在深求（DeepSeek）工作，坚信开源模型能带来更广泛的人类福祉，并以此对抗技术垄断带来的潜在危机。这种乐观精神展现了技术人在被AI重塑时代中寻找自我价值的思考。&lt;/p&gt;&lt;p&gt;★★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Anthropic 工程师确认 Claude Desktop 植入“特洛伊木马”</title>
@@ -47,13 +75,6 @@
 <guid isPermaLink="false">3d4352a4f104</guid>
 <pubDate>Mon, 28 Dec 2026 16:21:00 -0500</pubDate>
 <description>&lt;p&gt;该文章讨论了AI评估（evals）在当前学术与工业界中的困境，指出评估标准在快速迭代的商业化AI面前逐渐失去效力。由于AI产品研发存在权力不对等和信息闭塞，单纯的指标衡量难以转化为社会问责。作者建议应将评估视为促进公众讨论的切入点，而非仅仅作为考核性能或安全性的单一工具。&lt;/p&gt;&lt;p&gt;★★★★ · arg min · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>拆解 DeepSeek 工程师的思维方式</title>
-<link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
-<guid isPermaLink="false">e2333778a880</guid>
-<pubDate>Mon, 28 Dec 2026 14:51:00 -0500</pubDate>
-<description>&lt;p&gt;这是一篇关于DeepSeek工程师刘胜与的个人年度反思，探讨了在大模型浪潮下技术专家如何面对自身专业技能被AI取代的焦虑。他提出“大睡理论”并选择留在深求（DeepSeek）工作，坚信开源模型能带来更广泛的人类福祉，并以此对抗技术垄断带来的潜在危机。这种乐观精神展现了技术人在被AI重塑时代中寻找自我价值的思考。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI 娱乐产业的未来：生成式内容与实时互动世界</title>
