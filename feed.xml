@@ -5,13 +5,27 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 28 Dec 2026 14:25:00 -0500</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 22:12:00 -0500</lastBuildDate>
 <item>
 <title>OpenAI 攻克数学难题：完整证明 BSD 猜想</title>
 <link>https://www.qbitai.com/2026/12/519877.html</link>
 <guid isPermaLink="false">a2b15a690ec8</guid>
 <pubDate>Sun, 27 Dec 2026 19:37:00 -0500</pubDate>
 <description>&lt;p&gt;OpenAI 通过连续发表 8 篇论文，宣称已成功证明数学领域的“千禧年大奖难题”之一——BSD 猜想，展现了 AI 在科学发现中的前沿潜力。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI 模型评估面临的挑战</title>
+<link>https://www.argmin.net/p/open-problems-for-ai-evaluations</link>
+<guid isPermaLink="false">3d4352a4f104</guid>
+<pubDate>Mon, 28 Dec 2026 16:21:00 -0500</pubDate>
+<description>&lt;p&gt;文章反思了当前 AI 评测机制的混乱现状，探讨了我们在衡量 AI 模型真实能力时所缺乏的科学范式与核心标准。&lt;/p&gt;&lt;p&gt;★★★★ · arg min · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>拆解 DeepSeek 工程师的思维方式</title>
+<link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
+<guid isPermaLink="false">e2333778a880</guid>
+<pubDate>Mon, 28 Dec 2026 14:51:00 -0500</pubDate>
+<description>&lt;p&gt;探讨了 DeepSeek 开发团队在模型训练与工程优化背后的核心技术逻辑与决策思路，揭示其快速发展的技术基因。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Anthropic 工程师确认 Claude Desktop 植入“特洛伊木马”</title>
@@ -26,13 +40,6 @@
 <guid isPermaLink="false">fac814d7de66</guid>
 <pubDate>Mon, 28 Dec 2026 10:00:00 -0500</pubDate>
 <description>&lt;p&gt;展望 2026 年的 AI 娱乐，生成式模型不仅创造了爆款歌曲和短剧，还能构建实时可探索的交互式虚拟世界。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Anthropic 面临数据侵权与封号争议</title>
-<link>https://twitter.com/centendwiz/status/2137249654743941211</link>
-<guid isPermaLink="false">b5ded3646b57</guid>
-<pubDate>Mon, 28 Dec 2026 07:36:00 -0500</pubDate>
-<description>&lt;p&gt;关于 Anthropic 是否在未经许可的情况下使用科研人员数据，以及其账号封禁政策引发的社区舆论讨论。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>谷歌强化 Gemini 内容安全边界，新增数学问答拒绝机制</title>
