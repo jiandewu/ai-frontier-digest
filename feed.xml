@@ -5,48 +5,69 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 28 Dec 2026 22:12:00 -0500</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 08:02:00 -0500</lastBuildDate>
 <item>
-<title>OpenAI 攻克数学难题：完整证明 BSD 猜想</title>
-<link>https://www.qbitai.com/2026/12/519877.html</link>
-<guid isPermaLink="false">a2b15a690ec8</guid>
-<pubDate>Sun, 27 Dec 2026 19:37:00 -0500</pubDate>
-<description>&lt;p&gt;OpenAI 通过连续发表 8 篇论文，宣称已成功证明数学领域的“千禧年大奖难题”之一——BSD 猜想，展现了 AI 在科学发现中的前沿潜力。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>Anthropic 的口碑危机与市值飙升</title>
+<link>https://latent.space/p/ainews-declaude/</link>
+<guid isPermaLink="false">a47400f60751</guid>
+<pubDate>Tue, 29 Dec 2026 01:27:00 -0500</pubDate>
+<description>&lt;p&gt;尽管 Anthropic 的市值突破 2 万亿美元，但 Claude Desktop 的产品变动引发了开发者群体的不满，并在技术社区引发激烈讨论。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-29.html"&gt;2026-12-29 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>AI 模型评估面临的挑战</title>
-<link>https://www.argmin.net/p/open-problems-for-ai-evaluations</link>
-<guid isPermaLink="false">3d4352a4f104</guid>
-<pubDate>Mon, 28 Dec 2026 16:21:00 -0500</pubDate>
-<description>&lt;p&gt;文章反思了当前 AI 评测机制的混乱现状，探讨了我们在衡量 AI 模型真实能力时所缺乏的科学范式与核心标准。&lt;/p&gt;&lt;p&gt;★★★★ · arg min · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>OpenAI 新功能支持 iPhone 直接开发 App</title>
+<link>https://www.qbitai.com/2026/12/520014.html</link>
+<guid isPermaLink="false">739ad02d4903</guid>
+<pubDate>Mon, 28 Dec 2026 23:56:00 -0500</pubDate>
+<description>&lt;p&gt;OpenAI 推出新功能，让用户无需 Mac 电脑即可直接在 iPhone 上完成应用开发，进一步降低了编程门槛。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-29.html"&gt;2026-12-29 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>拆解 DeepSeek 工程师的思维方式</title>
-<link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
-<guid isPermaLink="false">e2333778a880</guid>
-<pubDate>Mon, 28 Dec 2026 14:51:00 -0500</pubDate>
-<description>&lt;p&gt;探讨了 DeepSeek 开发团队在模型训练与工程优化背后的核心技术逻辑与决策思路，揭示其快速发展的技术基因。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>首个通用物理基础模型发布，提升工业仿真效率</title>
+<link>https://www.qbitai.com/2026/12/519952.html</link>
+<guid isPermaLink="false">f87f0bbb4b75</guid>
+<pubDate>Mon, 28 Dec 2026 04:03:00 -0500</pubDate>
+<description>&lt;p&gt;该模型实现了工业仿真速度 1000 倍的提升，通过将设计、仿真和制造全流程闭环，为工业领域带来了 Scaling Law（缩放定律）的新应用范式。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-29.html"&gt;2026-12-29 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Anthropic 工程师确认 Claude Desktop 植入“特洛伊木马”</title>
 <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
 <guid isPermaLink="false">5837efec41d7</guid>
 <pubDate>Sun, 27 Dec 2026 21:32:00 -0500</pubDate>
-<description>&lt;p&gt;针对 Claude Desktop 中疑似植入“特洛伊木马”（隐蔽的恶意后门程序）的讨论引发热议，相关工程师对此进行了回应。此事件引起了公众对 AI 客户端安全性和权限边界的极大关注。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;针对 Claude Desktop 中疑似植入“特洛伊木马”（隐蔽的恶意后门程序）的讨论引发热议，相关工程师对此进行了回应。此事件引起了公众对 AI 客户端安全性和权限边界的极大关注。&lt;/p&gt;&lt;p&gt;★★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>OpenAI 攻克数学难题：完整证明 BSD 猜想</title>
+<link>https://www.qbitai.com/2026/12/519877.html</link>
+<guid isPermaLink="false">a2b15a690ec8</guid>
+<pubDate>Sun, 27 Dec 2026 19:37:00 -0500</pubDate>
+<description>&lt;p&gt;OpenAI宣称已完整证明数学界的千禧年难题BSD猜想，并构建了名为“综合算术上同调”的新理论。AI通过组合辅助曲线的L函数来处理高阶零点，并利用Lean辅助进行形式化验证以确保逻辑严密。尽管该成果在学术界引发轰动，但仍需经过漫长的同行评审与理解过程才能获得最终认可。&lt;/p&gt;&lt;p&gt;★★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI 模型评估面临的挑战</title>
+<link>https://www.argmin.net/p/open-problems-for-ai-evaluations</link>
+<guid isPermaLink="false">3d4352a4f104</guid>
+<pubDate>Mon, 28 Dec 2026 16:21:00 -0500</pubDate>
+<description>&lt;p&gt;该文章讨论了AI评估（evals）在当前学术与工业界中的困境，指出评估标准在快速迭代的商业化AI面前逐渐失去效力。由于AI产品研发存在权力不对等和信息闭塞，单纯的指标衡量难以转化为社会问责。作者建议应将评估视为促进公众讨论的切入点，而非仅仅作为考核性能或安全性的单一工具。&lt;/p&gt;&lt;p&gt;★★★★ · arg min · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>拆解 DeepSeek 工程师的思维方式</title>
+<link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
+<guid isPermaLink="false">e2333778a880</guid>
+<pubDate>Mon, 28 Dec 2026 14:51:00 -0500</pubDate>
+<description>&lt;p&gt;这是一篇关于DeepSeek工程师刘胜与的个人年度反思，探讨了在大模型浪潮下技术专家如何面对自身专业技能被AI取代的焦虑。他提出“大睡理论”并选择留在深求（DeepSeek）工作，坚信开源模型能带来更广泛的人类福祉，并以此对抗技术垄断带来的潜在危机。这种乐观精神展现了技术人在被AI重塑时代中寻找自我价值的思考。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI 娱乐产业的未来：生成式内容与实时互动世界</title>
 <link>https://latent.space/p/ai-media-2026/</link>
 <guid isPermaLink="false">fac814d7de66</guid>
 <pubDate>Mon, 28 Dec 2026 10:00:00 -0500</pubDate>
-<description>&lt;p&gt;展望 2026 年的 AI 娱乐，生成式模型不仅创造了爆款歌曲和短剧，还能构建实时可探索的交互式虚拟世界。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026年AI生成媒体在娱乐领域爆发，AI创作的歌曲、微短剧及视频模型展现了极高的商业价值与迭代效率。随着视频生成技术不断演进，其应用范围从传统娱乐扩展至交互式模拟与机器人领域。尽管内容规模巨大，但也引发了关于算法推荐和版权管理的行业监管争议。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>谷歌强化 Gemini 内容安全边界，新增数学问答拒绝机制</title>
 <link>https://www.qbitai.com/2026/12/519945.html</link>
 <guid isPermaLink="false">44d61201e927</guid>
 <pubDate>Mon, 28 Dec 2026 02:32:00 -0500</pubDate>
-<description>&lt;p&gt;谷歌对 Gemini 的数学能力设定了特定红线，涉及敏感议题时模型将拒绝回答，体现了大模型在安全性与合规性方面的调整。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;由于AI在数学研究上的突破引发了对现代密码学安全性的担忧，谷歌和Anthropic等公司相继限制了模型在密码分析及相关基础理论研究中的回答权限。此举引发了学术界强烈不满，研究人员认为这种限制将阻碍新防御技术的设计，且加剧了防御者与潜在攻击者之间的不对称优势。目前该政策引发了关于AI安全边界与科学开放性之间如何平衡的广泛争论。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-28.html"&gt;2026-12-28 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI软件工程的颠覆性重构</title>
@@ -726,76 +747,6 @@
 <guid isPermaLink="false">532c9cd43711</guid>
 <pubDate>Wed, 16 Dec 2026 00:10:00 -0500</pubDate>
 <description>&lt;p&gt;该报道回顾了计算机视觉领域在拼图还原及文档重构上的技术演进。核心案例为 GPT-6.3 Astra 展现了极强的图像识别与推理能力，仅用 20 分钟即完成了对多份碎纸文档的高精度重构。这一成果反映了当前多模态大模型在处理复杂视觉任务时的水平已显著超越了早期的算法方案。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-16.html"&gt;2026-12-16 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>仿真训练系统开源，效果逼近遥控操作</title>
-<link>https://www.qbitai.com/2026/12/517350.html</link>
-<guid isPermaLink="false">43b4ec8eb046</guid>
-<pubDate>Tue, 15 Dec 2026 03:49:00 -0500</pubDate>
-<description>&lt;p&gt;INSPATIO-R2S2R 是一套全链路开源的 Real2Sim2Real 系统，旨在解决机器人训练中从虚拟环境到真实物理环境的迁移难题。它通过自动化的场景构建、高保真物理校验及域随机化技术，实现了仅依靠纯仿真数据即可让双臂机器人完成复杂抓取任务，无需昂贵的真机遥操。这为具身智能领域提供了一种利用算力换取数据、大幅降低研发成本的工程范式。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>OpenAI推出Skydive技术，实时计算机操作速度提升10至26倍</title>
-<link>https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/</link>
-<guid isPermaLink="false">27223cb455dd</guid>
-<pubDate>Tue, 15 Dec 2026 02:03:00 -0500</pubDate>
-<description>&lt;p&gt;OpenAI 推出的 Skydive 是 ChatGPT 的一种全新交互模式，允许 AI 通过实时视频流观察屏幕并直接响应用户操作。相比以往反复截图的慢速 Agent，它实现了端到端的感知，将任务响应速度提升了 10 到 26 倍，使得 AI 能以接近人类的反应速度操控电脑。目前该功能已在 macOS 上启用，主要用于办公自动化和提升无障碍访问能力。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI普及加速，企业间能力鸿沟进一步扩大</title>
-<link>https://openai.com/index/enterprise-ai-in-2027</link>
-<guid isPermaLink="false">6276ecf02783</guid>
-<pubDate>Tue, 15 Dec 2026 01:00:00 -0500</pubDate>
-<description>&lt;p&gt;2026年企业AI使用量激增，但前沿企业与普通企业间的差距也在快速扩大。这些领先公司通过部署AI代理来执行复杂的跨软件任务，显著提升了工作效率。这种分化反映出企业能否有效集成AI代理技术，将成为未来生产力竞争的关键差异点。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Anthropic 经济指标报告：AI 对劳动力市场的影响</title>
-<link>https://www.anthropic.com/research/economic-index-december-2026-report</link>
-<guid isPermaLink="false">a7c55c698282</guid>
-<pubDate>Mon, 14 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;该报告分析了AI对美国就业市场的影响，发现AI密集型行业的劳动生产率增长显著加速，但目前尚未引发明显的失业或薪资波动。尽管数据表明生产力提升，但报告也指出AI并非唯一影响因素，且社会层面已出现如高校计算类专业招生下降等行为转变。这一研究展示了AI如何悄然改变经济结构，而其深远影响仍处于观测期。&lt;/p&gt;&lt;p&gt;★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Anthropic 阻止恶意招聘欺诈行为</title>
-<link>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</link>
-<guid isPermaLink="false">12a1b36de72c</guid>
-<pubDate>Mon, 14 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;Anthropic、OpenAI与Meta联合披露了一起利用AI进行跨国欺骗性招募的恶意活动。不法分子通过Claude自动化生成招聘文案、追踪 recruit 流程及规划复杂路线，旨在将受害者诱导至俄罗斯并强行征募。该事件警示了AI平台在安全防御方面需要更强的跨行业协同，以防技术被滥用为犯罪工具。&lt;/p&gt;&lt;p&gt;★★★★ · Anthropic · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>OpenAI公布确保超智能研究受人类管控的计划</title>
-<link>https://openai.com/index/preserving-human-understanding</link>
-<guid isPermaLink="false">763f7b94f118</guid>
-<pubDate>Mon, 14 Dec 2026 07:00:00 -0500</pubDate>
-<description>&lt;p&gt;本文探讨了在超智能时代，如何避免人类因过度依赖AI决策而丧失独立判断与理解世界的能力。作者主张将人类理解力视为研发目标，通过优化AI的可解释性、强化人机协作的透明度以及维持人类的实质性审核责任来保留自主权。这反映了在追求AI效率的同时，必须权衡技术进步与保持人类认知主体地位的深层次矛盾。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Google DeepMind发布Lyria 4，实现从自动生成到人机协作的演进</title>
-<link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</link>
-<guid isPermaLink="false">ae32fbd774cb</guid>
-<pubDate>Tue, 15 Dec 2026 13:01:00 -0500</pubDate>
-<description>&lt;p&gt;Lyria 4是谷歌推出的一款新型AI音乐生成模型，旨在实现从单纯“生成”到“协同创作”的范式转变。它具备对音乐结构、乐器及旋律的深层理解力，支持用户基于个人音频片段进行分段编辑、重编曲和风格转换。该模型通过精确的时间戳规划，让创作者能够实时修改特定乐器或部分，降低了专业创作的门槛。&lt;/p&gt;&lt;p&gt;★★★ · Google DeepMind · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>NVIDIA 推出表格数据预测模型</title>
-<link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
-<guid isPermaLink="false">0eed3d618a97</guid>
-<pubDate>Tue, 15 Dec 2026 13:00:00 -0500</pubDate>
-<description>&lt;p&gt;NVIDIA推出的Kumo-Labs TLP是一种多模态模型，通过将表格数据直接作为输入而非转化为文本，实现了大语言模型对大规模表格的高效学习与分析。这种方式克服了传统LLM处理海量表格时上下文受限的缺陷，并结合文本描述让模型在小样本下展现出更强的决策能力。它为需要处理大量结构化业务数据的企业提供了一种更智能的预测手段。&lt;/p&gt;&lt;p&gt;★★★ · Hugging Face · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Gemini 4 在科学研究中的应用</title>
-<link>https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</link>
-<guid isPermaLink="false">175c6ba53705</guid>
-<pubDate>Tue, 15 Dec 2026 12:53:00 -0500</pubDate>
-<description>&lt;p&gt;Google的Gemini 4模型正助力科研领域实现自动化突破，特别是在量子物理、蛋白质结构预测及酶设计方面。研究人员利用AI代理工作流辅助数学证明验证、处理大规模模拟数据，显著缩短了研发周期。尽管提升了效率，但该方法依然强调须结合实验数据的严谨校验，以确保AI辅助下的科学发现具备可信度。&lt;/p&gt;&lt;p&gt;★★★ · Google DeepMind · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>群核利用机器狗与3D高斯技术优化机器人训练数据流水线</title>
-<link>https://www.qbitai.com/2026/12/517395.html</link>
-<guid isPermaLink="false">4a688ecfa686</guid>
-<pubDate>Tue, 15 Dec 2026 06:05:00 -0500</pubDate>
-<description>&lt;p&gt;群核科技发布的SpatialVerse方案通过3D高斯泼溅等技术将真实环境数字化，解决物理AI训练中极度缺乏高质量数据的问题。该流程实现了自动化场景生成、物理属性配置与Sim-to-Real训练闭环，旨在为机器人提供大规模、可交互的“数字教材”。此方案展示了空间智能如何作为大模型与物理世界之间的桥梁，通过产业级应用沉淀数据以驱动技术飞轮。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-15.html"&gt;2026-12-15 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
