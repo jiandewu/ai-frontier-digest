@@ -8,14 +8,14 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
+| ★★★★ | [代糖赤藓糖醇可能增加中风风险](https://www.sciencedaily.com/releases/2026/12/261220230338.htm) | 实验室研究显示赤藓糖醇（erythritol）可能扰乱血管功能并影响凝血，该结论基于细胞实验，尚需进一步临床验证。 | ScienceDaily |
+| ★★★★ | [航空排放正改变平流层化学组成](https://phys.org/news/2026-12-aircraft-emissions-sulfur-aerosol-footprint.html) | 研究发现商用飞机排放的二氧化硫在北半球平流层下层累积，浓度已达常规水平的五倍以上，可能影响气候与臭氧层。 | Phys.org |
+| ★★★★ | [阿波罗月球岩石样本重塑对地球水来源的认识](https://www.sciencedaily.com/releases/2026/12/261217201322.htm) | 对阿波罗（Apollo）任务样本的研究表明，陨石撞击并非地球海水的主要来源，挑战了现有的海洋起源理论。 | ScienceDaily |
 | ★★★★ | [城市化与气候变化加剧未来极端天气风险](https://phys.org/news/2026-12-exposure-climate-extremes-soar-fast.html) | 研究预测，到2100年，气候变化与城市人口快速增长的双重作用，将使亚非地区城市居民面临更严峻的极端高温和强降雨挑战。 | Phys.org |
-| ★★★★ | [宇宙光的奇特畸变或揭开暗物质面纱](https://www.sciencedaily.com/releases/2026/12/261222065127.htm) | 天体物理学家的模拟研究表明，波动状暗物质（wave-like dark matter）会在引力透镜效应中留下隐藏印记，这为探测暗物质提供了新手段。 | ScienceDaily |
 | ★★★★ | [詹姆斯·韦布空间望远镜捕捉到隐藏恒星](https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/) | 韦布望远镜（James Webb Space Telescope）拍摄了麦哲伦星云中 NGC 602 星团的图像，展示了八百万年前氢气壳碰撞触发恒星形成的壮观景象。 | NASA |
-| ★★★★ | [常见眼科补充剂可能增强癌症治疗效果](https://www.sciencedaily.com/releases/2026/12/261221080453.htm) | 初步动物实验表明，一种常见的眼部营养素玉米黄质（zeaxanthin）可能增强免疫系统抗击癌症的效果，但该结论在人类患者中尚未得到验证。 | ScienceDaily |
-| ★★★ | [线粒体形态与基因表达关联的单细胞映射技术](https://phys.org/news/2026-12-cell-links-mitochondrial-gene.html) | 研究人员开发了一种新方法，可在单个人类神经细胞中同时监测线粒体（细胞的能量工厂）的形态变化与基因表达，有助于识别疾病相关的细胞病变。 | Phys.org |
+| ★★★ | [2026年科学发现前瞻](https://www.sciencenews.org/article/2026-big-if-true-preliminary-findings) | 包括恐龙血液研究、暗物质（dark matter）探测及数学证明在内的早期发现，可能对相关领域产生深远影响。 | Science News |
+| ★★★ | [猎户座A星云的壮观景象](https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/) | 结合Chandra X-ray Observatory和XMM-Newton的观测数据，揭示了猎户座A（Orion A）云团中年轻恒星产生的X射线爆发及强风活动。 | NASA |
 | ★★★ | [美国煤炭行业持续衰退](https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/) | 尽管政策试图支持煤炭，但煤炭消费量较去年下降超过 6%，而风能和太阳能则持续扩张。 | Ars Technica |
-| ★★★ | [《阿尔忒弥斯协定》推进国际月球探测合作](https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/) | 全球已有20个国家签署《阿尔忒弥斯协定》（Artemis Accords），旨在建立和平、透明的国际空间探索规则。 | NASA |
-| ★★★ | [科学家将鱼类细胞转化为激光器](https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/) | 研究人员利用生物细胞构建了激光发射装置，展示了生物材料在光子学领域的新应用潜力。 | Ars Technica |
 
 <!-- latest:end -->
 
@@ -23,7 +23,7 @@
 
 <!-- archive:start -->
 
-- [2026-12-29](digest/2026/2026-12-29.md)：3 条精选
+- [2026-12-29](digest/2026/2026-12-29.md)：7 条精选
 - [2026-12-28](digest/2026/2026-12-28.md)：8 条精选
 - [2026-12-27](digest/2026/2026-12-27.md)：4 条精选
 - [2026-12-26](digest/2026/2026-12-26.md)：4 条精选
