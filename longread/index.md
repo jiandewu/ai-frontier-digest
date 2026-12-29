@@ -6,11 +6,11 @@
 
 <!-- latest:start -->
 
-### [救赎母亲的疯子：手部卫生、致命产褥热与《弗兰肯斯坦》背后的生命挽歌](2026/2026-12-26.md)
+### [人类学家眼中的“长风暴”：对抗现代生活仓促感的新方式](2026/2026-12-29.md)
 
-2026-12-26 · The Marginalian · The Madman Who Saved Mothers: The Invention of Handwashing and the Bittersweet True Love Story Behind ‘Frankenstein’
+2026-12-29 · Nautilus · An Anthropologist on a New Way to Slow Down and Change How We Live
 
-本文通过两条平行线索，交织出科学进步与个人情感的悲剧史。其一是女权先驱 Mary Wollstonecraft 与哲学家 William Godwin 的动人爱情，他们打破旧制、以平等友谊为基础建立婚姻，却在分娩后因产褥热（puerperal fever）夺去了母亲生命；其二是匈牙利医生 Ignaz Semmelweis 的抗争史，他敏锐察觉到医生尸体解剖后的手会将“尸体微粒（cadaver particles）”带给产妇，从而发明了氯化石灰洗手方案，将死亡率大幅降低。然而，受限于时代的傲慢，Semmelweis 因激进的沟通方式和科学偏见遭受排挤，最终在精神病院悲剧离世。文章探讨了在理性科学与残酷现实之间，人类如何通过个体牺牲推动认知边界，并提及了 Wollstonecraft 的遗孤 Mary Shelley 最终写下经典著作《弗兰肯斯坦》（Frankenstein），将对生命与死亡的深刻思索留给后世。
+在数字碎片化与追求即时满足的“仓促时代（age of haste）”中，文化人类学家Vincent Ialenti在其新书《长风暴（Longstorming）》中提出了一种对抗焦虑与虚无的新策略。不同于硅谷精英推崇的、基于功利主义的“长期主义（longtermism）”，Ialenti提出的“长风暴”强调通过人类学视野，从地质、历史与祖先遗存中汲取灵感，将我们的思考拉回更广阔的时间维度。作者通过芬兰核废料专家、加州荒野步道工作人员以及“万年钟（Ten-Thousand-Year Clock）”项目等案例，展示了如何通过将“深时（deep time）”注入当下，形成一种更厚实的“厚重现在（thick present）”。他指出，长期主义往往沦为权力阶层的自我服务工具，而“长风暴”旨在通过培养“时间弹性（temporal elasticity）”，在快节奏生活与深邃的时间感之间自由切换，从而重新审视我们的生活方式、价值观与未来责任。
 
 <!-- latest:end -->
 
@@ -18,6 +18,7 @@
 
 <!-- archive:start -->
 
+- 2026-12-26：[救赎母亲的疯子：手部卫生、致命产褥热与《弗兰肯斯坦》背后的生命挽歌](2026/2026-12-26.md)（The Marginalian）
 - 2026-12-24：[什么是合理的冒险？](2026/2026-12-24.md)（Aeon）
 - 2026-12-23：[无目的的艺术：日本射箭大师如何教你放下自我以达成目标](2026/2026-12-23.md)（The Marginalian）
 - 2026-12-22：[绘制动态心灵地图：全脑建模与人类意识的未来](2026/2026-12-22.md)（Aeon）
