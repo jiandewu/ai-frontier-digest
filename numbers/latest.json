@@ -6,9 +6,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-24",
-   "value": 7430.93,
-   "previous": 7378.44,
+   "date": "2026-12-28",
+   "value": 7418.97,
+   "previous": 7430.93,
    "source": "https://fred.stlouisfed.org/series/SP500"
   },
   {
@@ -50,9 +50,9 @@
    "unit": "$",
    "decimals": 2,
    "change": "abs",
-   "date": "2026-12-21",
-   "value": 3.324,
-   "previous": 3.393,
+   "date": "2026-12-28",
+   "value": 3.318,
+   "previous": 3.324,
    "source": "https://fred.stlouisfed.org/series/GASREGW"
   },
   {
@@ -62,7 +62,7 @@
    "decimals": 0,
    "change": "pct",
    "date": "2026-12-29",
-   "value": 3632.7,
+   "value": 3558.1,
    "previous": 3603.1,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-29",
-   "value": 3562.5,
-   "previous": 3553.67,
+   "date": "2026-12-28",
+   "value": 3553.67,
+   "previous": 3557.74,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -85,36 +85,36 @@
    "unit": "",
    "decimals": 0,
    "change": "abs",
-   "date": "2026-12-25",
-   "value": 407,
-   "previous": 454,
-   "detail": "cs.AI 119 · cs.CL 79 · cs.CV 112 · cs.LG 97",
+   "date": "2026-12-29",
+   "value": 935,
+   "previous": 407,
+   "detail": "cs.AI 170 · cs.CL 142 · cs.CV 335 · cs.LG 288",
    "source": "https://arxiv.org/list/cs.AI/new"
   }
  ],
  "news": [
   {
    "section": "AI",
-   "number": "8 篇",
-   "label": "OpenAI证明BSD猜想发表的论文数量",
-   "title": "OpenAI 攻克数学难题：完整证明 BSD 猜想",
-   "link": "https://www.qbitai.com/2026/12/519877.html"
+   "number": "1000倍",
+   "label": "工业仿真速度的提升幅度",
+   "title": "首个通用物理基础模型发布，提升工业仿真效率",
+   "link": "https://www.qbitai.com/2026/12/519952.html"
   },
   {
    "section": "科学",
-   "number": "6%",
-   "label": "美国煤炭消费量较去年下降的幅度",
-   "title": "美国煤炭行业持续衰退",
-   "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
+   "number": "79个",
+   "label": "签署阿尔忒弥斯协定的国家数量",
+   "title": "《阿尔忒弥斯协定》推进国际月球探测合作",
+   "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
   },
   {
    "section": "美股",
-   "number": "500英里",
-   "label": "特斯拉纯电重卡Semi的续航里程",
-   "title": "特斯拉纯电重卡Semi启动交付商业化提速",
-   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-28.html#news-5"
+   "number": "10天",
+   "label": "芯片出口管制法案生效前的剩余时间",
+   "title": "特朗普表态将允许AI芯片出口管制法案生效",
+   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-28.html#news-2"
   }
  ],
- "newsKey": "ai-3d4352a4f104,ai-44d61201e927,ai-5837efec41d7,ai-a2b15a690ec8,ai-e2333778a880,ai-fac814d7de66,market-2026-12-28-1,market-2026-12-28-2,market-2026-12-28-3,market-2026-12-28-4,market-2026-12-28-5,science-1d959f648758,science-262a61d1b9c3,science-5a4af2500231,science-610a3842738a,science-6961aaeed159,science-8ae15274167e,science-8d750b266973,science-bf1c2c3d1e2f",
- "updated": "2026-12-29T08:36:51+00:00"
+ "newsKey": "ai-739ad02d4903,ai-a47400f60751,ai-f87f0bbb4b75,market-2026-12-28-1,market-2026-12-28-2,market-2026-12-28-3,market-2026-12-28-4,market-2026-12-28-5,science-2cc2989901b9,science-47feafec73d2,science-643c74c98ba3,science-82294b212b99,science-cc6381be69e7,science-f02d1ee38c5d,science-fdc7896ae18d",
+ "updated": "2026-12-29T20:54:23+00:00"
 }
