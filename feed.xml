@@ -11,14 +11,14 @@
 <link>https://www.interconnects.ai/p/2026-interconnects-year-in-review</link>
 <guid isPermaLink="false">8f206ced244b</guid>
 <pubDate>Tue, 29 Dec 2026 16:40:00 -0500</pubDate>
-<description>&lt;p&gt;总结了过去四年中人工智能领域的演进与变革，为关注 AI 长期趋势的读者提供了深度回顾。&lt;/p&gt;&lt;p&gt;★★★★ · Interconnects · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-29.html"&gt;2026-12-29 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一篇关于2026年AI领域发展的年度回顾，作者总结了个人在开源模型、AI政策及行业动态方面的观察。文章通过对比分析模型发布、技术趋势及个人写作影响力的变化，探讨了AI行业中“开放模型”与“闭源模型”的博弈。其价值在于从独立研究者的视角，为理工科背景读者剖析了AI生态的复杂演变，虽个人观察具有一定主观局限，但提供了深入的技术与政策思考。&lt;/p&gt;&lt;p&gt;★★★★ · Interconnects · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-29.html"&gt;2026-12-29 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Marlin-4B 轻量级模型发布：性能超越大规模模型</title>
 <link>https://github.com/simeronAI/marlin</link>
 <guid isPermaLink="false">ba1488b8e819</guid>
 <pubDate>Tue, 29 Dec 2026 10:45:00 -0500</pubDate>
-<description>&lt;p&gt;Marlin-4B 模型凭借极小的体积（2.6 GB）实现超高速推理（115T/s），在多项评测中胜过 Mistral 24B 和 Gemma 12B 等更大尺寸模型。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-29.html"&gt;2026-12-29 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Marlin-4B是一个轻量级的循环键值（KV）记忆语言模型，旨在以极小的体积实现高效推理。它通过特定的“循环记忆”架构与自蒸馏技术（无需人工标注数据自主学习），在保持2.6GB极小体积的同时，于多项基准测试中超越了许多大参数模型。此项技术值得关注在于它极大地提升了端侧设备上AI的响应速度与性能，为边缘计算与低功耗部署提供了高效范式。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-29.html"&gt;2026-12-29 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Anthropic 的口碑危机与市值飙升</title>
@@ -46,7 +46,7 @@
 <link>https://latent.space/p/dailygram/</link>
 <guid isPermaLink="false">c19e9894d10f</guid>
 <pubDate>Tue, 29 Dec 2026 16:57:00 -0500</pubDate>
-<description>&lt;p&gt;探讨了通过低延迟语音交互技术改变人机交互范式的可能性，重点讨论了实时对话系统如何让计算体验更自然。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-29.html"&gt;2026-12-29 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一个关于构建实时语音AI交互基准测试的访谈，重点探讨了在对话过程中实现“极低延迟”的技术挑战。文章通过分析语音助手的响应时间、环境干扰处理及上下文管理，讨论了为何在语音交互中实现毫秒级的响应对用户体验至关重要。其核心意义在于揭示了语音AI在工程落地时需克服的非技术性边界，即如何像人类一样处理中断与环境噪声。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-29.html"&gt;2026-12-29 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>拆解 DeepSeek 工程师的思维方式</title>
