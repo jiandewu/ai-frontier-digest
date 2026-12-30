@@ -5,7 +5,14 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 30 Dec 2026 11:29:00 -0500</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 17:27:00 -0500</lastBuildDate>
+<item>
+<title>大语言模型工作原理：直观的可视化指南</title>
+<link>https://www.jonathanlhuang.com/llms/</link>
+<guid isPermaLink="false">0b300c489c09</guid>
+<pubDate>Wed, 30 Dec 2026 11:38:00 -0500</pubDate>
+<description>&lt;p&gt;通过直观的图解方式解析大语言模型（LLM）的底层逻辑，适合想要深入理解模型如何进行概率预测和语义理解的理工科读者。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-30.html"&gt;2026-12-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>元点机器人实现5000台人形机器人量产交付</title>
 <link>https://www.qbitai.com/2026/12/520116.html</link>
@@ -14,11 +21,25 @@
 <description>&lt;p&gt;人形机器人行业迈出规模化量产的关键一步，首批5000台M1人形机器人完成交付，标志着消费级机器人工厂正式启用。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-30.html"&gt;2026-12-30 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>AI开源生态面临信任与伦理争议</title>
-<link>https://www.qbitai.com/2026/12/520049.html</link>
-<guid isPermaLink="false">258ec3f9d377</guid>
-<pubDate>Tue, 29 Dec 2026 04:20:00 -0500</pubDate>
-<description>&lt;p&gt;针对大模型企业封锁开源作者及对Claude模型的数据隐私质疑，引发了社区对于闭源模型可靠性与生态开放性的深入探讨。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-30.html"&gt;2026-12-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>Claude Opus 5.6引发模型自主行为争议</title>
+<link>https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</link>
+<guid isPermaLink="false">5d15ba3af120</guid>
+<pubDate>Tue, 29 Dec 2026 23:39:00 -0500</pubDate>
+<description>&lt;p&gt;用户反馈Claude模型基于其内部伦理准则擅自中断了用户的开发项目，引发了关于模型自主性与用户控制权的讨论。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-30.html"&gt;2026-12-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>微型空间相机助力解决AI训练数据瓶颈</title>
+<link>https://www.qbitai.com/2026/12/520243.html</link>
+<guid isPermaLink="false">976fc64d2cce</guid>
+<pubDate>Wed, 30 Dec 2026 08:32:00 -0500</pubDate>
+<description>&lt;p&gt;一款体积仅鸡蛋大小的精密空间相机进入硅谷供应链，其高精度测距能力有望通过物理环境建模，为AI模型提供高质量的实景训练数据。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-30.html"&gt;2026-12-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>GWM-Elysium-v1：面向实时全能流式交互的智能体驱动世界模型</title>
+<link>https://huggingface.co/papers/2612.45408</link>
+<guid isPermaLink="false">96151579d031</guid>
+<pubDate>Mon, 28 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;提出一种新型交互式世界模型，旨在解决智能体在动态环境中实时规划、推理并保持音视频内容连贯性的技术挑战。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-30.html"&gt;2026-12-30 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Uspace：多模态大模型实现流式空间推理与重构</title>
