@@ -8,14 +8,13 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
-| ★★★★★ | [拆解 DeepSeek 工程师的思维方式](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) | 探讨了 DeepSeek 开发团队在模型训练与工程优化背后的核心技术逻辑与决策思路，揭示其快速发展的技术基因。 | Hacker News |
-| ★★★★★ | [Anthropic 工程师确认 Claude Desktop 植入“特洛伊木马”](https://twitter.com/addyosmani/status/2137276318526148657) | 针对 Claude Desktop 中疑似植入“特洛伊木马”（隐蔽的恶意后门程序）的讨论引发热议，相关工程师对此进行了回应。此事件引起了公众对 AI 客户端安全性和权限边界的极大关注。 | Hacker News |
-| ★★★★★ | [OpenAI 攻克数学难题：完整证明 BSD 猜想](https://www.qbitai.com/2026/12/519877.html) | OpenAI 通过连续发表 8 篇论文，宣称已成功证明数学领域的“千禧年大奖难题”之一——BSD 猜想，展现了 AI 在科学发现中的前沿潜力。 | 量子位 |
+| ★★★★ | [元点机器人实现5000台人形机器人量产交付](https://www.qbitai.com/2026/12/520116.html) | 人形机器人行业迈出规模化量产的关键一步，首批5000台M1人形机器人完成交付，标志着消费级机器人工厂正式启用。 | 量子位 |
 | ★★★★ | [Interconnects AI 年度观察报告](https://www.interconnects.ai/p/2026-interconnects-year-in-review) | 总结了过去四年中人工智能领域的演进与变革，为关注 AI 长期趋势的读者提供了深度回顾。 | Interconnects |
+| ★★★★ | [Marlin-4B 轻量级模型发布：性能超越大规模模型](https://github.com/simeronAI/marlin) | Marlin-4B 模型凭借极小的体积（2.6 GB）实现超高速推理（115T/s），在多项评测中胜过 Mistral 24B 和 Gemma 12B 等更大尺寸模型。 | Hacker News |
+| ★★★★ | [Anthropic 的口碑危机与市值飙升](https://latent.space/p/ainews-declaude/) | 尽管 Anthropic 的市值突破 2 万亿美元，但 Claude Desktop 的产品变动引发了开发者群体的不满，并在技术社区引发激烈讨论。 | Latent Space |
 | ★★★★ | [OpenAI 新功能支持 iPhone 直接开发 App](https://www.qbitai.com/2026/12/520014.html) | OpenAI 推出新功能，让用户无需 Mac 电脑即可直接在 iPhone 上完成应用开发，进一步降低了编程门槛。 | 量子位 |
-| ★★★★ | [AI 模型评估面临的挑战](https://www.argmin.net/p/open-problems-for-ai-evaluations) | 文章反思了当前 AI 评测机制的混乱现状，探讨了我们在衡量 AI 模型真实能力时所缺乏的科学范式与核心标准。 | arg min |
 | ★★★ | [AI 驱动的实时交互计算未来](https://latent.space/p/dailygram/) | 探讨了通过低延迟语音交互技术改变人机交互范式的可能性，重点讨论了实时对话系统如何让计算体验更自然。 | Latent Space |
-| ★★★ | [AI 娱乐产业的未来：生成式内容与实时互动世界](https://latent.space/p/ai-media-2026/) | 展望 2026 年的 AI 娱乐，生成式模型不仅创造了爆款歌曲和短剧，还能构建实时可探索的交互式虚拟世界。 | Latent Space |
+| ★★★ | [Uspace：多模态大模型实现流式空间推理与重构](https://huggingface.co/papers/2612.41456) | Uspace模型通过集成流式视觉编码器，实现了在视频流中实时进行空间推理与3D场景重建，为具身智能提供了更强的视觉理解能力。 | HF Daily Papers |
 
 <!-- latest:end -->
 
@@ -23,13 +22,13 @@
 
 <!-- archive:start -->
 
+- [2026-12-30](digest/2026/2026-12-30.md)：3 条精选
 - [2026-12-29](digest/2026/2026-12-29.md)：6 条精选
 - [2026-12-28](digest/2026/2026-12-28.md)：6 条精选
 - [2026-12-27](digest/2026/2026-12-27.md)：6 条精选
 - [2026-12-26](digest/2026/2026-12-26.md)：5 条精选
 - [2026-12-25](digest/2026/2026-12-25.md)：4 条精选
 - [2026-12-24](digest/2026/2026-12-24.md)：9 条精选
-- [2026-12-23](digest/2026/2026-12-23.md)：9 条精选
 - [2026-W52（12-21 至 12-27）](digest/2026/2026-W52.md)：10 条精选
 - [2026-W51（12-14 至 12-20）](digest/2026/2026-W51.md)：10 条精选
 - [2026-W50（12-07 至 12-13）](digest/2026/2026-W50.md)：10 条精选
