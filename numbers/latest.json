@@ -62,7 +62,7 @@
    "decimals": 0,
    "change": "pct",
    "date": "2026-12-30",
-   "value": 3577.0,
+   "value": 3532.4,
    "previous": 3564.2,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-30",
-   "value": 3583.57,
-   "previous": 3562.5,
+   "date": "2026-12-29",
+   "value": 3562.5,
+   "previous": 3553.67,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -95,26 +95,19 @@
  "news": [
   {
    "section": "AI",
-   "number": "2.6GB",
-   "label": "Marlin-4B模型的体积",
-   "title": "Marlin-4B 轻量级模型发布：性能超越大规模模型",
-   "link": "https://github.com/simeronAI/marlin"
-  },
-  {
-   "section": "科学",
-   "number": "79个",
-   "label": "签署《阿尔忒弥斯协定》的国家数量",
-   "title": "《阿尔忒弥斯协定》推进国际月球探测合作",
-   "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
+   "number": "5000台",
+   "label": "M1人形机器人首批交付数量",
+   "title": "元点机器人实现5000台人形机器人量产交付",
+   "link": "https://www.qbitai.com/2026/12/520116.html"
   },
   {
    "section": "美股",
-   "number": "15%",
-   "label": "特斯拉第四季度交付量预计同比增长率",
-   "title": "特斯拉第四季度交付量预计同比增长15% 环比或略有下滑",
-   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-29.html#news-5"
+   "number": "4.54%",
+   "label": "美光科技当日跌幅",
+   "title": "美光科技连跌七日 供需预期引发半导体板块调整",
+   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-29.html#news-4"
   }
  ],
- "newsKey": "ai-1cccb1e64b28,ai-739ad02d4903,ai-8f206ced244b,ai-a47400f60751,ai-ba1488b8e819,ai-c19e9894d10f,market-2026-12-29-1,market-2026-12-29-2,market-2026-12-29-3,market-2026-12-29-4,market-2026-12-29-5,science-2cc2989901b9,science-2f36694fd876,science-47feafec73d2,science-6300fce4eef0,science-756dfa12d639,science-82294b212b99,science-f02d1ee38c5d,science-fdc7896ae18d",
- "updated": "2026-12-30T08:11:28+00:00"
+ "newsKey": "ai-258ec3f9d377,ai-b682e679cb2c,ai-f894c1a36456,market-2026-12-29-1,market-2026-12-29-2,market-2026-12-29-3,market-2026-12-29-4,market-2026-12-29-5,science-3aca54203805,science-a43d9ad39ffc,science-ca3ad27f1995,science-f95abfa994ed",
+ "updated": "2026-12-30T20:21:13+00:00"
 }
