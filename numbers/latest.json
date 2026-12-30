@@ -6,9 +6,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-28",
-   "value": 7418.97,
-   "previous": 7430.93,
+   "date": "2026-12-29",
+   "value": 7393.4,
+   "previous": 7418.97,
    "source": "https://fred.stlouisfed.org/series/SP500"
   },
   {
@@ -17,9 +17,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-28",
-   "value": 25090.63,
-   "previous": 25187.15,
+   "date": "2026-12-29",
+   "value": 24936.33,
+   "previous": 25090.63,
    "source": "https://fred.stlouisfed.org/series/NASDAQCOM"
   },
   {
@@ -28,9 +28,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-28",
-   "value": 48806.21,
-   "previous": 48964.52,
+   "date": "2026-12-29",
+   "value": 47982.14,
+   "previous": 48029.25,
    "source": "https://fred.stlouisfed.org/series/CBBTCUSD"
   },
   {
@@ -61,9 +61,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-29",
-   "value": 3558.1,
-   "previous": 3603.1,
+   "date": "2026-12-30",
+   "value": 3577.0,
+   "previous": 3564.2,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
   },
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-28",
-   "value": 3553.67,
-   "previous": 3557.74,
+   "date": "2026-12-30",
+   "value": 3583.57,
+   "previous": 3562.5,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -85,36 +85,36 @@
    "unit": "",
    "decimals": 0,
    "change": "abs",
-   "date": "2026-12-29",
-   "value": 935,
-   "previous": 407,
-   "detail": "cs.AI 170 · cs.CL 142 · cs.CV 335 · cs.LG 288",
+   "date": "2026-12-30",
+   "value": 404,
+   "previous": 935,
+   "detail": "cs.AI 81 · cs.CL 65 · cs.CV 139 · cs.LG 119",
    "source": "https://arxiv.org/list/cs.AI/new"
   }
  ],
  "news": [
   {
    "section": "AI",
-   "number": "1000倍",
-   "label": "工业仿真速度的提升幅度",
-   "title": "首个通用物理基础模型发布，提升工业仿真效率",
-   "link": "https://www.qbitai.com/2026/12/519952.html"
+   "number": "2.6GB",
+   "label": "Marlin-4B模型的体积",
+   "title": "Marlin-4B 轻量级模型发布：性能超越大规模模型",
+   "link": "https://github.com/simeronAI/marlin"
   },
   {
    "section": "科学",
    "number": "79个",
-   "label": "签署阿尔忒弥斯协定的国家数量",
+   "label": "签署《阿尔忒弥斯协定》的国家数量",
    "title": "《阿尔忒弥斯协定》推进国际月球探测合作",
    "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
   },
   {
    "section": "美股",
-   "number": "10天",
-   "label": "芯片出口管制法案生效前的剩余时间",
-   "title": "特朗普表态将允许AI芯片出口管制法案生效",
-   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-28.html#news-2"
+   "number": "15%",
+   "label": "特斯拉第四季度交付量预计同比增长率",
+   "title": "特斯拉第四季度交付量预计同比增长15% 环比或略有下滑",
+   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-29.html#news-5"
   }
  ],
- "newsKey": "ai-739ad02d4903,ai-a47400f60751,ai-f87f0bbb4b75,market-2026-12-28-1,market-2026-12-28-2,market-2026-12-28-3,market-2026-12-28-4,market-2026-12-28-5,science-2cc2989901b9,science-47feafec73d2,science-643c74c98ba3,science-82294b212b99,science-cc6381be69e7,science-f02d1ee38c5d,science-fdc7896ae18d",
- "updated": "2026-12-29T20:54:23+00:00"
+ "newsKey": "ai-1cccb1e64b28,ai-739ad02d4903,ai-8f206ced244b,ai-a47400f60751,ai-ba1488b8e819,ai-c19e9894d10f,market-2026-12-29-1,market-2026-12-29-2,market-2026-12-29-3,market-2026-12-29-4,market-2026-12-29-5,science-2cc2989901b9,science-2f36694fd876,science-47feafec73d2,science-6300fce4eef0,science-756dfa12d639,science-82294b212b99,science-f02d1ee38c5d,science-fdc7896ae18d",
+ "updated": "2026-12-30T08:11:28+00:00"
 }
