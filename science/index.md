@@ -8,11 +8,12 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
-| ★★★★ | [异常核反冲现象暗示新物理定律](https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html) | 针对暗物质（dark matter）研究中观测到的异常高能核反冲（nuclear recoil），科学家提出了一种可能涉及第五种基本作用力的新理论。 | Phys.org |
-| ★★★★ | [火星生命可能潜藏在地表数毫米之下](https://www.sciencedaily.com/releases/2026/12/261230080907.htm) | 科学家提出火星微生物可能通过吸收空气水分并进入休眠状态，存活于火星地表下方数毫米处的假说，并据此设计了搜索策略。 | ScienceDaily |
-| ★★★★ | [发现仅由粲夸克构成的奇异粒子家族](https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html) | 物理学家发现了由两个粲夸克（charm quarks）和两个粲反夸克组成的奇异粒子，有助于深化对强相互作用（strong interaction）的理解。 | Phys.org |
+| ★★★★ | [詹姆斯·韦布望远镜捕捉到超新星爆发前的瞬间](https://www.sciencedaily.com/releases/2026/12/261215010430.htm) | 通过分析恒星爆炸后的残骸指纹，天文学家复原了这颗大质量恒星在爆炸前几个小时发生的内部剧变过程。 | ScienceDaily |
+| ★★★★ | [实验首次探测到太阳中微子在氩上的吸收](https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html) | 科学家在实验中观测到中微子（neutrino）与氩（argon）原子的相互作用，这是探测这种微弱基本粒子极具挑战性的重要成果。 | Phys.org |
+| ★★★★ | [詹姆斯·韦布空间望远镜发现早期宇宙的环状星系](https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html) | 利用詹姆斯·韦布空间望远镜（JWST），天文学家在一个宇宙诞生初期的大质量星系中发现了罕见的环状恒星形成结构。 | Phys.org |
+| ★★★★ | [宇宙风：解释早期星系异常明亮的关键](https://www.sciencedaily.com/releases/2026/12/261214215238.htm) | 研究认为由年轻恒星产生的强力紫外线风能清除星系内的尘埃，这解释了为何詹姆斯·韦布空间望远镜能观测到如此多意料之外的明亮早期星系。 | ScienceDaily |
+| ★★★ | [亚马逊地区的“本土面包”：实为古人类加工的食物](https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/) | 考古学家发现，此前被误认为是真菌的亚马逊古代遗迹实际上是人类加工后埋藏在地下的面包，揭示了当地古人类的食物处理技术。 | Ars Technica |
 | ★★★ | [NASA详解Artemis III任务短堆叠推进剂加注测试](https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/) | NASA为Artemis III任务进行的“短堆叠（short stack）”燃料加注测试，旨在验证商业月球着陆系统的性能。该测试是确保载人航天任务在近地轨道实现对接的关键步骤。 | NASA |
-| ★★★ | [新年目标的科学：坚持的关键不在于目标设置](https://www.sciencedaily.com/releases/2026/12/261230080910.htm) | 研究显示，灵活且长期的规划比传统的目标设置方法更能帮助人们坚持完成新年计划。 | ScienceDaily |
 
 <!-- latest:end -->
 
@@ -20,7 +21,7 @@
 
 <!-- archive:start -->
 
-- [2026-12-31](digest/2026/2026-12-31.md)：1 条精选
+- [2026-12-31](digest/2026/2026-12-31.md)：6 条精选
 - [2026-12-30](digest/2026/2026-12-30.md)：5 条精选
 - [2026-12-29](digest/2026/2026-12-29.md)：8 条精选
 - [2026-12-28](digest/2026/2026-12-28.md)：8 条精选
