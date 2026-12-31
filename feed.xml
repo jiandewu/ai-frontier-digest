@@ -5,41 +5,69 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 31 Dec 2026 02:18:00 -0500</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 11:43:00 -0500</lastBuildDate>
+<item>
+<title>2026年大模型发展总结与展望</title>
+<link>https://magazine.sebastianraschka.com/p/the-state-of-llms-2026</link>
+<guid isPermaLink="false">ea2319d76861</guid>
+<pubDate>Thu, 31 Dec 2026 07:06:00 -0500</pubDate>
+<description>&lt;p&gt;本文回顾了2026年AI领域的核心技术进展与应用实效，并对2027年的发展趋势做出预测，适合想要纵览大模型技术演进路径的读者。&lt;/p&gt;&lt;p&gt;★★★★★ · Ahead of AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>特斯拉在自动驾驶领域采取新战略</title>
 <link>https://www.understandingai.org/p/tesla-is-playing-chess-now</link>
 <guid isPermaLink="false">75bf8510bfd5</guid>
 <pubDate>Wed, 30 Dec 2026 17:43:00 -0500</pubDate>
-<description>&lt;p&gt;特斯拉正深入Waymo的核心市场，并借鉴其通过精细运营和测试积累竞争优势的模式，标志着其自动驾驶策略的转变。&lt;/p&gt;&lt;p&gt;★★★★★ · Understanding AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;该报道记录了特斯拉在奥兰多推出完全无人驾驶 Robotaxi 的体验，标志着特斯拉正式进入 Waymo 此前主导的自动驾驶打车市场。文章指出特斯拉采用了与 Waymo 类似的运营策略进行部署。目前该服务正处于早期实际落地阶段，展示了其在特定区域内完成点对点无人驾驶交通的能力。&lt;/p&gt;&lt;p&gt;★★★★★ · Understanding AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>ChatGPT桌面版隐私争议：本地代码上传</title>
+<link>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</link>
+<guid isPermaLink="false">4ec137916908</guid>
+<pubDate>Thu, 31 Dec 2026 10:01:00 -0500</pubDate>
+<description>&lt;p&gt;用户发现ChatGPT桌面版即使关闭了模型训练与数据分析功能，仍会上传本地代码，引发了关于隐私保护的广泛关注。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>阿里巴巴发布Qwen系列新模型</title>
 <link>https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/</link>
 <guid isPermaLink="false">e0dbd7b60689</guid>
 <pubDate>Thu, 31 Dec 2026 01:33:00 -0500</pubDate>
-<description>&lt;p&gt;阿里巴巴推出了Qwen Image 3.5图像生成模型和Qwen Audio 4语音合成模型，但不再采取开源发布模式，引发业界对模型闭源化的关注。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;阿里巴巴发布了 Qwen-Image-3.5 图像模型和 Qwen-Audio-4-TTS 语音合成模型，前者在图像编辑和多图处理表现优异，后者在语音合成评测中位列世界领先水平。这些模型暂未开放权重，主要通过 API 提供服务。此外，Anthropic 因 Claude 桌面版指纹追踪、零数据留存政策变更及拒绝研究型提示词而面临开发者信任危机，引发行业对模型隐私与安全性的广泛讨论。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI生成的仇恨言论产业化调查</title>
+<link>https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite</link>
+<guid isPermaLink="false">25f6a5942fc5</guid>
+<pubDate>Thu, 31 Dec 2026 04:16:00 -0500</pubDate>
+<description>&lt;p&gt;揭露了通过AI批量生成针对特定地区仇恨言论的灰产机构，体现了AI在恶意内容生产方面的社会安全风险。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>高性能具身智能模型实现零样本泛化</title>
 <link>https://www.qbitai.com/2026/12/520277.html</link>
 <guid isPermaLink="false">e065e7e5da11</guid>
 <pubDate>Wed, 30 Dec 2026 22:41:00 -0500</pubDate>
-<description>&lt;p&gt;一款新型具身模型在超过200项任务中实现了零样本泛化（无需专门训练即可适应新任务），并在运行效率上显著领先于GPT-Ada。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;小米发布的具身智能基座模型 Xiaomi-Robotics-2 (XR-2) 实现了多任务零样本泛化，能控制机器人进行工厂料箱折叠和家庭整理等复杂长程任务。该模型通过增强推理能力和引入长时序上下文，在真实场景中表现出极高的部署效率与稳定性，旨在缩短机器人落地应用的周期。这展示了具身智能模型在提升实际生产与服务效能方面的潜力。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>WoRV-0：具备记忆与推理能力的机器人控制模型</title>
+<link>https://huggingface.co/papers/2612.47164</link>
+<guid isPermaLink="false">b44df0c948bf</guid>
+<pubDate>Wed, 30 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;WoRV-0是一个仅9B参数的视觉语言模型，通过模拟演示训练，以极低的算力成本实现了高效的机器人自主控制，展示了具身智能的前沿探索。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI智能体正在重塑医疗行业</title>
 <link>https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/</link>
 <guid isPermaLink="false">24f592463e8d</guid>
 <pubDate>Wed, 30 Dec 2026 17:45:00 -0500</pubDate>
-<description>&lt;p&gt;医疗行业利用AI智能体（自主执行任务的程序）处理账单与流程，保险公司也开始部署AI进行对抗，这种数字化转型正引发复杂的利益博弈。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Commure 公司利用 AI 代理自动化处理医疗机构中复杂的行政流程，包括保险申诉、病患引流及实时账单计费。通过整合医疗账单系统与电子病历，该平台旨在减轻医生的行政负担，让小型诊所也能应对保险公司繁琐的报销规则。这一应用揭示了 AI 如何在医疗行业通过优化后勤流程来降低运营成本。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>YiMu：实现实时控制的虚拟人视频生成</title>
 <link>https://huggingface.co/papers/2612.45409</link>
 <guid isPermaLink="false">cc6504d04dd5</guid>
 <pubDate>Tue, 29 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;YiMu v1模型支持通过文本指令实时控制虚拟人的音视频输出，实现了音画同步与实时交互能力，提升了内容创作的自动化水平。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;YiMu v1 是一款专注于实时视听数字人生成的模型，用户可以通过文本指令实时控制数字人的语音、肢体动作及交互内容。该模型基于 MiniMax-H3 主干，采用了因果自回归生成和蒸馏技术，实现了低延迟的流式视频输出。其核心优势在于能在保持视频连贯性的同时，响应复杂的实时交互需求。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>大语言模型工作原理：直观的可视化指南</title>

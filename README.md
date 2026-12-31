@@ -8,14 +8,15 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
+| ★★★★★ | [2026年大模型发展总结与展望](https://magazine.sebastianraschka.com/p/the-state-of-llms-2026) | 本文回顾了2026年AI领域的核心技术进展与应用实效，并对2027年的发展趋势做出预测，适合想要纵览大模型技术演进路径的读者。 | Ahead of AI |
 | ★★★★★ | [特斯拉在自动驾驶领域采取新战略](https://www.understandingai.org/p/tesla-is-playing-chess-now) | 特斯拉正深入Waymo的核心市场，并借鉴其通过精细运营和测试积累竞争优势的模式，标志着其自动驾驶策略的转变。 | Understanding AI |
+| ★★★★ | [ChatGPT桌面版隐私争议：本地代码上传](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) | 用户发现ChatGPT桌面版即使关闭了模型训练与数据分析功能，仍会上传本地代码，引发了关于隐私保护的广泛关注。 | Hacker News |
 | ★★★★ | [大语言模型工作原理：直观的可视化指南](https://www.jonathanlhuang.com/llms/) | 通过直观的图解方式解析大语言模型（LLM）的底层逻辑，适合想要深入理解模型如何进行概率预测和语义理解的理工科读者。 | Hacker News |
 | ★★★★ | [元点机器人实现5000台人形机器人量产交付](https://www.qbitai.com/2026/12/520116.html) | 人形机器人行业迈出规模化量产的关键一步，首批5000台M1人形机器人完成交付，标志着消费级机器人工厂正式启用。 | 量子位 |
 | ★★★★ | [阿里发布全新语音模型Qwen-Audio-4](https://www.qbitai.com/2026/12/520085.html) | 阿里推出的新一代多模态语音模型在语音合成等指标上达到全球领先水平，进一步强化了端侧和云端AI的交互能力。 | 量子位 |
+| ★★★ | [WoRV-0：具备记忆与推理能力的机器人控制模型](https://huggingface.co/papers/2612.47164) | WoRV-0是一个仅9B参数的视觉语言模型，通过模拟演示训练，以极低的算力成本实现了高效的机器人自主控制，展示了具身智能的前沿探索。 | HF Daily Papers |
 | ★★★ | [AI智能体正在重塑医疗行业](https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/) | 医疗行业利用AI智能体（自主执行任务的程序）处理账单与流程，保险公司也开始部署AI进行对抗，这种数字化转型正引发复杂的利益博弈。 | Latent Space |
-| ★★★ | [SpaceX 被曝使用 Anthropic AI 训练 Grok 模型](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) | 该报道指出 SpaceX 在训练 xAI 旗下的 Grok 模型时使用了 Anthropic 的 AI 技术，引发了关于模型训练数据来源与跨平台协作的讨论。 | Hacker News |
 | ★★★ | [YiMu：实现实时控制的虚拟人视频生成](https://huggingface.co/papers/2612.45409) | YiMu v1模型支持通过文本指令实时控制虚拟人的音视频输出，实现了音画同步与实时交互能力，提升了内容创作的自动化水平。 | HF Daily Papers |
-| ★★★ | [GWM-Elysium-v1：面向实时全能流式交互的智能体驱动世界模型](https://huggingface.co/papers/2612.45408) | 提出一种新型交互式世界模型，旨在解决智能体在动态环境中实时规划、推理并保持音视频内容连贯性的技术挑战。 | HF Daily Papers |
 
 <!-- latest:end -->
 
@@ -23,7 +24,7 @@
 
 <!-- archive:start -->
 
-- [2026-12-31](digest/2026/2026-12-31.md)：5 条精选
+- [2026-12-31](digest/2026/2026-12-31.md)：9 条精选
 - [2026-12-30](digest/2026/2026-12-30.md)：6 条精选
 - [2026-12-29](digest/2026/2026-12-29.md)：6 条精选
 - [2026-12-28](digest/2026/2026-12-28.md)：6 条精选
