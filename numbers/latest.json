@@ -62,7 +62,7 @@
    "decimals": 0,
    "change": "pct",
    "date": "2026-12-31",
-   "value": 3581.4,
+   "value": 3587.8,
    "previous": 3533.6,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-31",
-   "value": 3610.97,
-   "previous": 3583.57,
+   "date": "2026-12-30",
+   "value": 3583.57,
+   "previous": 3562.5,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -95,19 +95,19 @@
  "news": [
   {
    "section": "AI",
-   "number": "200项",
-   "label": "具身模型实现零样本泛化的任务数量",
-   "title": "高性能具身智能模型实现零样本泛化",
-   "link": "https://www.qbitai.com/2026/12/520277.html"
+   "number": "9B",
+   "label": "WoRV-0模型的参数规模",
+   "title": "WoRV-0：具备记忆与推理能力的机器人控制模型",
+   "link": "https://huggingface.co/papers/2612.47164"
   },
   {
    "section": "美股",
    "number": "157亿美元",
-   "label": "甲骨文拟从博通采购AI芯片的金额",
+   "label": "甲骨文拟采购AI芯片的金额",
    "title": "传甲骨文拟从博通采购高达157亿美元AI芯片并租赁给OpenAI",
    "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-30.html#news-2"
   }
  ],
- "newsKey": "ai-24f592463e8d,ai-75bf8510bfd5,ai-cc6504d04dd5,ai-e065e7e5da11,ai-e0dbd7b60689,market-2026-12-30-1,market-2026-12-30-2,market-2026-12-30-3,market-2026-12-30-4,market-2026-12-30-5,science-1e02f576df7d,science-3aca54203805,science-a43d9ad39ffc,science-ca3ad27f1995,science-f95abfa994ed",
- "updated": "2026-12-31T08:13:24+00:00"
+ "newsKey": "ai-24f592463e8d,ai-25f6a5942fc5,ai-4ec137916908,ai-75bf8510bfd5,ai-b44df0c948bf,ai-cc6504d04dd5,ai-e065e7e5da11,ai-e0dbd7b60689,ai-ea2319d76861,market-2026-12-30-1,market-2026-12-30-2,market-2026-12-30-3,market-2026-12-30-4,market-2026-12-30-5,science-156fb179bc16,science-171abd35feab,science-5560c6d9f943,science-a3c4d5794f86,science-d9fa7258039f,science-e0d335fc166b",
+ "updated": "2026-12-31T20:37:55+00:00"
 }
