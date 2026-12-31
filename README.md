@@ -8,15 +8,14 @@
 
 | 重要度 | 标题 | 摘要 | 来源 |
 |---|---|---|---|
+| ★★★★★ | [特斯拉在自动驾驶领域采取新战略](https://www.understandingai.org/p/tesla-is-playing-chess-now) | 特斯拉正深入Waymo的核心市场，并借鉴其通过精细运营和测试积累竞争优势的模式，标志着其自动驾驶策略的转变。 | Understanding AI |
 | ★★★★ | [大语言模型工作原理：直观的可视化指南](https://www.jonathanlhuang.com/llms/) | 通过直观的图解方式解析大语言模型（LLM）的底层逻辑，适合想要深入理解模型如何进行概率预测和语义理解的理工科读者。 | Hacker News |
 | ★★★★ | [元点机器人实现5000台人形机器人量产交付](https://www.qbitai.com/2026/12/520116.html) | 人形机器人行业迈出规模化量产的关键一步，首批5000台M1人形机器人完成交付，标志着消费级机器人工厂正式启用。 | 量子位 |
-| ★★★★ | [Interconnects AI 年度观察报告](https://www.interconnects.ai/p/2026-interconnects-year-in-review) | 总结了过去四年中人工智能领域的演进与变革，为关注 AI 长期趋势的读者提供了深度回顾。 | Interconnects |
-| ★★★★ | [Marlin-4B 轻量级模型发布：性能超越大规模模型](https://github.com/simeronAI/marlin) | Marlin-4B 模型凭借极小的体积（2.6 GB）实现超高速推理（115T/s），在多项评测中胜过 Mistral 24B 和 Gemma 12B 等更大尺寸模型。 | Hacker News |
-| ★★★★ | [Anthropic 的口碑危机与市值飙升](https://latent.space/p/ainews-declaude/) | 尽管 Anthropic 的市值突破 2 万亿美元，但 Claude Desktop 的产品变动引发了开发者群体的不满，并在技术社区引发激烈讨论。 | Latent Space |
-| ★★★★ | [OpenAI 新功能支持 iPhone 直接开发 App](https://www.qbitai.com/2026/12/520014.html) | OpenAI 推出新功能，让用户无需 Mac 电脑即可直接在 iPhone 上完成应用开发，进一步降低了编程门槛。 | 量子位 |
-| ★★★ | [AI 驱动的实时交互计算未来](https://latent.space/p/dailygram/) | 探讨了通过低延迟语音交互技术改变人机交互范式的可能性，重点讨论了实时对话系统如何让计算体验更自然。 | Latent Space |
+| ★★★★ | [阿里发布全新语音模型Qwen-Audio-4](https://www.qbitai.com/2026/12/520085.html) | 阿里推出的新一代多模态语音模型在语音合成等指标上达到全球领先水平，进一步强化了端侧和云端AI的交互能力。 | 量子位 |
+| ★★★ | [AI智能体正在重塑医疗行业](https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/) | 医疗行业利用AI智能体（自主执行任务的程序）处理账单与流程，保险公司也开始部署AI进行对抗，这种数字化转型正引发复杂的利益博弈。 | Latent Space |
+| ★★★ | [SpaceX 被曝使用 Anthropic AI 训练 Grok 模型](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) | 该报道指出 SpaceX 在训练 xAI 旗下的 Grok 模型时使用了 Anthropic 的 AI 技术，引发了关于模型训练数据来源与跨平台协作的讨论。 | Hacker News |
+| ★★★ | [YiMu：实现实时控制的虚拟人视频生成](https://huggingface.co/papers/2612.45409) | YiMu v1模型支持通过文本指令实时控制虚拟人的音视频输出，实现了音画同步与实时交互能力，提升了内容创作的自动化水平。 | HF Daily Papers |
 | ★★★ | [GWM-Elysium-v1：面向实时全能流式交互的智能体驱动世界模型](https://huggingface.co/papers/2612.45408) | 提出一种新型交互式世界模型，旨在解决智能体在动态环境中实时规划、推理并保持音视频内容连贯性的技术挑战。 | HF Daily Papers |
-| ★★★ | [Uspace：多模态大模型实现流式空间推理与重构](https://huggingface.co/papers/2612.41456) | Uspace模型通过集成流式视觉编码器，实现了在视频流中实时进行空间推理与3D场景重建，为具身智能提供了更强的视觉理解能力。 | HF Daily Papers |
 
 <!-- latest:end -->
 
@@ -24,13 +23,13 @@
 
 <!-- archive:start -->
 
+- [2026-12-31](digest/2026/2026-12-31.md)：5 条精选
 - [2026-12-30](digest/2026/2026-12-30.md)：6 条精选
 - [2026-12-29](digest/2026/2026-12-29.md)：6 条精选
 - [2026-12-28](digest/2026/2026-12-28.md)：6 条精选
 - [2026-12-27](digest/2026/2026-12-27.md)：6 条精选
 - [2026-12-26](digest/2026/2026-12-26.md)：5 条精选
 - [2026-12-25](digest/2026/2026-12-25.md)：4 条精选
-- [2026-12-24](digest/2026/2026-12-24.md)：9 条精选
 - [2026-W52（12-21 至 12-27）](digest/2026/2026-W52.md)：10 条精选
 - [2026-W51（12-14 至 12-20）](digest/2026/2026-W51.md)：10 条精选
 - [2026-W50（12-07 至 12-13）](digest/2026/2026-W50.md)：10 条精选
