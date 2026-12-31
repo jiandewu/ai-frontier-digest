@@ -6,9 +6,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-29",
-   "value": 7393.4,
-   "previous": 7418.97,
+   "date": "2026-12-30",
+   "value": 7331.44,
+   "previous": 7393.4,
    "source": "https://fred.stlouisfed.org/series/SP500"
   },
   {
@@ -17,9 +17,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-29",
-   "value": 24936.33,
-   "previous": 25090.63,
+   "date": "2026-12-30",
+   "value": 24729.82,
+   "previous": 24936.33,
    "source": "https://fred.stlouisfed.org/series/NASDAQCOM"
   },
   {
@@ -28,9 +28,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-29",
-   "value": 47982.14,
-   "previous": 48029.25,
+   "date": "2026-12-30",
+   "value": 51487.33,
+   "previous": 49949.03,
    "source": "https://fred.stlouisfed.org/series/CBBTCUSD"
   },
   {
@@ -61,9 +61,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-30",
-   "value": 3532.4,
-   "previous": 3564.2,
+   "date": "2026-12-31",
+   "value": 3581.4,
+   "previous": 3533.6,
    "detail": "COMEX 黄金期货（GC=F），美元/盎司",
    "source": "https://finance.yahoo.com/quote/GC=F/"
   },
@@ -73,9 +73,9 @@
    "unit": "",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-29",
-   "value": 3562.5,
-   "previous": 3553.67,
+   "date": "2026-12-31",
+   "value": 3610.97,
+   "previous": 3583.57,
    "detail": "上证综合指数（000001.SS）",
    "source": "https://finance.yahoo.com/quote/000001.SS/"
   },
@@ -85,29 +85,29 @@
    "unit": "",
    "decimals": 0,
    "change": "abs",
-   "date": "2026-12-30",
-   "value": 404,
-   "previous": 935,
-   "detail": "cs.AI 81 · cs.CL 65 · cs.CV 139 · cs.LG 119",
+   "date": "2026-12-31",
+   "value": 429,
+   "previous": 404,
+   "detail": "cs.AI 85 · cs.CL 81 · cs.CV 142 · cs.LG 121",
    "source": "https://arxiv.org/list/cs.AI/new"
   }
  ],
  "news": [
   {
    "section": "AI",
-   "number": "5000台",
-   "label": "M1人形机器人首批交付数量",
-   "title": "元点机器人实现5000台人形机器人量产交付",
-   "link": "https://www.qbitai.com/2026/12/520116.html"
+   "number": "200项",
+   "label": "具身模型实现零样本泛化的任务数量",
+   "title": "高性能具身智能模型实现零样本泛化",
+   "link": "https://www.qbitai.com/2026/12/520277.html"
   },
   {
    "section": "美股",
-   "number": "4.54%",
-   "label": "美光科技当日跌幅",
-   "title": "美光科技连跌七日 供需预期引发半导体板块调整",
-   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-29.html#news-4"
+   "number": "157亿美元",
+   "label": "甲骨文拟从博通采购AI芯片的金额",
+   "title": "传甲骨文拟从博通采购高达157亿美元AI芯片并租赁给OpenAI",
+   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-30.html#news-2"
   }
  ],
- "newsKey": "ai-258ec3f9d377,ai-b682e679cb2c,ai-f894c1a36456,market-2026-12-29-1,market-2026-12-29-2,market-2026-12-29-3,market-2026-12-29-4,market-2026-12-29-5,science-3aca54203805,science-a43d9ad39ffc,science-ca3ad27f1995,science-f95abfa994ed",
- "updated": "2026-12-30T20:21:13+00:00"
+ "newsKey": "ai-24f592463e8d,ai-75bf8510bfd5,ai-cc6504d04dd5,ai-e065e7e5da11,ai-e0dbd7b60689,market-2026-12-30-1,market-2026-12-30-2,market-2026-12-30-3,market-2026-12-30-4,market-2026-12-30-5,science-1e02f576df7d,science-3aca54203805,science-a43d9ad39ffc,science-ca3ad27f1995,science-f95abfa994ed",
+ "updated": "2026-12-31T08:13:24+00:00"
 }
