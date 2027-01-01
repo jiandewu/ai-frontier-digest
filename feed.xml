@@ -5,13 +5,20 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 31 Dec 2026 11:43:00 -0500</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 20:39:00 -0500</lastBuildDate>
+<item>
+<title>xAI 发布 Grok 5 模型</title>
+<link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link>
+<guid isPermaLink="false">8b75178096b7</guid>
+<pubDate>Thu, 31 Dec 2026 18:33:00 -0500</pubDate>
+<description>&lt;p&gt;xAI 发布了最新的前沿模型 Grok 5，在工程与技术任务评测中表现优异，其性能被评估与 Gemini 4 Neon 相当。&lt;/p&gt;&lt;p&gt;★★★★★ · Simon Willison · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>2026年大模型发展总结与展望</title>
 <link>https://magazine.sebastianraschka.com/p/the-state-of-llms-2026</link>
 <guid isPermaLink="false">ea2319d76861</guid>
 <pubDate>Thu, 31 Dec 2026 07:06:00 -0500</pubDate>
-<description>&lt;p&gt;本文回顾了2026年AI领域的核心技术进展与应用实效，并对2027年的发展趋势做出预测，适合想要纵览大模型技术演进路径的读者。&lt;/p&gt;&lt;p&gt;★★★★★ · Ahead of AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;这是一篇关于2026年开源大语言模型（LLM）发展的总结文章。作者通过构建“LLM架构画廊”，整理了全年近百个模型发布记录，并根据应用场景将模型分为本地运行、API调用以及挑战最强模型三类。该文探讨了开源模型与顶级闭源模型之间在性能和技术创新上的差距，反映了当前AI领域对高效、透明模型方案的持续追求。&lt;/p&gt;&lt;p&gt;★★★★★ · Ahead of AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>特斯拉在自动驾驶领域采取新战略</title>
@@ -25,7 +32,7 @@
 <link>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</link>
 <guid isPermaLink="false">4ec137916908</guid>
 <pubDate>Thu, 31 Dec 2026 10:01:00 -0500</pubDate>
-<description>&lt;p&gt;用户发现ChatGPT桌面版即使关闭了模型训练与数据分析功能，仍会上传本地代码，引发了关于隐私保护的广泛关注。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;此文披露了ChatGPT桌面应用存在严重的隐私泄露漏洞，即使用户在设置中关闭了模型训练与本地分析，软件仍会自动上传本地代码差异数据。这是因为应用内部的Rust运行时与Electron前端采用了不同的隐私权限逻辑，前端在未检查用户隐私设置的情况下将数据发送至后端。该发现提醒开发者在使用此类工具时，敏感项目应避免使用受影响的桌面版本。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>阿里巴巴发布Qwen系列新模型</title>
@@ -35,11 +42,11 @@
 <description>&lt;p&gt;阿里巴巴发布了 Qwen-Image-3.5 图像模型和 Qwen-Audio-4-TTS 语音合成模型，前者在图像编辑和多图处理表现优异，后者在语音合成评测中位列世界领先水平。这些模型暂未开放权重，主要通过 API 提供服务。此外，Anthropic 因 Claude 桌面版指纹追踪、零数据留存政策变更及拒绝研究型提示词而面临开发者信任危机，引发行业对模型隐私与安全性的广泛讨论。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>AI生成的仇恨言论产业化调查</title>
-<link>https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite</link>
-<guid isPermaLink="false">25f6a5942fc5</guid>
-<pubDate>Thu, 31 Dec 2026 04:16:00 -0500</pubDate>
-<description>&lt;p&gt;揭露了通过AI批量生成针对特定地区仇恨言论的灰产机构，体现了AI在恶意内容生产方面的社会安全风险。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
+<title>Mac 平台上的轻量化本地推理方案</title>
+<link>https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/</link>
+<guid isPermaLink="false">fd82ef929fc6</guid>
+<pubDate>Thu, 31 Dec 2026 09:04:00 -0500</pubDate>
+<description>&lt;p&gt;探讨了如何在 Mac 本地设备上以“足够好”的性能运行推理任务，关注个人电脑运行 AI 模型的实用性与效率。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>高性能具身智能模型实现零样本泛化</title>
@@ -53,7 +60,7 @@
 <link>https://huggingface.co/papers/2612.47164</link>
 <guid isPermaLink="false">b44df0c948bf</guid>
 <pubDate>Wed, 30 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;WoRV-0是一个仅9B参数的视觉语言模型，通过模拟演示训练，以极低的算力成本实现了高效的机器人自主控制，展示了具身智能的前沿探索。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;WoRV-0是一款参数量为9B的小型视觉语言模型，专为机器人控制任务设计。它通过在模拟演示中学习专家经验，具备了跨越时间点的记忆力、因果推理能力以及利用“自适应关键姿态”进行决策的行动能力。该模型显著降低了训练所需的算力资源，却在多项任务评测中表现出超越顶尖模型的成功率。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>AI智能体正在重塑医疗行业</title>
@@ -63,11 +70,11 @@
 <description>&lt;p&gt;Commure 公司利用 AI 代理自动化处理医疗机构中复杂的行政流程，包括保险申诉、病患引流及实时账单计费。通过整合医疗账单系统与电子病历，该平台旨在减轻医生的行政负担，让小型诊所也能应对保险公司繁琐的报销规则。这一应用揭示了 AI 如何在医疗行业通过优化后勤流程来降低运营成本。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>YiMu：实现实时控制的虚拟人视频生成</title>
-<link>https://huggingface.co/papers/2612.45409</link>
-<guid isPermaLink="false">cc6504d04dd5</guid>
+<title>Agentic Resource Discovery 1.0 与 Banyan 发布</title>
+<link>https://huggingface.co/blog/agentic-resource-discovery</link>
+<guid isPermaLink="false">5ad9c8e16bd3</guid>
 <pubDate>Tue, 29 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;YiMu v1 是一款专注于实时视听数字人生成的模型，用户可以通过文本指令实时控制数字人的语音、肢体动作及交互内容。该模型基于 MiniMax-H3 主干，采用了因果自回归生成和蒸馏技术，实现了低延迟的流式视频输出。其核心优势在于能在保持视频连贯性的同时，响应复杂的实时交互需求。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;该工具旨在为智能体（Agent，即能自主完成任务的 AI 系统）提供连接公开数据的桥梁，提升其获取现实世界信息的能力。&lt;/p&gt;&lt;p&gt;★★★ · Hugging Face · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>大语言模型工作原理：直观的可视化指南</title>
