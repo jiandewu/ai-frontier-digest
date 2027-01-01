@@ -6,6 +6,13 @@
 <description>每天一篇值得读原文的英文长文，附中文导读。</description>
 <language>zh-CN</language>
 <item>
+<title>婴儿何时获得意识？五种科学假说解析</title>
+<link>https://jiande.is-a.si/ai-frontier-digest/longread/2027/2027-01-01.html</link>
+<guid isPermaLink="false">longread-2027-01-01</guid>
+<pubDate>Fri, 01 Jan 2027 07:00:00 -0500</pubDate>
+<description>&lt;p&gt;婴儿究竟在何时开启了感知世界的大门？这不仅是一个哲学困惑，更是现代神经科学的重要课题。文章探讨了Joel Frohlich与Nicco Reggente提出的五种意识起源假说：一是“婴儿僵尸假说（infant zombie hypothesis）”，认为意识始于首个记忆形成之时；二是“大爆炸假说（big bang hypothesis）”，推测出生带来的剧烈环境变化瞬间点燃了意识；三是“候诊室假说（waiting room hypothesis）”，主张意识在胎儿大脑皮层能够接收感觉信号的妊娠晚期即已萌发；此外还有认为意识无明确边界的“无限光谱假说（infinite spectrum hypothesis）”，以及认为意识在发育早期呈波动状态的“过山车假说（rollercoaster hypothesis）”。文章指出，确定婴儿意识的起点对于理解昏迷患者、动物甚至人工智能的意识归属具有深刻意义，同时也回顾了医疗领域对婴儿疼痛认知的历史变迁。&lt;/p&gt;&lt;p&gt;Nautilus · &lt;a href="https://nautil.us/five-theories-for-when-babies-first-become-aware-1288117/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>人类是在变聪明还是变笨？智商测试可能正失去测量标准</title>
 <link>https://jiande.is-a.si/ai-frontier-digest/longread/2026/2026-12-31.html</link>
 <guid isPermaLink="false">longread-2026-12-31</guid>
@@ -207,13 +214,6 @@
 <guid isPermaLink="false">longread-2026-11-27</guid>
 <pubDate>Fri, 27 Nov 2026 07:00:00 -0500</pubDate>
 <description>&lt;p&gt;长期以来，认知科学与哲学倾向于将心智视为抽象的计算过程或信息处理系统，常用“电脑”作类比。然而，作者 David Colaço 和 Philipp Haueis 指出，绝大多数主流心智模型都忽略了一个至关重要的现实：新陈代谢（metabolism）。人类大脑是一个高度依赖能量的器官，尽管其静息功率仅约20瓦，但却承担着维持稳态、修复损伤和清除废弃物等复杂的生化工作。作者认为，心智功能受到严格的代谢约束，任何脱离这些约束的模型都可能与生物现实脱节。文中以记忆存储和心理努力（mental effort）为例，展示了如何利用“非平衡态热力学”来修正传统的联结主义模型，解释大脑如何在分子不断更新的同时实现记忆持久化。此外，作者提出将“代谢转向”引入人工智能领域，指出AI系统的计算表现与能量使用密不可分，如果不考虑物理能源约束，单纯探讨抽象计算可能无法真正理解心智的运作机制。&lt;/p&gt;&lt;p&gt;Aeon · &lt;a href="https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>火之生物的崛起：烹饪如何塑造了人类</title>
-<link>https://jiande.is-a.si/ai-frontier-digest/longread/2026/2026-11-26.html</link>
-<guid isPermaLink="false">longread-2026-11-26</guid>
-<pubDate>Thu, 26 Nov 2026 07:00:00 -0500</pubDate>
-<description>&lt;p&gt;本文探讨了人类利用火（fire）与演化之间的深层关联。作者认为，人类之所以能从灵长类近亲中脱颖而出，核心在于我们学会了“驯化”火并将其用于烹饪（cooking）。烹饪不仅是“体外消化（predigestion）”，能有效提升淀粉和蛋白质的能量获取效率，还充当了外部免疫系统，杀灭食物中的病原体。这种能量摄入的飞跃，使人类得以在减少进食时间的同时，维持演化出大容量大脑（brain）所需的巨大能量消耗，从而促成了现代人类小肠道、小牙齿与大脑袋的生理特征。文中援引黑猩猩对火的认知行为以及跨物种的进食习惯，推测原始人类起初可能因大自然火灾获益，进而演化出自主控火的能力。尽管考古学上确切的用火证据（如古壁炉 hearths）难以溯源，但这种对能量的驾驭，无疑是人类演化史上最关键的转折点之一。&lt;/p&gt;&lt;p&gt;Nautilus · &lt;a href="https://nautil.us/the-rise-of-the-fire-creatures-1287034/"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
