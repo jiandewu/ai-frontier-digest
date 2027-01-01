@@ -5,27 +5,62 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 01 Jan 2027 08:10:00 -0500</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 17:26:00 -0500</lastBuildDate>
 <item>
 <title>Grok 5 登顶 FrontierRSI 基准测试</title>
 <link>https://latent.space/p/ainews-grok-5/</link>
 <guid isPermaLink="false">44ad8013e6c9</guid>
 <pubDate>Thu, 31 Dec 2026 21:03:00 -0500</pubDate>
-<description>&lt;p&gt;Grok 5 在 FrontierRSI 评估中位列综合榜单第三，并在知识工作与 AI 研究领域占据榜首。该模型展示了强劲的性能，引发了关于其在拒绝处理特定任务时表现是否会改变的讨论。&lt;/p&gt;&lt;p&gt;★★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2027/2027-01-01.html"&gt;2027-01-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Grok 5是SpaceXSI最新发布的一款大参数规模模型，通过引入“循环（looped）”架构和强化学习优化，显著提升了推理和编码能力。该模型在多个第三方基准测试中表现出色，并在明确的性能提升之外，强调了其在安全和前沿研究任务中的无限制特性。尽管在特定任务上达到业界顶级水平，但其性能的实际稳定性及长期的泛化能力仍待市场进一步验证。&lt;/p&gt;&lt;p&gt;★★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2027/2027-01-01.html"&gt;2027-01-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>重新定义“幻觉”：AI 代理的上下文学习能力</title>
+<link>https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/</link>
+<guid isPermaLink="false">4a1db507098e</guid>
+<pubDate>Thu, 31 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;作者认为大模型并非总是会“幻觉”，其核心优势在于“上下文学习”（In-context learning），即通过提示词或工具调用实时调整行为的能力。&lt;/p&gt;&lt;p&gt;★★★★ · Armin Ronacher · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2027/2027-01-01.html"&gt;2027-01-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Token 的两面性： AI 产业现状观察</title>
+<link>https://vickiboykis.com/2027/01/01/a-tale-of-two-tokens/</link>
+<guid isPermaLink="false">37e61028d787</guid>
+<pubDate>Thu, 31 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;作者探讨了当前 AI 市场中从极高昂到免费的定价差异，以及人们在 AI 狂热与理性构建应用之间的心态分歧。&lt;/p&gt;&lt;p&gt;★★★★ · Vicki Boykis · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2027/2027-01-01.html"&gt;2027-01-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>用户反馈：新版 Claude 似乎更倾向于实现用户追踪功能</title>
+<link>https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</link>
+<guid isPermaLink="false">511a81fa11bc</guid>
+<pubDate>Fri, 01 Jan 2027 11:38:00 -0500</pubDate>
+<description>&lt;p&gt;社区讨论了 Claude 模型在更新后可能表现出的更强用户追踪意愿及相关隐私隐患。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2027/2027-01-01.html"&gt;2027-01-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>当 AI 取代开发者时，我们该何去何从？</title>
+<link>https://news.ycombinator.com/item?id=51146328</link>
+<guid isPermaLink="false">a4b09ac8ea2b</guid>
+<pubDate>Fri, 01 Jan 2027 08:04:00 -0500</pubDate>
+<description>&lt;p&gt;针对 Hacker News 社区热议话题的总结，探讨了开发者群体在 AI 技术冲击下的职业转型焦虑与思考。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2027/2027-01-01.html"&gt;2027-01-01 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>具身智能大模型应用场景持续拓宽</title>
 <link>https://www.qbitai.com/2026/12/520408.html</link>
 <guid isPermaLink="false">11d6f47d7014</guid>
 <pubDate>Thu, 31 Dec 2026 03:16:00 -0500</pubDate>
-<description>&lt;p&gt;具身智能（将大模型能力赋予实体机器人）正应用于更多工业与行业作业任务中，展示出广泛的就业与落地前景。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2027/2027-01-01.html"&gt;2027-01-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;自变量机器人推出的WALL-B模型展示了具身智能在电力运维等工业场景的泛化应用，其通过原生多模态架构实现对物理环境的精细理解与操作决策。该模型通过MaaS（模型即服务）平台开放，允许机器人厂商在已有预训练模型基础上进行快速适配，旨在解决具身智能落地中跨硬件、跨场景的通用性难题。该方案的价值在于降低了行业研发成本，但其在复杂非标环境下的长期鲁棒性仍面临工程落地挑战。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2027/2027-01-01.html"&gt;2027-01-01 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>清华团队推出时空稀疏视觉大模型 XeeAGI</title>
 <link>https://www.qbitai.com/2026/12/520348.html</link>
 <guid isPermaLink="false">5e81ffb2469b</guid>
 <pubDate>Thu, 31 Dec 2026 02:40:00 -0500</pubDate>
-<description>&lt;p&gt;针对 Skydive 项目及视频生成领域，清华团队提出了 XeeAGI 模型，通过时空稀疏化技术优化视频理解与生成效率。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2027/2027-01-01.html"&gt;2027-01-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;XeeAGI-Vision是由晰见科技开发的时空稀疏视觉大模型，旨在通过底层重构AI观察世界的方式来降低算力成本。它利用时间差分和空间差分算法，动态过滤背景冗余信息，仅对关键动作区域进行高频高精度采样，从而实现了在极低Token消耗下对复杂动态任务的高效处理。这种针对AI视角优化的视觉方案，为具身智能和高频视频交互提供了新的算力效率范式，但在处理极其稀疏或非规律性变化环境下的性能还有待大规模实践。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2027/2027-01-01.html"&gt;2027-01-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Omni Agents：评估全能 AI 代理在真实工作流中的表现</title>
+<link>https://huggingface.co/papers/2612.48994</link>
+<guid isPermaLink="false">6bde4231d722</guid>
+<pubDate>Wed, 30 Dec 2026 19:00:00 -0500</pubDate>
+<description>&lt;p&gt;研究探讨了当前多模态大模型和自主代理在处理复杂音视频生产任务中的不足，并提出了更符合真实工作场景的评估标准。&lt;/p&gt;&lt;p&gt;★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2027/2027-01-01.html"&gt;2027-01-01 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>xAI 发布 Grok 5 模型</title>
