@@ -12,12 +12,12 @@
 | ★★★★★ | [2026年大模型发展总结与展望](https://magazine.sebastianraschka.com/p/the-state-of-llms-2026) | 本文回顾了2026年AI领域的核心技术进展与应用实效，并对2027年的发展趋势做出预测，适合想要纵览大模型技术演进路径的读者。 | Ahead of AI |
 | ★★★★★ | [特斯拉在自动驾驶领域采取新战略](https://www.understandingai.org/p/tesla-is-playing-chess-now) | 特斯拉正深入Waymo的核心市场，并借鉴其通过精细运营和测试积累竞争优势的模式，标志着其自动驾驶策略的转变。 | Understanding AI |
 | ★★★★ | [ChatGPT桌面版隐私争议：本地代码上传](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) | 用户发现ChatGPT桌面版即使关闭了模型训练与数据分析功能，仍会上传本地代码，引发了关于隐私保护的广泛关注。 | Hacker News |
-| ★★★★ | [大语言模型工作原理：直观的可视化指南](https://www.jonathanlhuang.com/llms/) | 通过直观的图解方式解析大语言模型（LLM）的底层逻辑，适合想要深入理解模型如何进行概率预测和语义理解的理工科读者。 | Hacker News |
-| ★★★★ | [元点机器人实现5000台人形机器人量产交付](https://www.qbitai.com/2026/12/520116.html) | 人形机器人行业迈出规模化量产的关键一步，首批5000台M1人形机器人完成交付，标志着消费级机器人工厂正式启用。 | 量子位 |
-| ★★★★ | [阿里发布全新语音模型Qwen-Audio-4](https://www.qbitai.com/2026/12/520085.html) | 阿里推出的新一代多模态语音模型在语音合成等指标上达到全球领先水平，进一步强化了端侧和云端AI的交互能力。 | 量子位 |
+| ★★★ | [Mac 平台上的轻量化本地推理方案](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/) | 探讨了如何在 Mac 本地设备上以“足够好”的性能运行推理任务，关注个人电脑运行 AI 模型的实用性与效率。 | Hacker News |
+| ★★★ | [具身智能大模型应用场景持续拓宽](https://www.qbitai.com/2026/12/520408.html) | 具身智能（将大模型能力赋予实体机器人）正应用于更多工业与行业作业任务中，展示出广泛的就业与落地前景。 | 量子位 |
+| ★★★ | [清华团队推出时空稀疏视觉大模型 XeeAGI](https://www.qbitai.com/2026/12/520348.html) | 针对 Skydive 项目及视频生成领域，清华团队提出了 XeeAGI 模型，通过时空稀疏化技术优化视频理解与生成效率。 | 量子位 |
+| ★★★ | [阿里巴巴发布Qwen系列新模型](https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/) | 阿里巴巴推出了Qwen Image 3.5图像生成模型和Qwen Audio 4语音合成模型，但不再采取开源发布模式，引发业界对模型闭源化的关注。 | Latent Space |
 | ★★★ | [WoRV-0：具备记忆与推理能力的机器人控制模型](https://huggingface.co/papers/2612.47164) | WoRV-0是一个仅9B参数的视觉语言模型，通过模拟演示训练，以极低的算力成本实现了高效的机器人自主控制，展示了具身智能的前沿探索。 | HF Daily Papers |
 | ★★★ | [AI智能体正在重塑医疗行业](https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/) | 医疗行业利用AI智能体（自主执行任务的程序）处理账单与流程，保险公司也开始部署AI进行对抗，这种数字化转型正引发复杂的利益博弈。 | Latent Space |
-| ★★★ | [Agentic Resource Discovery 1.0 与 Banyan 发布](https://huggingface.co/blog/agentic-resource-discovery) | 该工具旨在为智能体（Agent，即能自主完成任务的 AI 系统）提供连接公开数据的桥梁，提升其获取现实世界信息的能力。 | Hugging Face |
 
 <!-- latest:end -->
 
@@ -25,13 +25,13 @@
 
 <!-- archive:start -->
 
+- [2027-01-01](digest/2027/2027-01-01.md)：3 条精选
 - [2026-12-31](digest/2026/2026-12-31.md)：10 条精选
 - [2026-12-30](digest/2026/2026-12-30.md)：6 条精选
 - [2026-12-29](digest/2026/2026-12-29.md)：6 条精选
 - [2026-12-28](digest/2026/2026-12-28.md)：6 条精选
 - [2026-12-27](digest/2026/2026-12-27.md)：6 条精选
 - [2026-12-26](digest/2026/2026-12-26.md)：5 条精选
-- [2026-12-25](digest/2026/2026-12-25.md)：4 条精选
 - [2026-W52（12-21 至 12-27）](digest/2026/2026-W52.md)：10 条精选
 - [2026-W51（12-14 至 12-20）](digest/2026/2026-W51.md)：10 条精选
 - [2026-W50（12-07 至 12-13）](digest/2026/2026-W50.md)：10 条精选

@@ -5,13 +5,34 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/</link>
 <description>每天精选 10 条以内最值得一读的 AI 前沿进展，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 31 Dec 2026 20:39:00 -0500</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 08:10:00 -0500</lastBuildDate>
+<item>
+<title>Grok 5 登顶 FrontierRSI 基准测试</title>
+<link>https://latent.space/p/ainews-grok-5/</link>
+<guid isPermaLink="false">44ad8013e6c9</guid>
+<pubDate>Thu, 31 Dec 2026 21:03:00 -0500</pubDate>
+<description>&lt;p&gt;Grok 5 在 FrontierRSI 评估中位列综合榜单第三，并在知识工作与 AI 研究领域占据榜首。该模型展示了强劲的性能，引发了关于其在拒绝处理特定任务时表现是否会改变的讨论。&lt;/p&gt;&lt;p&gt;★★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2027/2027-01-01.html"&gt;2027-01-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>具身智能大模型应用场景持续拓宽</title>
+<link>https://www.qbitai.com/2026/12/520408.html</link>
+<guid isPermaLink="false">11d6f47d7014</guid>
+<pubDate>Thu, 31 Dec 2026 03:16:00 -0500</pubDate>
+<description>&lt;p&gt;具身智能（将大模型能力赋予实体机器人）正应用于更多工业与行业作业任务中，展示出广泛的就业与落地前景。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2027/2027-01-01.html"&gt;2027-01-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>清华团队推出时空稀疏视觉大模型 XeeAGI</title>
+<link>https://www.qbitai.com/2026/12/520348.html</link>
+<guid isPermaLink="false">5e81ffb2469b</guid>
+<pubDate>Thu, 31 Dec 2026 02:40:00 -0500</pubDate>
+<description>&lt;p&gt;针对 Skydive 项目及视频生成领域，清华团队提出了 XeeAGI 模型，通过时空稀疏化技术优化视频理解与生成效率。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2027/2027-01-01.html"&gt;2027-01-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>xAI 发布 Grok 5 模型</title>
 <link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link>
 <guid isPermaLink="false">8b75178096b7</guid>
 <pubDate>Thu, 31 Dec 2026 18:33:00 -0500</pubDate>
-<description>&lt;p&gt;xAI 发布了最新的前沿模型 Grok 5，在工程与技术任务评测中表现优异，其性能被评估与 Gemini 4 Neon 相当。&lt;/p&gt;&lt;p&gt;★★★★★ · Simon Willison · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Grok 5 是 SpaceX 开发的 1.8 万亿参数大型 Transformer 模型，通过全新的 C++ 架构在 11 天内完成了超大规模训练。它在各项工程基准测试中表现出色，且该团队显著提升了硬件利用率以降低功耗。River-1-Base 则是前 xAI 联合创始人发布的一款开源权重模型，展现了小型团队在相对短的时间内构建高性能模型的潜力。&lt;/p&gt;&lt;p&gt;★★★★★ · Simon Willison · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>2026年大模型发展总结与展望</title>
@@ -35,18 +56,18 @@
 <description>&lt;p&gt;此文披露了ChatGPT桌面应用存在严重的隐私泄露漏洞，即使用户在设置中关闭了模型训练与本地分析，软件仍会自动上传本地代码差异数据。这是因为应用内部的Rust运行时与Electron前端采用了不同的隐私权限逻辑，前端在未检查用户隐私设置的情况下将数据发送至后端。该发现提醒开发者在使用此类工具时，敏感项目应避免使用受影响的桌面版本。&lt;/p&gt;&lt;p&gt;★★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>阿里巴巴发布Qwen系列新模型</title>
-<link>https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/</link>
-<guid isPermaLink="false">e0dbd7b60689</guid>
-<pubDate>Thu, 31 Dec 2026 01:33:00 -0500</pubDate>
-<description>&lt;p&gt;阿里巴巴发布了 Qwen-Image-3.5 图像模型和 Qwen-Audio-4-TTS 语音合成模型，前者在图像编辑和多图处理表现优异，后者在语音合成评测中位列世界领先水平。这些模型暂未开放权重，主要通过 API 提供服务。此外，Anthropic 因 Claude 桌面版指纹追踪、零数据留存政策变更及拒绝研究型提示词而面临开发者信任危机，引发行业对模型隐私与安全性的广泛讨论。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
 <title>Mac 平台上的轻量化本地推理方案</title>
 <link>https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/</link>
 <guid isPermaLink="false">fd82ef929fc6</guid>
 <pubDate>Thu, 31 Dec 2026 09:04:00 -0500</pubDate>
-<description>&lt;p&gt;探讨了如何在 Mac 本地设备上以“足够好”的性能运行推理任务，关注个人电脑运行 AI 模型的实用性与效率。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;该文章介绍了如何在普通 Mac 电脑上利用 Splash 桌面应用和 Qwen 模型实现本地 AI 推理，从而辅助编程任务。其核心在于使用量化（Quantization）技术降低模型体积，并结合特定引擎进行高效运行，无需专业级 GPU 即可在本地获得流畅的响应速度。虽然这不能完全替代云端前沿模型，但对于简单的代码重构等工作而言，这种方式已达到实用水平。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>阿里巴巴发布Qwen系列新模型</title>
+<link>https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/</link>
+<guid isPermaLink="false">e0dbd7b60689</guid>
+<pubDate>Thu, 31 Dec 2026 01:33:00 -0500</pubDate>
+<description>&lt;p&gt;阿里巴巴发布了 Qwen-Image-3.5 图像模型和 Qwen-Audio-4-TTS 语音合成模型，前者在图像编辑和多图处理表现优异，后者在语音合成评测中位列世界领先水平。这些模型暂未开放权重，主要通过 API 提供服务。此外，Anthropic 因 Claude 桌面版指纹追踪、零数据留存政策变更及拒绝研究型提示词而面临开发者信任危机，引发行业对模型隐私与安全性的广泛讨论。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>高性能具身智能模型实现零样本泛化</title>
@@ -74,7 +95,7 @@
 <link>https://huggingface.co/blog/agentic-resource-discovery</link>
 <guid isPermaLink="false">5ad9c8e16bd3</guid>
 <pubDate>Tue, 29 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;该工具旨在为智能体（Agent，即能自主完成任务的 AI 系统）提供连接公开数据的桥梁，提升其获取现实世界信息的能力。&lt;/p&gt;&lt;p&gt;★★★ · Hugging Face · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Agentic Resource Discovery (ARD) 1.0 和 Open Knowledge Format (OKF) 是一套为 AI 代理制定的数据发现与调用标准。它允许代理自动搜索并理解各种公开数据源的元数据，直接从发布方获取实时信息，而不是依靠死板的预置接口。这种方式大幅减少了模型猜测数据结构的试错次数，不仅提升了处理效率，还显著降低了大型数据调用任务的推理成本。&lt;/p&gt;&lt;p&gt;★★★ · Hugging Face · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-31.html"&gt;2026-12-31 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>大语言模型工作原理：直观的可视化指南</title>
@@ -91,18 +112,18 @@
 <description>&lt;p&gt;元点机器人近期实现了5000台M1消费级人形机器人的量产交付，并向媒体开放了其自研量产工厂，标志着家庭服务机器人进入了规模化商用阶段。该机器人采用模块化架构，结合自主研发的标定与品控体系，通过轮足结合的移动方式实现全屋巡逻与陪伴功能。这一进展证明了人形机器人正从单纯的实验室样机向具备实际生活应用价值的家庭智能终端转变。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-30.html"&gt;2026-12-30 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>阿里发布全新语音模型Qwen-Audio-4</title>
-<link>https://www.qbitai.com/2026/12/520085.html</link>
-<guid isPermaLink="false">caf683e0e799</guid>
-<pubDate>Wed, 30 Dec 2026 01:06:00 -0500</pubDate>
-<description>&lt;p&gt;阿里发布的Qwen-Audio-4系列包含实时语音交互、语音合成及识别模型，实现了对语音理解与生成的全面优化。该系列采用了全新的模型架构，不仅在语音合成榜单中排名全球第一，还通过视觉上下文引入和国产芯片联合训练提升了处理效率。这为智能座舱和办公自动化等场景提供了更自然、更精准的语音处理方案。&lt;/p&gt;&lt;p&gt;★★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-30.html"&gt;2026-12-30 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
 <title>SpaceX 被曝使用 Anthropic AI 训练 Grok 模型</title>
 <link>https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html</link>
 <guid isPermaLink="false">e8489d1ec8db</guid>
 <pubDate>Wed, 30 Dec 2026 13:09:00 -0500</pubDate>
 <description>&lt;p&gt;该报道指出 SpaceX 在训练 xAI 旗下的 Grok 模型时使用了 Anthropic 的 AI 技术，引发了关于模型训练数据来源与跨平台协作的讨论。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-30.html"&gt;2026-12-30 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>微型空间相机助力解决AI训练数据瓶颈</title>
+<link>https://www.qbitai.com/2026/12/520243.html</link>
+<guid isPermaLink="false">976fc64d2cce</guid>
+<pubDate>Wed, 30 Dec 2026 08:32:00 -0500</pubDate>
+<description>&lt;p&gt;一款体积仅鸡蛋大小的精密空间相机进入硅谷供应链，其高精度测距能力有望通过物理环境建模，为AI模型提供高质量的实景训练数据。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-30.html"&gt;2026-12-30 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>GWM-Elysium-v1：面向实时全能流式交互的智能体驱动世界模型</title>
@@ -670,76 +691,6 @@
 <guid isPermaLink="false">d0c14dbf5a76</guid>
 <pubDate>Thu, 17 Dec 2026 19:00:00 -0500</pubDate>
 <description>&lt;p&gt;Qodo 是一家利用 OpenAI 最新 GPT-6 系列模型构建 AI 代码审查平台的公司，旨在解决开发速度过快导致的人工审核瓶颈。通过结合多代理架构和上下文引擎，GPT-6 不仅提升了 Bug 识别的精准度，还显著降低了 token 消耗并加快了审查速度。该方案展示了企业级 AI 如何在软件开发流程中实现更高效的治理与质量控制。&lt;/p&gt;&lt;p&gt;★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>GPT-Live-1.2 支持全双工视频交互</title>
-<link>https://openai.com/index/introducing-gpt-live-1-2</link>
-<guid isPermaLink="false">3aeade938fba</guid>
-<pubDate>Fri, 18 Dec 2026 03:00:00 -0500</pubDate>
-<description>&lt;p&gt;GPT-Live-1.2 是支持全双工实时音视频交互的语音模型，能够同时进行听、说、看。它通过在语音架构中引入实时视频处理能力，实现对摄像头画面或手机屏幕内容的即时分析与响应。该模型在处理复杂任务如硬件调试和实时翻译时更具自然感与互动性，但对多模态环境下的处理逻辑及推理性能提出了更高要求。&lt;/p&gt;&lt;p&gt;★★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>利用 Gemini 发现数学证明</title>
-<link>https://research.google/blog/mathematical-proof-discovery-with-gemini/</link>
-<guid isPermaLink="false">31f53144efef</guid>
-<pubDate>Fri, 18 Dec 2026 14:40:00 -0500</pubDate>
-<description>&lt;p&gt;这是一项利用 Gemini 模型在数论、博弈论及组合数学等领域进行数学证明探索的研究。通过名为 Cogentic 的多智能体系统，AI 被赋予了类似于人类研究组的协作分工能力，能够协调不同智能体进行猜想、验证及形式化证明。该系统成功突破了多个长期存在的数学难题，展示了 AI 在辅助人类进行复杂严谨研究中的潜力。&lt;/p&gt;&lt;p&gt;★★★★ · Google Research · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AI 进展过快是一种错觉吗？</title>
-<link>https://www.understandingai.org/p/the-rapid-pace-of-ai-progress-is</link>
-<guid isPermaLink="false">116d2b183b35</guid>
-<pubDate>Fri, 18 Dec 2026 11:57:00 -0500</pubDate>
-<description>&lt;p&gt;文章指出当前 AI 在长程编程任务上的进展在一定程度上存在被夸大的错觉。虽然模型在 METR 的基准测试中表现出完成复杂编程任务的能力在快速提升，但随着任务难度增加，人类评估的样本量稀缺且基准测试难以覆盖真实白领工作的复杂性。这提醒我们应理性看待模型性能的指数级增长，因为它可能仅局限于特定类型的易测任务。&lt;/p&gt;&lt;p&gt;★★★★ · Understanding AI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>OpenAI 研究：如何衡量 AI 对人类监督的依赖</title>
-<link>https://openai.com/index/human-oversight-of-ai-research</link>
-<guid isPermaLink="false">7937d54a3be5</guid>
-<pubDate>Fri, 18 Dec 2026 06:30:00 -0500</pubDate>
-<description>&lt;p&gt;这份研究调查了 OpenAI 研究人员在日常工作中对 AI 智能体决策的监管情况。研究发现，随着智能体越来越多地介入实验设计等关键决策，研究人员虽然能保持监督，但在理解和追溯智能体行为细节方面存在挑战，且自我评估可能并不准确。该发现强调了在 AI 深度参与科学研究的过程中，保持人类对系统决策理解力的必要性。&lt;/p&gt;&lt;p&gt;★★★★ · OpenAI · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Anthropic Claude Conjectures 项目：斥资一亿美元探索 AI 生成的科学假设</title>
-<link>https://latent.space/p/ainews-claude-conjectures/</link>
-<guid isPermaLink="false">1222a7e2b195</guid>
-<pubDate>Thu, 17 Dec 2026 22:39:00 -0500</pubDate>
-<description>&lt;p&gt;Claude Conjectures 是 Anthropic 发布的生物学科研假设库，旨在通过 AI 从海量基因组数据中挖掘科学发现。该项目利用 AI 智能体（Agents）从 230 万条研究线索中筛选出 270 个具有潜力的假设，并为此提供最高 1 亿美元的资助鼓励科研人员进行实验验证。此举旨在通过“众包”验证方式加速生物医学研究，但其局限在于目前的实验成功率尚不明确，且依赖人工复核的科研模式仍面临挑战。&lt;/p&gt;&lt;p&gt;★★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>AASIST4：更强大的语音深度伪造检测技术</title>
-<link>https://huggingface.co/papers/2612.23279</link>
-<guid isPermaLink="false">97588228d67a</guid>
-<pubDate>Thu, 17 Dec 2026 19:00:00 -0500</pubDate>
-<description>&lt;p&gt;AASIST4 是一款针对语音深度伪造的通用型检测模型，采用了深度图神经网络与 W2V-BERT 2.0 架构。它在涵盖 40 多种语言的庞大数据集上进行训练，在多项公开测试中展现了卓越的泛化能力，能够有效识别来自不同生成器和通道的音频。该研究表明，高质量的训练数据对于提升检测器的抗噪性和跨领域表现至关重要。&lt;/p&gt;&lt;p&gt;★★★★ · HF Daily Papers · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Databricks 开源 Unity Ontology，争夺 AI 上下文层</title>
-<link>https://latent.space/p/databricks-unity-ontology/</link>
-<guid isPermaLink="false">b060433a3bc0</guid>
-<pubDate>Fri, 18 Dec 2026 12:59:00 -0500</pubDate>
-<description>&lt;p&gt;Databricks 将其名为 Unity Ontology 的企业知识库上下文层开源，旨在为 AI 智能体提供业务逻辑的统一治理与理解能力。它通过 OntoRank 算法自动抓取并评估组织内部的数据权威性，使智能体能够更准确地处理企业数据并辅助决策。这一举措反映了企业 AI 市场重心正从单纯的计算模型转向如何更好地利用业务上下文来构建定制化智能。&lt;/p&gt;&lt;p&gt;★★★ · Latent Space · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>利用 Model Specializer 快速进行 AI 原型开发</title>
-<link>https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/</link>
-<guid isPermaLink="false">8f6c1dc47e7f</guid>
-<pubDate>Fri, 18 Dec 2026 11:53:00 -0500</pubDate>
-<description>&lt;p&gt;Model Specializer 是一套旨在降低领域专家使用 AI 门槛的自动化智能体系统，通过自动化数据检查、提示词优化与微调，帮助非专业人员构建领域专用模型。它利用系统化的方法自动规避诸如数据泄露或指标选择偏误等常见工程陷阱，从而在生物医学及社会科学等领域实现了模型性能的显著提升。该系统的意义在于将机器学习工程最佳实践规模化，提升了研发效率。&lt;/p&gt;&lt;p&gt;★★★ · Google Research · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Anthropic 的 Rattle 编程语言简介</title>
-<link>https://github.com/anthropics/rattle</link>
-<guid isPermaLink="false">5a77f8cdd42c</guid>
-<pubDate>Fri, 18 Dec 2026 11:15:00 -0500</pubDate>
-<description>&lt;p&gt;Rattle 是一种类似于 Rust 的依赖类型编程语言，专为高性能通用程序的端到端形式化验证而设计。它通过在编译器中集成 AnTT 证明助手，确保软件从代码到机器码的逻辑正确性，并以此来处理 LLM 自动生成代码可能带来的安全性问题。该技术尚处于研究预览阶段，其复杂性与对环境假设的严格要求是当前应用的主要门槛。&lt;/p&gt;&lt;p&gt;★★★ · Hacker News · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>MiniMax 发布金融领域 AI 测试标准</title>
-<link>https://www.qbitai.com/2026/12/517972.html</link>
-<guid isPermaLink="false">cb926cb8e6fe</guid>
-<pubDate>Fri, 18 Dec 2026 08:33:00 -0500</pubDate>
-<description>&lt;p&gt;MiniMax 发布了名为 Finance Last Exam (FLE) 的金融领域 AI 基准测试，由数十位顶级金融从业者参与设计以确保考题的实战价值。测试引入了“一票否决”机制，发现即使是顶尖的前沿模型在面对真实工作流任务时表现也并不理想，暴露了 AI 在机械执行与专业逻辑判断之间的巨大鸿沟。该举措旨在通过建立高标准的行业“度量衡”，推动 AI 模型在垂直深水区任务上的性能进化。&lt;/p&gt;&lt;p&gt;★★★ · 量子位 · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/digest/2026/2026-12-18.html"&gt;2026-12-18 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
