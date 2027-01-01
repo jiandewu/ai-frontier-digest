@@ -94,20 +94,20 @@
  ],
  "news": [
   {
-   "section": "AI",
-   "number": "9B",
-   "label": "小型视觉语言模型WoRV-0的参数量",
-   "title": "WoRV-0：具备记忆与推理能力的机器人控制模型",
-   "link": "https://huggingface.co/papers/2612.47164"
+   "section": "科学",
+   "number": "7400年前",
+   "label": "西班牙农民掌握热处理制石技术的时间",
+   "title": "7400年前西班牙农民掌握“热处理”制石技术",
+   "link": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html"
   },
   {
    "section": "美股",
    "number": "13%",
-   "label": "捷蓝航空因油价上涨出现的股价跌幅",
+   "label": "捷蓝航空因油价上涨导致的跌幅",
    "title": "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins",
    "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-31.html#news-1"
   }
  ],
- "newsKey": "ai-24f592463e8d,ai-4ec137916908,ai-5ad9c8e16bd3,ai-75bf8510bfd5,ai-8b75178096b7,ai-b44df0c948bf,ai-e065e7e5da11,ai-e0dbd7b60689,ai-ea2319d76861,ai-fd82ef929fc6,market-2026-12-31-1,market-2026-12-31-2,market-2026-12-31-3,market-2026-12-31-4,market-2026-12-31-5,science-156fb179bc16,science-171abd35feab,science-5560c6d9f943,science-a3c4d5794f86,science-d9fa7258039f,science-e0d335fc166b",
- "updated": "2027-01-01T08:40:54+00:00"
+ "newsKey": "ai-11d6f47d7014,ai-44ad8013e6c9,ai-5e81ffb2469b,market-2026-12-31-1,market-2026-12-31-2,market-2026-12-31-3,market-2026-12-31-4,market-2026-12-31-5,science-3e872d99374b,science-67a1fd49f875,science-7e364ede8f6b,science-8f7b5a162d0f,science-9d199fd6d6f6,science-ee544ee98e61",
+ "updated": "2027-01-01T20:57:17+00:00"
 }
