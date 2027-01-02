@@ -5,41 +5,48 @@
 <link>https://jiande.is-a.si/ai-frontier-digest/science/</link>
 <description>每天精选 8 条以内最值得一读的科学新发现，附中文科普解释。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 01 Jan 2027 19:17:00 -0500</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 04:39:00 -0500</lastBuildDate>
+<item>
+<title>每日天文图：宇宙中的星系</title>
+<link>https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/</link>
+<guid isPermaLink="false">c7ab1a6603fd</guid>
+<pubDate>Sat, 02 Jan 2027 00:05:00 -0500</pubDate>
+<description>&lt;p&gt;NASA的“每日天文图（Astronomy Picture of the Day，APOD）”项目每日发布一张由专业天文学家解读的精选宇宙影像，致力于通过视觉叙事帮助公众探索浩瀚星空。&lt;/p&gt;&lt;p&gt;★★★ · NASA · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2027/2027-01-02.html"&gt;2027-01-02 精选&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>肠道菌群可能干扰人体的生物钟</title>
 <link>https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html</link>
 <guid isPermaLink="false">bea238d35c92</guid>
 <pubDate>Fri, 01 Jan 2027 14:00:00 -0500</pubDate>
-<description>&lt;p&gt;加州大学圣克鲁兹分校（University of California, Santa Cruz）的研究表明，除光照外，常见细菌释放的成分也能直接调节哺乳动物细胞的昼夜节律（circadian rhythms，即生物钟）。此项研究为理解菌群与人体代谢及健康的关系提供了新视角，但目前结论主要基于细胞层面。&lt;/p&gt;&lt;p&gt;★★★★★ · Phys.org · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2027/2027-01-01.html"&gt;2027-01-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;研究发现常见的细菌成分即便在无活性的情况下，也能改变哺乳动物细胞内的生物钟（circadian rhythms）。研究人员在小鼠肺部成纤维细胞和器官组织中，通过实验证明接触细菌成分会迅速改变PERIOD2蛋白水平，从而导致细胞节律发生数小时的偏移。这一发现揭示了微生物可能是调控生物钟的一种古老的外部信号，有助于深入了解宿主与微生物的相互作用，并可能为相关疾病治疗提供新思路。&lt;/p&gt;&lt;p&gt;★★★★★ · Phys.org · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2027/2027-01-01.html"&gt;2027-01-01 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>CERN实验或揭示真空的隐藏结构</title>
 <link>https://www.sciencedaily.com/releases/2026/12/261215010435.htm</link>
 <guid isPermaLink="false">67a1fd49f875</guid>
 <pubDate>Fri, 01 Jan 2027 08:46:00 -0500</pubDate>
-<description>&lt;p&gt;CERN研究人员在大型强子对撞机（LHC）的质子碰撞实验中观察到异常现象，这可能是量子色动力学（QCD）中预测的“瞬子（instanton）”信号，暗示空间并非绝对空无一物。&lt;/p&gt;&lt;p&gt;★★★★★ · ScienceDaily · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2027/2027-01-01.html"&gt;2027-01-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;CERN的ATLAS实验团队在质子碰撞中观察到了比预期更多的粒子散射事件，这可能是量子色动力学（QCD）瞬子（instantons）的迹象。研究人员利用人工智能训练神经网络从大量实验数据中识别出这种特殊的粒子分布特征，这一预测已存在近50年。若得到证实，该发现不仅能揭示真空空间深层结构的拓扑性质，还可能为解释宇宙中物质为何多于反物质提供新的实验依据。&lt;/p&gt;&lt;p&gt;★★★★★ · ScienceDaily · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2027/2027-01-01.html"&gt;2027-01-01 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>首次发现与抑郁症相关的两种脑细胞</title>
 <link>https://www.sciencedaily.com/releases/2026/12/261222040400.htm</link>
 <guid isPermaLink="false">ee544ee98e61</guid>
 <pubDate>Fri, 01 Jan 2027 07:53:00 -0500</pubDate>
-<description>&lt;p&gt;研究人员识别出两种在抑郁症患者中基因表达异常的脑细胞，这些细胞影响了情绪调节、压力反应和炎症系统，为抑郁症治疗提供了新思路。&lt;/p&gt;&lt;p&gt;★★★★★ · ScienceDaily · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2027/2027-01-01.html"&gt;2027-01-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;科学家首次鉴定出两种与抑郁症相关的脑细胞类型，分别为调节情绪的兴奋性神经元（excitatory neurons）和负责调节炎症的小胶质细胞（microglia）。研究人员通过分析死后大脑样本，利用先进的基因组技术测定了59名抑郁症患者和41名健康对照者的脑组织，发现上述两种细胞在基因活性上存在显著差异。这一研究证实了抑郁症在生物学层面的实质性改变，为未来开发更精准的治疗方案提供了靶点。&lt;/p&gt;&lt;p&gt;★★★★★ · ScienceDaily · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2027/2027-01-01.html"&gt;2027-01-01 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>肥皂泡可用于模拟奇异的量子涡旋</title>
 <link>https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/</link>
 <guid isPermaLink="false">1fdbdad86271</guid>
 <pubDate>Fri, 01 Jan 2027 14:01:00 -0500</pubDate>
-<description>&lt;p&gt;科学家发现，肥皂水绕过障碍物时的流动数学模型，与量子涡旋（quantum vortexes，一种在量子流体中旋转的能量结构）的行为高度一致，这为研究复杂的量子物理现象提供了一种直观的实验手段。&lt;/p&gt;&lt;p&gt;★★★ · Ars Technica · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2027/2027-01-01.html"&gt;2027-01-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;研究人员发现肥皂薄膜中由激光加热引起的波纹形状，与量子流体中的特定波纹图案（Bogoliubov-Čerenkov pattern）惊人相似。通过在两根尼龙线间的肥皂膜上进行实验，研究团队量化了薄膜厚度的变化，证实其波纹传播规律在数学上与量子流体行为一致。这项简单且低成本的实验为研究量子流体中复杂的动力学行为提供了类比模型，有助于物理学家观察难以直接测量的量子涡旋等现象。&lt;/p&gt;&lt;p&gt;★★★ · Ars Technica · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2027/2027-01-01.html"&gt;2027-01-01 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>新型成像技术助力解析大豆根系基因</title>
 <link>https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html</link>
 <guid isPermaLink="false">c4c59c1ad470</guid>
 <pubDate>Fri, 01 Jan 2027 14:00:00 -0500</pubDate>
-<description>&lt;p&gt;研究人员开发了一种新的成像技术，能够更精准地识别决定大豆根系形态的基因，旨在培育出更能适应气候变化及极端天气的作物，对提升全球粮食生产能力具有潜在价值。&lt;/p&gt;&lt;p&gt;★★★ · Phys.org · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2027/2027-01-01.html"&gt;2027-01-01 精选&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;研究团队开发了一种名为RADICYL的成像平台，能够以3D形式对大豆根系进行高分辨率成像，并量化根系形态特征。通过对371个大豆品系进行扫描并结合基因表达分析，研究者定位到了RCE1和NPR3这两个调控根系结构的关键基因。在拟南芥（Arabidopsis thaliana）模型中验证这些基因的功能发现，它们分别影响根系的宽度和侧根长度，这一发现对于培育抗旱及固碳能力更强的农作物具有重要意义。&lt;/p&gt;&lt;p&gt;★★★ · Phys.org · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2027/2027-01-01.html"&gt;2027-01-01 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>美国通过2026年NASA授权法案</title>
@@ -565,48 +572,6 @@
 <guid isPermaLink="false">7bd352c1bdcf</guid>
 <pubDate>Sun, 20 Dec 2026 07:05:00 -0500</pubDate>
 <description>&lt;p&gt;2026年全球平均气温首次在单月内较工业化前水平高出2°C以上，引发了广泛的气候担忧。研究分析指出，长期温室气体排放导致的热量积聚是基础驱动力，而强厄尔尼诺（El Niño）现象、大气环流异常及积雪覆盖减少等因素进一步推高了气温。虽然短期内气温可能受自然波动影响，但该现象被视为气候变暖趋势下的一个预警，凸显了极端天气事件对全球安全的影响。&lt;/p&gt;&lt;p&gt;★★★★ · Ars Technica · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-12-20.html"&gt;2026-12-20 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>人工智能进军数学界：攻克顶级难题的意义与争议</title>
-<link>https://phys.org/news/2026-12-ai-famous-millennium-math-problems.html</link>
-<guid isPermaLink="false">c33ac09efb91</guid>
-<pubDate>Sat, 19 Dec 2026 09:30:00 -0500</pubDate>
-<description>&lt;p&gt;人工智能（AI）近期被用于尝试解决数学界的“千禧年大奖难题”（Millennium Prize Problems），包括针对黎曼猜想（Riemann hypothesis）和纳维-斯托克斯方程（Navier–Stokes equations）的辅助证明研究。研究者通过Anthropic等机构的AI模型生成数学证明，并由人类数学家通过形式化验证工具如Lean进行评估。这些难题不仅具有极高的学术理论价值，且其解决有望推动密码学、物理学等多个交叉领域的突破，尽管目前部分结论仍处于学界辩论阶段。&lt;/p&gt;&lt;p&gt;★★★★★ · Phys.org · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>更清洁的航运燃料或在无意中加剧全球变暖</title>
-<link>https://phys.org/news/2026-12-cleaner-shipping-fuels-planet-previously.html</link>
-<guid isPermaLink="false">b8ebb2bfc2c6</guid>
-<pubDate>Sat, 19 Dec 2026 13:20:00 -0500</pubDate>
-<description>&lt;p&gt;研究发现，2020年国际海事组织（IMO）为改善空气质量而限制船舶燃料含硫量，导致冷却地球的硫酸盐气溶胶减少，反而加剧了全球变暖。研究团队由University of Exeter的Joshua Smith领导，通过修正气候模型UKESM1.1中关于船舶尾气排放粒子大小、形式及排放高度的假设，并对比卫星与飞机观测数据进行模拟。结果显示，航运限硫带来的增温效应被此前模型显著低估，这一结论有助于解释近期全球气温的急剧上升。&lt;/p&gt;&lt;p&gt;★★★★ · Phys.org · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>蜜蜂精液中发现抵御寄生虫的新机制</title>
-<link>https://www.sciencedaily.com/releases/2026/12/261217005639.htm</link>
-<guid isPermaLink="false">a04ae13b838e</guid>
-<pubDate>Fri, 18 Dec 2026 23:11:00 -0500</pubDate>
-<description>&lt;p&gt;研究发现雄性蜜蜂的精液中含有苯甲酸、柠檬酸和草酸等酸性物质，能有效抵抗导致蜜蜂饥饿死亡的微孢子虫（Nosema）寄生。研究者通过分析精液成分，并进行实验室补充实验，证实喂食这些酸性物质可使蜜蜂感染率降低约73%。这一发现为保护蜂群健康提供了新思路，且证明了无需使用毒性化学品即可提升蜜蜂自身的抗病能力。&lt;/p&gt;&lt;p&gt;★★★★ · ScienceDaily · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>将二氧化碳转化为可回收塑料的新化学工艺</title>
-<link>https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/</link>
-<guid isPermaLink="false">168e50cd3e41</guid>
-<pubDate>Fri, 18 Dec 2026 18:23:00 -0500</pubDate>
-<description>&lt;p&gt;研究者开发出一种新型塑料，能在室温下利用胺（amine）和胍（guanidine）捕获空气中的二氧化碳，形成具有盐桥（salt bridge）结构的聚合物。该塑料可通过加热回收，或在石灰水中通过矿化作用转化为石灰石，实现碳的长期封存。尽管目前该材料的强度较弱且受湿度影响较大，但其作为一种可回收、低能耗的二氧化碳利用技术，展现了可持续材料开发的前景。&lt;/p&gt;&lt;p&gt;★★★★ · Ars Technica · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>倾转机翼飞机性能测试平台</title>
-<link>https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/</link>
-<guid isPermaLink="false">eb6d89669ef7</guid>
-<pubDate>Fri, 18 Dec 2026 22:21:00 -0500</pubDate>
-<description>&lt;p&gt;NASA Langley Research Center利用倾转翼测试台（Tilt-Wing Test Rig）在亚音速风洞中完成了针对倾转翼配置飞行器的首次性能数据采集。研究团队测试了包括机翼襟翼配置、发动机短舱和螺旋桨在内的六种组合模式，旨在填补垂直起降（VTOL）飞行器设计工具验证数据的空白。这些公开数据对于完善先进空中交通（Advanced Air Mobility）领域的飞行器设计与仿真模型至关重要。&lt;/p&gt;&lt;p&gt;★★★ · NASA · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>遥远构造运动如何撕裂下加利福尼亚半岛</title>
-<link>https://www.sciencedaily.com/releases/2026/12/261214215233.htm</link>
-<guid isPermaLink="false">f6aa6395ef27</guid>
-<pubDate>Fri, 18 Dec 2026 21:35:00 -0500</pubDate>
-<description>&lt;p&gt;研究利用三维计算机模拟发现，约1200万年前日本附近的双重俯冲带（double subduction zone）产生的构造应力，通过太平洋板快传递并加速了下加利福尼亚半岛从墨西哥大陆的分离。研究通过建立基于物理定律的地壳运动模型，量化了远端地质作用对局部裂谷形成的影响。这一成果展示了全球板块之间深层的动力学关联，对于理解地壳演化及地震等自然灾害风险具有重要意义。&lt;/p&gt;&lt;p&gt;★★★ · ScienceDaily · &lt;a href="https://jiande.is-a.si/ai-frontier-digest/science/digest/2026/2026-12-19.html"&gt;2026-12-19 精选&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
