@@ -28,9 +28,9 @@
    "unit": "$",
    "decimals": 0,
    "change": "pct",
-   "date": "2026-12-31",
-   "value": 49181.15,
-   "previous": 49315.76,
+   "date": "2027-01-01",
+   "value": 46850.35,
+   "previous": 47320.01,
    "source": "https://fred.stlouisfed.org/series/CBBTCUSD"
   },
   {
@@ -95,19 +95,19 @@
  "news": [
   {
    "section": "科学",
-   "number": "7400年前",
-   "label": "西班牙农民掌握热处理制石技术的时间",
-   "title": "7400年前西班牙农民掌握“热处理”制石技术",
-   "link": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html"
+   "number": "2032年",
+   "label": "延续国际空间站的截止年份",
+   "title": "美国通过2026年NASA授权法案",
+   "link": "https://www.nasa.gov/news-release/nasa/"
   },
   {
    "section": "美股",
-   "number": "13%",
-   "label": "捷蓝航空因油价上涨导致的跌幅",
-   "title": "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins",
-   "link": "https://jiande.is-a.si/us-market/news/2026/2026-12-31.html#news-1"
+   "number": "35%",
+   "label": "针对加拿大的汽车进口关税税率",
+   "title": "特朗普将加拿大汽车进口关税上调至35%",
+   "link": "https://jiande.is-a.si/us-market/news/2027/2027-01-01.html#news-2"
   }
  ],
- "newsKey": "ai-11d6f47d7014,ai-44ad8013e6c9,ai-5e81ffb2469b,market-2026-12-31-1,market-2026-12-31-2,market-2026-12-31-3,market-2026-12-31-4,market-2026-12-31-5,science-3e872d99374b,science-67a1fd49f875,science-7e364ede8f6b,science-8f7b5a162d0f,science-9d199fd6d6f6,science-ee544ee98e61",
- "updated": "2027-01-01T20:57:17+00:00"
+ "newsKey": "ai-0cd76b46ab14,ai-3baba07858fc,ai-4a539015f6b3,ai-ca07ed9e350d,market-2027-01-01-1,market-2027-01-01-2,market-2027-01-01-3,market-2027-01-01-4,market-2027-01-01-5,science-1fdbdad86271,science-67a1fd49f875,science-7e364ede8f6b,science-bea238d35c92,science-c4c59c1ad470,science-ee544ee98e61",
+ "updated": "2027-01-02T08:00:14+00:00"
 }
